@@ -10,6 +10,6 @@ window.SITE_CONFIG = {
   repo: 'davidgambal.com',                 // repository name
   branch: 'main',                          // publishing to main puts changes online
   siteDir: 'site',                         // folder in the repository that holds the website
-  authUrl: 'https://REPLACE_WITH_WORKER_URL', // sign-in helper on Cloudflare, e.g. https://gambal-auth.<name>.workers.dev
+  authUrl: 'https://gambal-auth.davidggambal-a27.workers.dev', // sign-in helper on Cloudflare, e.g. https://gambal-auth.<name>.workers.dev
   web3formsKey: ''                         // contact form: access key from web3forms.com (empty = form shows an error)
 };
