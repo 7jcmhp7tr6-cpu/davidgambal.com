@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>David Gambal</title>
+<script>
+  // Pages on this site live after a # (davidgambal.com/#/media). Send davidgambal.com/media there too.
+  (function () {
+    var p = location.pathname.replace(/\/+$/, '');
+    if (p && !/\.[a-z0-9]+$/i.test(p)) location.replace('/#' + p);
+  })();
+</script>
+<style>body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#000;color:#F5F1E9;font-family:system-ui,sans-serif}a{color:#D0A837}</style>
+</head>
+<body>
+<p>That page doesn't exist. <a href="/">Go to the homepage</a></p>
+</body>
+</html>

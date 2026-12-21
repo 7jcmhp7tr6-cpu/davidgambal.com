@@ -1,0 +1,647 @@
+/* Stage (grey): colors and layout. */
+:root {
+  --bg: #040405; --surface: #0D0E10; --text: #F1F0EC; --text-2: #C9C8C2; --muted: #A3A29D;
+  --line: rgba(255, 255, 255, .13); --accent: #FFFFFF; --accent-ink: #040405; --err: #FF9C8A;
+  --field-bg: rgba(255, 255, 255, .06); --field-line: rgba(255, 255, 255, .26);
+  --wrap: 1280px; --pad: clamp(20px, 4vw, 40px); --head-top: clamp(150px, 16vw, 190px); --sticky-top: 112px;
+}
+body.is-site { overflow-x: hidden; }
+.glass { background: rgba(255, 255, 255, .035); -webkit-backdrop-filter: blur(28px) saturate(140%); backdrop-filter: blur(28px) saturate(140%); border: 1px solid rgba(255, 255, 255, .11); }
+
+/* top bar */
+.topbar { position: fixed; top: 16px; left: 0; right: 0; z-index: 60; padding: 0 var(--pad); }
+.topbar-in { max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 20px; padding: 10px 24px; background: rgba(4, 4, 5, .74); -webkit-backdrop-filter: blur(20px) saturate(140%); backdrop-filter: blur(20px) saturate(140%); border: 1px solid rgba(255, 255, 255, .09); }
+.brand { display: flex; align-items: center; gap: 14px; }
+.brand-coin { display: block; line-height: 0; }
+.brand-coin .dg-logo { height: 34px; width: auto; }
+.brand-name { font-size: 17px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; text-decoration: none; }
+#site-nav { display: flex; flex-wrap: wrap; gap: 6px 26px; font-size: 17px; }
+#site-nav a { padding: 6px 0; text-decoration: none; border-bottom: 2px solid transparent; }
+#site-nav a[aria-current="page"] { color: var(--accent); border-bottom-color: var(--accent); }
+/* hover: a frosted pill glides behind the link under the pointer; the other links dim slightly */
+#site-nav { position: relative; }
+#site-nav a { position: relative; z-index: 1; transition: color .25s, opacity .25s, text-shadow .25s; }
+.nav-pill { position: absolute; left: 0; top: 0; z-index: 0; width: 0; height: 0; opacity: 0; pointer-events: none;
+  background: linear-gradient(160deg, rgba(255, 255, 255, .16), rgba(255, 255, 255, .05)); border: 1px solid rgba(255, 255, 255, .22);
+  box-shadow: 0 6px 22px rgba(0, 0, 0, .35), inset 0 1px 0 rgba(255, 255, 255, .18);
+  transition: transform .38s cubic-bezier(.2, .85, .25, 1.15), width .38s cubic-bezier(.2, .85, .25, 1.15), height .38s ease, opacity .2s; }
+.nav-pill.is-on { opacity: 1; }
+#site-nav.is-hovering a:not(.is-hot) { opacity: .62; }
+#site-nav a.is-hot { color: #FFFFFF; text-shadow: 0 0 18px rgba(255, 255, 255, .45); }
+@media (prefers-reduced-motion: reduce) { .nav-pill { transition: opacity .2s; } }
+.menu-toggle { padding: 10px 16px; font-family: inherit; font-size: 15px; font-weight: 500; color: var(--text); background: transparent; border: 1px solid var(--line); cursor: pointer; }
+/* light / dark switch: a small icon at the right end of the top bar (sun in dark mode, moon in light mode) */
+#site-nav { margin-left: auto; }
+.mode-toggle { flex: none; width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; padding: 0; cursor: pointer;
+  color: var(--text); background: transparent; border: 1px solid var(--line); transition: background .2s, border-color .2s; }
+.mode-toggle:hover { background: rgba(255, 255, 255, .1); border-color: rgba(255, 255, 255, .32); }
+.mode-toggle svg { width: 19px; height: 19px; transition: transform .5s cubic-bezier(.2, .85, .25, 1.15); }
+.mode-toggle:hover svg { transform: rotate(-30deg); }
+/* while switching, colors cross-fade instead of jumping */
+html.mode-anim .is-site, html.mode-anim .is-site *, html.mode-anim .is-site *::before, html.mode-anim .is-site *::after {
+  transition: background-color .4s ease, color .4s ease, border-color .4s ease, fill .4s ease, opacity .4s ease !important; }
+
+/* glow behind inner page titles */
+.is-inner .page-head::before, .is-inner .page-head::after { content: ""; position: absolute; z-index: -1; border-radius: 50%; pointer-events: none; filter: blur(100px); }
+.is-inner .page-head::before { width: 560px; height: 560px; right: 4%; top: -180px; background: #3A3D42; opacity: .3; }
+.is-inner .page-head::after { width: 420px; height: 420px; left: -140px; top: 40px; background: #26282C; opacity: .3; }
+.page-intro { color: var(--text-2); }
+
+/* home */
+.hero { position: relative; min-height: min(900px, 100vh); display: flex; align-items: flex-end; overflow: hidden; padding: clamp(200px, calc(280px - 5vw), 270px) 0 80px; }
+.hero-bg { position: absolute; inset: 0; display: flex; align-items: flex-end; justify-content: flex-end; padding: 28px 40px; font-size: 14px; color: #A3A29D; background: var(--surface) center / cover no-repeat; }
+.hero.has-photo .hero-bg::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(4, 4, 5, .8), rgba(4, 4, 5, .25) 60%, rgba(4, 4, 5, .55)), linear-gradient(0deg, rgba(4, 4, 5, .9), transparent 45%); }
+.glow { position: absolute; border-radius: 50%; filter: blur(90px); pointer-events: none; }
+.g1 { width: 580px; height: 580px; right: 6%; top: 60px; background: #3A3D42; opacity: .32; }
+.g2 { width: 480px; height: 480px; left: -80px; bottom: -40px; background: #26282C; opacity: .32; }
+.hero.has-photo .g1 { opacity: .22; } .hero.has-photo .g2 { opacity: .16; }
+/* the two cards sit side by side at the same height, like Dock: the name card takes the wider share */
+.hero-in { position: relative; width: 100%; display: flex; flex-wrap: wrap; align-items: stretch; gap: 28px; }
+.hero-card { flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 24px; padding: clamp(28px, 4vw, 52px); }
+.hero-logo { align-self: flex-start; display: block; line-height: 0; }
+.hero-logo .dg-logo { height: 66px; width: auto; }
+.hero-card h1 { margin: 0; font-size: clamp(52px, 6vw, 84px); line-height: .96; font-weight: 600; letter-spacing: -.03em; }
+.hero-card .lead { margin: 0; font-size: 19px; line-height: 1.6; font-weight: 300; color: var(--text-2); }
+.btns { display: flex; flex-wrap: wrap; gap: 14px; padding-top: 6px; }
+.is-site .btn-glass { color: var(--text); background: rgba(255, 255, 255, .08); border-color: rgba(255, 255, 255, .28); }
+.is-site .btn-glass:hover { color: var(--text); background: rgba(255, 255, 255, .14); }
+.recent { flex: 0 1 380px; display: flex; flex-direction: column; padding: 32px 32px 28px; }
+/* dark mode: both homepage panels share the darker see-through background (light mode sets its own below) */
+.hero-card, .recent { background: rgba(0, 0, 0, .55); }
+.panel-label { margin: 0; padding-bottom: 8px; font-size: 13px; font-weight: 500; letter-spacing: .18em; text-transform: uppercase; color: var(--text-2); border-bottom: 1px solid var(--line); }
+.recent .more { margin-top: auto; padding-top: 20px; font-size: 15px; font-weight: 500; color: var(--accent); }
+.reel { padding-top: 112px; padding-bottom: 120px; }
+.sec-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: 40px; }
+.sec-head h2 { margin: 0; font-size: clamp(34px, 4vw, 46px); font-weight: 600; letter-spacing: -.02em; }
+.sec-head a { font-weight: 500; color: var(--accent); }
+
+/* inner pages */
+.product { padding: 28px; background: rgba(255, 255, 255, .025); border: 1px solid var(--line); }
+.media-featured { padding: 28px; background: rgba(255, 255, 255, .025); border: 1px solid var(--line); }
+.site-foot .wrap { max-width: 1280px; }
+
+/* The menu folds into the Menu button only when it doesn't fit on one line (theme.js fitNav sets html.nav-collapsed
+   by measuring); before that it first hides the name beside the logo (html.nav-noname). */
+html.nav-collapsed .topbar .menu-toggle { display: block; order: 2; }
+html.nav-collapsed .topbar .mode-toggle { order: 1; margin-left: auto; }
+html.nav-collapsed #site-nav { display: none; order: 3; margin-left: 0; width: 100%; flex-direction: column; gap: 0; padding: 6px 0 4px; }
+html.nav-collapsed body.nav-open #site-nav { display: flex; }
+html.nav-collapsed #site-nav a { padding: 12px 0; border-bottom: 0; border-top: 1px solid var(--line); }
+html.nav-collapsed #site-nav a[aria-current="page"] { border-bottom: 0; }
+html.nav-collapsed .nav-pill { display: none; }
+html.nav-collapsed #site-nav.is-hovering a:not(.is-hot) { opacity: 1; }
+html.nav-noname .topbar .brand-name { display: none; }
+@media (max-width: 1260px) {
+  .topbar { top: 10px; }
+  .topbar-in { padding: 10px 16px; }
+  .hero { padding-top: 120px; }
+  .brand-coin .dg-logo { height: 30px; }
+}
+@media (max-width: 640px) {
+  .product, .media-featured { padding: 18px; }
+  .hero-bg { padding: 16px 20px; }
+  /* keep logo, light/dark icon and Menu on one row */
+  .topbar-in { column-gap: 8px; }
+  .brand { gap: 10px; }
+  .mode-toggle { width: 38px; height: 38px; }
+  .menu-toggle { padding: 9px 12px; }
+}
+@media (max-width: 420px) {
+  .brand-name { font-size: 15px; letter-spacing: .06em; }
+  .brand-coin .dg-logo { height: 22px; }
+  .brand { gap: 8px; }
+  .menu-toggle { padding: 9px 10px; }
+}
+
+/* ---------- light mode: the same design in light greys, with black text ---------- */
+html[data-mode="light"] {
+  color-scheme: light;
+  --bg: #DCDDDF; --surface: #C9CACD; --text: #0E0F11; --text-2: #2C2E32; --muted: #55585D;
+  --line: rgba(0, 0, 0, .14); --accent: #0E0F11; --accent-ink: #F4F4F2; --err: #A8231B;
+  --field-bg: rgba(255, 255, 255, .55); --field-line: rgba(0, 0, 0, .26);
+}
+html[data-mode="light"] { --logo-ink: #121519; --logo-gold: #9A7614; } /* the logo in near-black and a deeper gold */
+html[data-mode="light"] .glass { background: rgba(255, 255, 255, .45); border-color: rgba(255, 255, 255, .8); box-shadow: 0 12px 40px rgba(0, 0, 0, .07); }
+html[data-mode="light"] .topbar-in { background: rgba(240, 240, 242, .62); border-color: rgba(0, 0, 0, .08); box-shadow: 0 8px 30px rgba(0, 0, 0, .06); }
+html[data-mode="light"] .nav-pill { background: linear-gradient(160deg, rgba(255, 255, 255, .95), rgba(255, 255, 255, .55)); border-color: rgba(0, 0, 0, .1);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, .1), inset 0 1px 0 rgba(255, 255, 255, .9); }
+html[data-mode="light"] .mode-toggle:hover { background: rgba(0, 0, 0, .06); }
+html[data-mode="light"] .is-inner .page-head::before { background: #FFFFFF; opacity: .75; }
+html[data-mode="light"] .is-inner .page-head::after { background: #A9ACB1; opacity: .5; }
+html[data-mode="light"] .hero-bg { color: var(--muted); }
+html[data-mode="light"] .hero.has-photo .hero-bg::after { background: linear-gradient(90deg, rgba(220, 221, 223, .7), rgba(220, 221, 223, .1) 60%, rgba(220, 221, 223, .4)), linear-gradient(0deg, rgba(220, 221, 223, .85), transparent 45%); }
+html[data-mode="light"] .g1 { background: #FFFFFF; opacity: .8; }
+html[data-mode="light"] .g2 { background: #A9ACB1; opacity: .55; }
+html[data-mode="light"] .is-site .btn-glass { background: rgba(0, 0, 0, .04); border-color: rgba(0, 0, 0, .22); }
+html[data-mode="light"] .is-site .btn-glass:hover { background: rgba(0, 0, 0, .08); }
+html[data-mode="light"] .recent { background: rgba(255, 255, 255, .3); }
+html[data-mode="light"] .product, html[data-mode="light"] .media-featured { background: rgba(255, 255, 255, .35); }
+
+/* ---------- yellow hover highlights: the logo's gold, a touch brighter (a deeper gold in light mode) ---------- */
+:root { --hl: #E2B53E; --hl-ink: #0A0A0B; --hl-glow: rgba(226, 181, 62, .45); }
+html[data-mode="light"] { --hl: #8A6A12; --hl-ink: #FFFFFF; --hl-glow: transparent; }
+.is-site a:hover { color: var(--hl); }
+#site-nav a.is-hot { color: var(--hl); text-shadow: 0 0 18px var(--hl-glow); }
+.nav-pill { background: linear-gradient(160deg, rgba(226, 181, 62, .18), rgba(226, 181, 62, .04)); border-color: rgba(226, 181, 62, .5);
+  box-shadow: 0 6px 22px rgba(0, 0, 0, .5), 0 0 22px rgba(226, 181, 62, .14), inset 0 1px 0 rgba(255, 233, 170, .2); }
+html[data-mode="light"] .nav-pill { background: linear-gradient(160deg, rgba(255, 255, 255, .95), rgba(255, 248, 225, .6)); border-color: rgba(138, 106, 18, .45); }
+.is-site .btn-primary:hover { background: var(--hl); color: var(--hl-ink); filter: none; }
+.is-site .btn-glass:hover { color: var(--hl); border-color: var(--hl); }
+.mode-toggle:hover { color: var(--hl); border-color: var(--hl); }
+.menu-toggle:hover { color: var(--hl); border-color: var(--hl); }
+.filters button:not([aria-pressed="true"]):hover, .chips button:not([aria-pressed="true"]):hover { color: var(--hl); border-color: var(--hl); }
+.media-row-play, .player-play { transition: background .2s, color .2s, transform .2s; }
+.media-row:hover .media-row-play, .player-play:hover { background: var(--hl); color: var(--hl-ink); }
+.reel-btn:hover, .lb-btn:hover { background: rgba(226, 181, 62, .92); color: #0A0A0B; border-color: rgba(226, 181, 62, .92); }
+.album-card:hover .album-cover, .photo:hover { outline: 2px solid var(--hl); outline-offset: 3px; }
+
+/* ---------- Dark mode: pure black page, faint dark-grey outlines (Dave, December 2026) ---------- */
+html:not([data-mode="light"]) { --bg: #000000; --accent-ink: #000000; --edge: #2A2B2F; }
+html:not([data-mode="light"]) .hero-bg { background-color: #000000; }
+html:not([data-mode="light"]) .glow { display: none; }  /* no grey haze: the page stays black */
+html:not([data-mode="light"]) .hero.has-photo .hero-bg::after { background: linear-gradient(90deg, rgba(0, 0, 0, .8), rgba(0, 0, 0, .25) 60%, rgba(0, 0, 0, .55)), linear-gradient(0deg, rgba(0, 0, 0, .92), transparent 45%); }
+html:not([data-mode="light"]) .hero-card,
+html:not([data-mode="light"]) .recent { background: rgba(0, 0, 0, .6); border-color: var(--edge); }
+html:not([data-mode="light"]) .topbar-in { background: rgba(0, 0, 0, .8); border-color: var(--edge); }
+
+/* About box on the homepage (in place of Recent media) */
+.about-text { margin-top: 18px; font-size: 17px; line-height: 1.65; font-weight: 300; color: var(--text-2); }
+.about-text p { margin: 0 0 1em; }
+.about-text p:last-child { margin-bottom: 0; }
+
+/* Nine menu items in one line: slightly smaller type; below 1261px the Menu button takes over */
+html:not(.nav-collapsed) #site-nav { font-size: 16px; column-gap: 22px; }
+
+/* ---------- One gap under the menu on every page (Dave, December 2026) ----------
+   The homepage boxes and each page's title start the same distance below the menu bar: the 28px that also
+   separates the two homepage boxes. --menu-bottom is the bar's measured bottom edge (theme.js keeps it current);
+   the values here are only the first-paint fallbacks. */
+:root { --menu-gap: 28px; --menu-bottom: 78px; --head-top: calc(var(--menu-bottom) + var(--menu-gap)); }
+@media (max-width: 1260px) { :root { --menu-bottom: 72px; } }
+.hero { min-height: 0; align-items: flex-start; padding-top: var(--head-top); }
+.page-head { padding-top: var(--head-top); }
+/* the grey haze behind inner-page titles goes too: the page stays black */
+html:not([data-mode="light"]) .is-inner .page-head::before,
+html:not([data-mode="light"]) .is-inner .page-head::after { display: none; }
+/* about 1cm of space above the menu bar (38px is 1cm at the standard 96 pixels per inch), on every screen size */
+:root { --menu-top: 38px; --menu-bottom: 100px; }
+.topbar { top: var(--menu-top); }
+@media (max-width: 1260px) { :root { --menu-bottom: 100px; } .topbar { top: var(--menu-top); } }
+/* the space above the menu and the space below it (to the boxes or the page title) are the same: about 1cm */
+:root { --menu-gap: var(--menu-top); }
+/* the two homepage boxes sit the same distance apart as the menu is from them (and from the top of the window) */
+.hero-in { gap: var(--menu-gap); }
+/* The menu bar has a fixed height (64px, a touch more than its contents need at any size), so the space under it is
+   simple arithmetic: top space + bar + the same space again. An open phone menu grows past it and overlays the page. */
+:root { --bar-h: 64px; --menu-bottom: calc(var(--menu-top) + var(--bar-h)); }
+@media (max-width: 1260px) { :root { --menu-bottom: calc(var(--menu-top) + var(--bar-h)); } }
+.topbar-in { box-sizing: border-box; min-height: var(--bar-h); }
+
+/* ---------- Gambal Music tabs (Cymbal straps / Cymbal pads / 1217 Percussion) ---------- */
+.ptab-list { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 28px; }
+.ptab-list [role="tab"] { padding: 12px 20px; font-family: inherit; font-size: 16px; font-weight: 500; color: var(--text-2); background: transparent; border: 1px solid var(--line); cursor: pointer; transition: color .2s, border-color .2s, background .2s; }
+.ptab-list [role="tab"][aria-selected="true"] { color: var(--accent-ink); background: var(--accent); border-color: var(--accent); }
+.ptab-list [role="tab"]:not([aria-selected="true"]):hover { color: var(--hl); border-color: var(--hl); }
+.ptab-panel:focus-visible { outline: 2px solid var(--hl); outline-offset: 6px; }
+/* each photo shows whole, at its own shape, the same height on every tab (square product shots, a tall drum photo) */
+.ptab-panel .product-media { display: flex; align-items: center; justify-content: center; height: clamp(280px, 38vw, 460px); }
+.ptab-panel .product-media img { width: auto; max-width: 100%; height: 100%; object-fit: contain; }
+.ptab-panel .product-media .ph-slot { width: 100%; height: 100%; }
+@media (max-width: 640px) { .ptab-list [role="tab"] { padding: 10px 14px; font-size: 15px; } }
+
+/* =====================================================================================================
+   The editor (#/admin) in Stage's look (December 2026). The shared editor styles (admin.css) are a light
+   green-and-white layout; these override them for Stage only, following Stage's light/dark choice.
+   "html body.is-admin" outranks admin.css, which loads after this file.
+   ===================================================================================================== */
+html body.is-admin {
+  --a-bg: #000000; --a-panel: #07080A; --a-raise: #111215; --a-line: #2A2B2F; --a-field: #0B0C0E; --a-field-line: #3A3C41;
+  --a-text: #F1F0EC; --a-text-2: #C9C8C2; --a-muted: #A3A29D; --a-hl: #E2B53E; --a-hl-ink: #0A0A0B; --a-pri: #FFFFFF; --a-pri-ink: #000000;
+  --a-sel: rgba(226, 181, 62, .1); --logo-ink: #F5F1E9; --logo-gold: #D0A837;
+  background: var(--a-bg); color: var(--a-text);
+}
+html[data-mode="light"] body.is-admin {
+  --a-bg: #DCDDDF; --a-panel: #ECEDEE; --a-raise: #E3E4E6; --a-line: rgba(0, 0, 0, .14); --a-field: #F6F6F5; --a-field-line: rgba(0, 0, 0, .28);
+  --a-text: #0E0F11; --a-text-2: #2C2E32; --a-muted: #55585D; --a-hl: #8A6A12; --a-hl-ink: #FFFFFF; --a-pri: #0E0F11; --a-pri-ink: #F4F4F2;
+  --a-sel: rgba(138, 106, 18, .12); --logo-ink: #121519; --logo-gold: #9A7614;
+}
+html body.is-admin a { color: var(--a-text); text-underline-offset: 3px; }
+html body.is-admin a:hover { color: var(--a-hl); }
+html body.is-admin :focus-visible { outline-color: var(--a-hl); }
+
+/* side bar, top bar, notes */
+html body.is-admin .adm-side { background: var(--a-panel); border-right-color: var(--a-line); }
+html body.is-admin .adm-brand { --logo-ink: inherit; color: var(--a-text) !important; }
+html body.is-admin .adm-brand small, html body.is-admin .adm-nav-label, html body.is-admin .crumb, html body.is-admin .muted,
+html body.is-admin .hint, html body.is-admin .charcount, html body.is-admin .adm-content .lead { color: var(--a-muted); }
+html body.is-admin .adm-nav a { color: var(--a-text-2); }
+html body.is-admin .adm-nav a:hover { color: var(--a-hl); background: var(--a-raise); }
+html body.is-admin .adm-nav a[aria-current="page"] { color: var(--a-text); background: var(--a-sel); box-shadow: inset 3px 0 0 var(--a-hl); }
+html body.is-admin .nav-count { color: var(--a-hl-ink); background: var(--a-hl); }
+html body.is-admin .adm-top { background: var(--a-bg); border-bottom-color: var(--a-line); -webkit-backdrop-filter: none; backdrop-filter: none; }
+html body.is-admin .adm-demo { color: var(--a-text-2); background: var(--a-panel); border-color: var(--a-line); }
+html body.is-admin .dot-busy { background: var(--a-muted); }
+html body.is-admin .dot-warn { background: var(--a-hl); }
+
+/* panels, rows, cards */
+html body.is-admin .panel, html body.is-admin .sec-row, html body.is-admin .media-li, html body.is-admin .album-li,
+html body.is-admin .photo-ed, html body.is-admin .msg { background: var(--a-panel); border-color: var(--a-line); }
+html body.is-admin .sec-row.is-hidden { background: var(--a-bg); }
+html body.is-admin .sec-row.is-hidden .sec-menu { color: var(--a-muted); }
+html body.is-admin .sec-row.drop { outline-color: var(--a-hl); }
+html body.is-admin .drag { color: var(--a-muted); }
+html body.is-admin .grp { color: var(--a-text-2); }
+html body.is-admin .cat-row { border-bottom-color: var(--a-line); }
+html body.is-admin .badge { color: var(--a-text-2); background: var(--a-raise); }
+html body.is-admin .badge-warn, html body.is-admin .pe-img .badge { color: var(--a-hl-ink); background: var(--a-hl); }
+html body.is-admin .notice { background: var(--a-sel); border-color: var(--a-hl); }
+
+/* form fields */
+html body.is-admin input:not([type="checkbox"]):not([type="radio"]), html body.is-admin select, html body.is-admin textarea {
+  color: var(--a-text); background: var(--a-field); border-color: var(--a-field-line); color-scheme: dark; }
+html[data-mode="light"] body.is-admin input, html[data-mode="light"] body.is-admin select, html[data-mode="light"] body.is-admin textarea { color-scheme: light; }
+html body.is-admin input:focus, html body.is-admin select:focus, html body.is-admin textarea:focus { outline-color: var(--a-hl); border-color: var(--a-hl); }
+html body.is-admin input[type="checkbox"], html body.is-admin input[type="radio"] { accent-color: var(--a-hl); }
+html body.is-admin input::placeholder, html body.is-admin textarea::placeholder { color: var(--a-muted); }
+
+/* buttons: white (black in light mode) like the site's buttons; yellow on hover */
+html body.is-admin .btn-pri { color: var(--a-pri-ink) !important; background: var(--a-pri); border-color: var(--a-pri); }
+html body.is-admin .btn-pri:hover:not(:disabled) { color: var(--a-hl-ink) !important; background: var(--a-hl); border-color: var(--a-hl); }
+html body.is-admin .btn-sec, html body.is-admin .btn-ghost, html body.is-admin .btn-icon {
+  color: var(--a-text) !important; background: transparent; border-color: var(--a-field-line); }
+html body.is-admin .btn-sec { border-color: var(--a-text); }
+html body.is-admin .btn-sec:hover:not(:disabled), html body.is-admin .btn-ghost:hover:not(:disabled), html body.is-admin .btn-icon:hover:not(:disabled) {
+  color: var(--a-hl) !important; background: transparent; border-color: var(--a-hl); }
+
+/* rich text editor */
+html body.is-admin .rte-bar { background: var(--a-raise); border-color: var(--a-field-line); }
+html body.is-admin .rte-bar button { color: var(--a-text); background: var(--a-field); border-color: var(--a-field-line); }
+html body.is-admin .rte-bar button:hover { color: var(--a-hl); border-color: var(--a-hl); background: var(--a-field); }
+html body.is-admin .rte-bar button[aria-pressed="true"] { color: var(--a-pri-ink); background: var(--a-pri); border-color: var(--a-pri); }
+html body.is-admin .sep { background: var(--a-field-line); }
+html body.is-admin .rte-area { color: var(--a-text); background: var(--a-field); border-color: var(--a-field-line); }
+html body.is-admin .rte-area:focus { outline-color: var(--a-hl); }
+html body.is-admin .rte-area blockquote { border-left-color: var(--a-hl); }
+html body.is-admin .rte-fig { background: var(--a-raise); border-color: var(--a-field-line); }
+html body.is-admin .rte-fig figcaption { color: var(--a-muted); }
+html body.is-admin .fig-tools button { color: var(--a-text); background: var(--a-field); border-color: var(--a-field-line); }
+
+/* pictures, uploads, previews */
+html body.is-admin .imgpick-preview, html body.is-admin .pe-img { color: var(--a-muted); background: var(--a-raise); }
+html body.is-admin .drop { color: var(--a-text-2); background: var(--a-field); border-color: var(--a-field-line); }
+html body.is-admin .drop.over, html body.is-admin .drop:hover { color: var(--a-text); background: var(--a-sel); border-color: var(--a-hl); }
+html body.is-admin .mf-preview .ok { color: var(--a-hl-ink); background: var(--a-hl); }
+html body.is-admin .icon-grid label { color: var(--a-text-2); background: var(--a-field); border-color: var(--a-field-line); }
+html body.is-admin .icon-grid .ic { color: var(--a-text); }
+
+/* dialogs and messages */
+html body.is-admin .adm-dialog, html .adm-dialog { color: var(--a-text, #F1F0EC); background: var(--a-panel, #07080A); border-color: var(--a-line, #2A2B2F); }
+html body.is-admin .adm-dialog::backdrop { background: rgba(0, 0, 0, .72); }
+html body.is-admin .dlg-err { color: #FF9C8A; }
+html body.is-admin .adm-toast { color: var(--a-pri-ink); background: var(--a-pri); }
+html body.is-admin .adm-toast.is-bad { color: #FFFFFF; background: #B3261E; }
+@media (max-width: 860px) { html body.is-admin .adm-side { border-bottom-color: var(--a-line); } }
+/* a text page's own words above its tabs (Percussionist) */
+.tabs-lead { margin-bottom: 36px; }
+.tabs-lead:empty { display: none; }
+html body.is-admin .lrow { border-bottom-color: var(--a-line); }
+
+/* Lists on text pages (Arranger: Groups, Awards), drawn as plain tables */
+.page-lists { margin-top: 56px; display: grid; gap: 56px; }
+.page-list .sec-h { margin-bottom: 14px; }
+.info-table { width: 100%; border-collapse: collapse; font-size: 17px; }
+.info-table th { padding: 0 16px 10px 0; font-size: 12.5px; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; text-align: left; color: var(--muted, #A3A29D); border-bottom: 1px solid var(--edge, #2A2B2F); }
+.info-table td { padding: 14px 16px 14px 0; vertical-align: top; border-bottom: 1px solid var(--edge, #2A2B2F); }
+.info-table td:first-child { font-weight: 500; }
+.info-table tbody tr { transition: color .2s; }
+.info-table tbody tr:hover td { color: var(--hl); }
+html[data-mode="light"] .info-table th, html[data-mode="light"] .info-table td { border-bottom-color: rgba(0, 0, 0, .14); }
+@media (max-width: 640px) {
+  .info-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .info-table tr { display: block; padding: 12px 0; border-bottom: 1px solid var(--edge, #2A2B2F); }
+  html[data-mode="light"] .info-table tr { border-bottom-color: rgba(0, 0, 0, .14); }
+  .info-table td { display: block; padding: 2px 0; border: 0; }
+}
+/* lists shown as tabs (Instructor: Groups, Awards): the table sits in the tab panel's box */
+.list-panel { padding: 8px 28px 20px; }
+.list-panel .info-table tbody tr:last-child td { border-bottom: 0; }
+@media (max-width: 640px) { .list-panel { padding: 4px 18px 8px; } .list-panel .info-table tbody tr:last-child { border-bottom: 0; } }
+.list-panel { background: rgba(255, 255, 255, .025); border: 1px solid var(--line); }
+html[data-mode="light"] .list-panel { background: rgba(255, 255, 255, .35); }
+
+/* Podcasts: an even grid of episode cards (video, upload date, title, description, Play here / Open on YouTube) */
+.pod-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(330px, 100%), 1fr)); gap: 28px; align-items: start; }
+.pod-card { display: flex; flex-direction: column; height: 100%; background: rgba(255, 255, 255, .025); border: 1px solid var(--line); }
+html:not([data-mode="light"]) .pod-card { border-color: var(--edge); }
+html[data-mode="light"] .pod-card { background: rgba(255, 255, 255, .35); }
+.pod-body { flex: 1; display: flex; flex-direction: column; padding: 18px 22px 22px; }
+.pod-date { margin: 0 0 10px; font-size: 13px; font-weight: 500; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.pod-card h2 { margin: 0 0 10px; font-size: 22px; line-height: 1.2; font-weight: 600; letter-spacing: -.01em; }
+.pod-desc { margin: 0 0 20px; font-size: 16px; line-height: 1.6; color: var(--text-2); }
+.pod-actions { margin-top: auto; display: flex; flex-wrap: wrap; gap: 10px; }
+.pod-actions .btn { padding: 11px 18px; font-size: 15px; }
+.pod-actions .btn svg { width: 14px; height: 14px; }
+.pod-actions .btn:disabled { opacity: .55; cursor: default; }
+.is-site .pod-actions .btn-glass:hover { color: var(--hl); border-color: var(--hl); }
+.pod-card .player-play { width: 60px; height: 60px; }
+.pod-card[hidden] { display: none; }
+.pod-kind { color: var(--text-2); }
+.pod-card .player.is-empty { font-size: 14px; }
+
+/* Menu hover highlight without an outline (December 2026): just the soft yellow fill and glow.
+   The thin light line along its top edge goes too, since it read as part of the border. */
+#site-nav .nav-pill, html[data-mode="light"] #site-nav .nav-pill { border-color: transparent; }
+#site-nav .nav-pill { box-shadow: 0 6px 22px rgba(0, 0, 0, .5), 0 0 22px rgba(226, 181, 62, .14); }
+html[data-mode="light"] #site-nav .nav-pill { box-shadow: 0 6px 18px rgba(0, 0, 0, .08); }
+
+/* the shop link sits just above the artist profile link, closer than the box's usual spacing */
+.hero-card .shop-link { margin-bottom: -12px; }
+.hero-card .artist-link:hover { color: var(--hl); }
+
+/* The name on the homepage and every page title: a thin weight whose lines roughly match the "DG" in the logo
+   (about 5px at the homepage size, measured December 2026). Thin letters need less negative letter spacing. */
+.hero-card h1, .page-head h1 { font-weight: 250; letter-spacing: -.015em; }
+
+/* Homepage boxes: About widened from 380px to 440px (December 2026); the welcome box takes the rest of the row. */
+.recent.about-box { flex: 0 1 440px; }
+
+/* Menu button: a hamburger icon (three lines) instead of the word "Menu", the same size as the light/dark button.
+   When the menu is open the lines turn into an X. */
+.topbar .menu-toggle { box-sizing: border-box; width: 40px; height: 40px; padding: 0; align-items: center; justify-content: center; }
+html.nav-collapsed .topbar .menu-toggle { display: inline-flex; }
+.burger { position: relative; display: block; width: 18px; height: 12px; }
+.burger span { position: absolute; left: 0; width: 100%; height: 1.5px; background: currentColor; transition: transform .25s ease, opacity .2s ease, top .25s ease; }
+.burger span:nth-child(1) { top: 0; }
+.burger span:nth-child(2) { top: 5.25px; }
+.burger span:nth-child(3) { top: 10.5px; }
+.menu-toggle[aria-expanded="true"] .burger span:nth-child(1) { top: 5.25px; transform: rotate(45deg); }
+.menu-toggle[aria-expanded="true"] .burger span:nth-child(2) { opacity: 0; }
+.menu-toggle[aria-expanded="true"] .burger span:nth-child(3) { top: 5.25px; transform: rotate(-45deg); }
+@media (prefers-reduced-motion: reduce) { .burger span { transition: none; } }
+
+/* Homepage boxes: side by side, About stays about 440px wide; once they stack, About fills the row like the welcome box. */
+.hero-card { flex: 999 1 520px; }
+.recent.about-box { flex: 1 1 440px; }
+@media (max-width: 640px) { .topbar .menu-toggle { width: 38px; height: 38px; } }
+
+/* ===== Accessibility pass (December 2026) ===== */
+/* Light mode: a slightly deeper yellow so hovered text stays readable (4.6:1 on the light grey, was 3.7:1). */
+html[data-mode="light"] { --hl: #7A5C0C; }
+/* "Video link not added yet" placeholder: readable in light mode too. */
+html[data-mode="light"] .player.is-empty { color: var(--text-2); }
+/* Visitors who ask their device for less motion: the logo's drumsticks don't tap and nothing animates. */
+@media (prefers-reduced-motion: reduce) {
+  .dg-logo *, .burger span { animation: none !important; }
+}
+/* Footer links on phones: taller tap areas (about 44px), without changing how they look. */
+@media (max-width: 640px) {
+  .foot-links { row-gap: 0; }
+  .foot-links a { display: inline-block; padding: 10px 0; }
+}
+/* Open phone menu on a short screen (a phone turned sideways): the list scrolls inside the bar, so every page can be reached. */
+@media all {
+  html.nav-collapsed body.nav-open #site-nav { max-height: calc(100vh - var(--menu-top) - 96px); max-height: calc(100dvh - var(--menu-top) - 96px); flex-wrap: nowrap; overflow-y: auto; overscroll-behavior: contain; }
+}
+/* Groups and Awards tables on phones: each row is stacked, so the column names (Years, Result...) show before their values. */
+@media (max-width: 640px) {
+  .info-table td:not(:first-child)[data-label]:not(:empty)::before { content: attr(data-label) ": "; color: var(--text-2); }
+}
+/* The logo and name in the top bar: a taller tap area (invisible padding), so the layout doesn't move. */
+.topbar .brand a { padding-block: 8px; margin-block: -8px; }
+/* Media page cards: the date on the left and "Copy link" on the right of the top line. */
+.pod-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 32px; margin: 0 0 10px; }
+.pod-top .pod-date { margin: 0; }
+.pod-copy { flex: none; display: inline-flex; align-items: center; gap: 7px; min-height: 32px; margin-right: -4px; padding: 0 4px; font: inherit; font-size: 14px; font-weight: 500; color: var(--text-2); background: none; border: 0; cursor: pointer; transition: color .2s; }
+.pod-copy:hover { color: var(--hl); }
+.pod-copy.is-done { color: var(--text); }
+/* A shared link to one episode: the page scrolls to it (clear of the menu bar) and outlines it for a moment. */
+.pod-card { scroll-margin-top: calc(var(--menu-bottom) + 24px); transition: box-shadow .6s; }
+.pod-card.is-target { box-shadow: 0 0 0 1px var(--hl), 0 0 30px var(--hl-glow); }
+/* About David on the homepage: justified (both edges straight). Hyphenation keeps the gaps between words even in the narrow box. */
+.about-text { text-align: justify; -webkit-hyphens: auto; hyphens: auto; }
+/* ...except on phones, where the column is too narrow and justifying leaves wide gaps between words */
+@media (max-width: 480px) { .about-text { text-align: left; } }
+/* Homepage: the space above the shop/profile links matches the space between Dave's name and the buttons. The big name
+   carries extra room under its letters that grows with its size, so the links get the same extra room. */
+.hero-card { --name-size: clamp(52px, 6vw, 84px); }
+.hero-card h1 { font-size: var(--name-size); }
+.hero-card .btns + .artist-link { margin-top: calc(var(--name-size) * .119); }
+/* Homepage shop/profile links: no underline (the user, December 2026). The arrow marks them as links; they turn gold on hover. */
+.hero-card .artist-link { text-decoration: none; }
+/* Homepage buttons: both as wide as the wider one, side by side; on phones they stack, still the same width. */
+.hero-card .btns { display: inline-grid; grid-auto-flow: column; grid-auto-columns: 1fr; align-self: flex-start; }
+.hero-card .btns .btn { justify-content: center; text-align: center; }
+@media (max-width: 480px) { .hero-card .btns { grid-auto-flow: row; } }
+/* A text page's highlight box (Judge: the NJA Hall of Fame): full width, styled like the Groups and Awards boxes.
+   The first photo in it sits on the right, level with the heading; on phones it goes under the heading. */
+.page-box { margin-top: 56px; padding: 40px 44px; background: rgba(255, 255, 255, .025); border: 1px solid var(--line); }
+html[data-mode="light"] .page-box { background: rgba(255, 255, 255, .35); }
+.page-box .prose { max-width: none; display: grid; grid-template-columns: minmax(0, 1fr) min(300px, 38%); column-gap: 48px; align-items: start; }
+.page-box .prose > * { grid-column: 1; }
+.page-box .prose > h2:first-child { margin-top: 0; }
+.page-box .prose > figure:first-of-type { grid-column: 2; grid-row: 1 / span 30; margin: 6px 0 0; max-width: none; }
+.page-box .prose > :last-child { margin-bottom: 0; }
+.page-box figcaption { margin-top: 10px; font-size: 14px; line-height: 1.45; color: var(--text-2); }
+@media (max-width: 640px) {
+  .page-box { padding: 26px 20px; }
+  .page-box .prose { display: block; }
+  .page-box .prose > figure:first-of-type { max-width: 340px; margin: 20px 0 24px; }
+}
+/* A row of logos from the page text (Judge: the four circuits Dave has judged). Equal cells divided by hairlines, like the
+   boxes. Each logo covers about the same area: --ar is its width ÷ height (set when it loads), --logo-side the side of a
+   square logo. The logos are black on clear, so dark mode turns them white. */
+.logo-row { --logo-side: 116px; list-style: none; margin: 44px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.logo-row li { display: flex; align-items: center; justify-content: center; min-height: 184px; padding: 26px 20px; border-left: 1px solid var(--line); }
+.logo-row li:nth-child(4n + 1) { border-left: 0; }
+.logo-row li:nth-child(n + 5) { border-top: 1px solid var(--line); }
+.logo-row img { display: block; height: auto; width: min(100%, calc(var(--logo-side) * sqrt(var(--ar, 1)))); opacity: 0; transition: opacity .3s; }
+.logo-row img[style*="--ar"] { opacity: 1; }
+html:not([data-mode="light"]) .logo-row img { filter: invert(1); }
+.logo-row + .page-box { margin-top: 56px; }
+@media (max-width: 960px) {
+  .logo-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .logo-row li:nth-child(4n + 1) { border-left: 1px solid var(--line); }
+  .logo-row li:nth-child(2n + 1) { border-left: 0; }
+  .logo-row li:nth-child(n + 3) { border-top: 1px solid var(--line); }
+}
+@media (max-width: 520px) {
+  .logo-row { --logo-side: 84px; margin-top: 32px; }
+  .logo-row li { min-height: 132px; padding: 20px 14px; }
+}
+@media (prefers-reduced-motion: reduce) { .logo-row img { transition: none; } }
+/* the editor shows these logos in its dark theme too */
+html body.is-admin .rte-fig img[src*="assets/img/logo-"] { filter: invert(1); }
+/* the logo row is closed on all four sides; on phones its cells are squares */
+.logo-row { border: 1px solid var(--line); }
+@media (max-width: 520px) { .logo-row li { aspect-ratio: 1; min-height: 0; } }
+/* page text runs the full width of the page on every page (no narrow reading column), level with the boxes and logo rows */
+.prose { max-width: none; }
+/* each logo cell is filled by its link (or a plain box when the logo has none); pointing at a linked logo outlines its cell
+   in the highlight colour, like the other buttons */
+.logo-row li { padding: 0; align-items: stretch; justify-content: stretch; }
+.logo-row .logo-cell { flex: 1; display: flex; align-items: center; justify-content: center; padding: 26px 20px; transition: box-shadow .2s, background-color .2s; }
+.logo-row a.logo-cell:hover { box-shadow: inset 0 0 0 1px var(--hl); background: rgba(255, 255, 255, .03); }
+.logo-row a.logo-cell:focus-visible { outline: 2px solid var(--hl); outline-offset: -2px; }
+html[data-mode="light"] .logo-row a.logo-cell:hover { background: rgba(0, 0, 0, .03); }
+@media (max-width: 520px) { .logo-row .logo-cell { padding: 20px 14px; } }
+@media (prefers-reduced-motion: reduce) { .logo-row .logo-cell { transition: none; } }
+/* page titles (every page but the homepage): smaller, so the page's content starts higher. They stay as each page's main
+   heading for phones (where the menu is folded away), screen readers and search engines. */
+.page-head { padding-bottom: 28px; }
+.page-head h1 { font-size: clamp(32px, 3.4vw, 44px); line-height: 1.1; }
+/* product photos: a photo with a clear background (the cymbal straps and pads) sits on white in light mode and on flat
+   grey in dark mode. The picture keeps its own shape (no letterboxing), so the grey covers exactly the photo's square. */
+.ptab-panel .product-media img { height: auto; max-height: 100%; background: #FFFFFF; }
+html:not([data-mode="light"]) .ptab-panel .product-media img { background: #8C8C8C; }
+/* product photos open larger in the photo viewer when clicked; the photo itself is the button */
+.product-zoom { display: flex; align-items: center; justify-content: center; height: 100%; max-width: 100%; padding: 0; margin: 0; font: inherit; color: inherit; background: none; border: 0; cursor: zoom-in; }
+.product-zoom img { transition: outline-color .2s; outline: 2px solid transparent; outline-offset: 3px; }
+.product-zoom:hover img { outline-color: var(--hl); }
+.product-zoom:focus-visible { outline: none; }
+.product-zoom:focus-visible img { outline-color: var(--hl); }
+/* in the viewer, a product photo with a clear background keeps the grey (dark mode) or white (light mode) behind it */
+.lightbox.lb-product .lb-stage img { background: #FFFFFF; cursor: zoom-out; }
+html:not([data-mode="light"]) .lightbox.lb-product .lb-stage img { background: #8C8C8C; }
+@media (prefers-reduced-motion: reduce) { .product-zoom img { transition: none; } }
+/* the Media page's Gallery tab: its photo grid without the "Pictures" heading (the tab names it; screen readers still get it) */
+.media-panel .sec-photos { margin-top: 0; }
+.media-panel .sec-photos > .sec-h { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+/* logo row, any number of logos: one column per logo (up to 5) on wide screens, 2 on narrower ones, where an odd last
+   logo takes the whole bottom row. Lines: the row draws its top and left edges, each cell its right and bottom edges. */
+.logo-row { --logo-side: 108px; grid-template-columns: repeat(var(--cols, 4), minmax(0, 1fr)); border-width: 1px 0 0 1px; }
+.logo-row li, .logo-row li:nth-child(n) { border-style: solid; border-color: var(--line); border-width: 0 1px 1px 0; }
+.logo-row .logo-cell { padding: 26px 14px; }
+@media (max-width: 960px) {
+  .logo-row { --logo-side: 116px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .logo-row li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+}
+@media (max-width: 520px) {
+  .logo-row { --logo-side: 84px; }
+  .logo-row .logo-cell { padding: 20px 14px; }
+  .logo-row li:last-child:nth-child(odd) { aspect-ratio: 2 / 1; }
+}
+
+/* Links page: one list of links in a grey box, each row a picture, the name and a short line, and where it goes.
+   The whole row is the link; on hover it gets the gold edge like the logos on Judge. */
+.link-list { list-style: none; margin: 40px 0 0; padding: 0; border: 1px solid var(--line); background: rgba(255, 255, 255, .025); }
+html[data-mode="light"] .link-list { background: rgba(255, 255, 255, .35); }
+.link-item + .link-item { border-top: 1px solid var(--line); }
+.link-row { display: grid; grid-template-columns: 96px minmax(0, 1fr) auto; align-items: center; gap: 28px; padding: 18px 28px; color: inherit; text-decoration: none; transition: box-shadow .2s, background-color .2s; }
+a.link-row:hover, a.link-row:focus-visible { box-shadow: inset 0 0 0 1px var(--hl); background: rgba(255, 255, 255, .03); outline: none; }
+.link-item.is-target .link-row { box-shadow: inset 0 0 0 1px var(--hl); }
+.link-thumb { width: 96px; height: 96px; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+.link-thumb img { display: block; max-width: 100%; max-height: 100%; }
+.link-thumb.is-photo img { width: 100%; height: 100%; object-fit: cover; }
+.link-thumb.is-cutout { background: #FFFFFF; }
+html:not([data-mode="light"]) .link-thumb.is-cutout { background: #8C8C8C; }
+.link-thumb.is-logo { padding: 6px; }
+html:not([data-mode="light"]) .link-thumb.is-logo img { filter: invert(1); }
+.link-thumb.is-text { border: 1px solid var(--line); font-size: 22px; font-weight: 600; letter-spacing: .04em; color: var(--text); }
+.link-text { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.link-name { font-size: 19px; font-weight: 600; color: var(--text); }
+.link-desc { color: var(--text-2); line-height: 1.6; }
+.link-go { white-space: nowrap; font-size: 15px; color: var(--text-2); transition: color .2s; }
+a.link-row:hover .link-name, a.link-row:hover .link-go, a.link-row:focus-visible .link-go { color: var(--hl); }
+.link-list + .page-box, .link-list + .page-lists { margin-top: 56px; }
+@media (max-width: 640px) {
+  .link-list { margin-top: 28px; }
+  .link-row { grid-template-columns: 64px minmax(0, 1fr); gap: 6px 18px; padding: 16px 18px; }
+  .link-thumb { width: 64px; height: 64px; grid-row: span 2; }
+  .link-thumb.is-text { font-size: 16px; }
+  .link-name { font-size: 17px; }
+  .link-go { grid-column: 2; font-size: 14px; }
+}
+@media (prefers-reduced-motion: reduce) { .link-row, .link-go { transition: none; } }
+
+/* Home: a photo of David on the right of the welcome box, edge to edge. The name and the line above it are sized to
+   the room left beside the photo, so each stays on one line (the box's width is the container: cqi units). */
+.hero-card.has-portrait { flex-direction: row; gap: 0; padding: 0; overflow: hidden; }
+.hero-card.has-portrait .hero-main { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 24px; padding: clamp(28px, 3.6vw, 48px); container-type: inline-size; }
+.hero-portrait { flex: 0 0 31%; position: relative; margin: 0; min-height: 100%; border-left: 1px solid var(--edge, var(--line)); }
+.hero-portrait img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 60% 22%; display: block; }
+.hero-card.has-portrait { --name-size: min(84px, 15cqi); }
+.hero-card.has-portrait h1, .hero-card.has-portrait .eyebrow { white-space: nowrap; }
+.hero-card.has-portrait .eyebrow { font-size: min(14px, 2.95cqi); }
+@media (max-width: 640px) {
+  .hero-card.has-portrait { flex-direction: column-reverse; }
+  .hero-portrait { flex: none; aspect-ratio: 1; min-height: 0; border-left: 0; border-bottom: 1px solid var(--edge, var(--line)); }
+  .hero-portrait img { object-position: 60% 18%; }
+}
+/* with the photo the welcome box needs more room: the About box moves below it sooner (at about 1180px and narrower) */
+.hero-card.has-portrait { flex: 999 1 700px; }
+/* Home photo, revised (December 18): a 4:5 portrait in the top-right corner of the welcome box, beside the logo, the line
+   above the name, the name and the buttons; the two links below run the full width. On phones it sits beside the logo. */
+.hero-card.has-portrait { flex-direction: column; }
+.hero-card.has-portrait .hero-main { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 32px; row-gap: 24px; align-content: start;
+  --pw: min(212px, 30cqi); --tw: calc(100cqi - var(--pw) - 32px); }
+.hero-card.has-portrait .hero-main > * { grid-column: 1 / -1; }
+.hero-card.has-portrait .hero-main > .hero-logo, .hero-card.has-portrait .hero-main > .eyebrow,
+.hero-card.has-portrait .hero-main > h1, .hero-card.has-portrait .hero-main > .btns { grid-column: 1; }
+.hero-card.has-portrait .hero-main > .hero-portrait { grid-column: 2; grid-row: 1 / span 4; align-self: start; }
+.hero-portrait { flex: none; width: var(--pw); aspect-ratio: 4 / 5; min-height: 0; border: 1px solid var(--edge, var(--line)); overflow: hidden; }
+.hero-portrait img { object-position: 60% 30%; }
+.hero-card.has-portrait { --name-size: min(84px, calc(var(--tw) * .15)); }
+.hero-card.has-portrait .eyebrow { font-size: min(14px, calc(var(--tw) * .0295)); }
+@media (max-width: 640px) {
+  .hero-card.has-portrait { flex-direction: column; }
+  .hero-card.has-portrait .hero-main { --pw: 112px; --tw: 100cqi; padding: 24px 22px 28px; }
+  .hero-card.has-portrait .hero-main > .hero-portrait { grid-row: 1; border: 1px solid var(--edge, var(--line)); aspect-ratio: 4 / 5; }
+  .hero-card.has-portrait .hero-main > .eyebrow, .hero-card.has-portrait .hero-main > h1, .hero-card.has-portrait .hero-main > .btns { grid-column: 1 / -1; }
+  .hero-card.has-portrait .eyebrow { letter-spacing: .07em; font-size: min(14px, calc(var(--tw) * .036)); }
+  .hero-portrait img { object-position: 60% 30%; }
+}
+.hero-card.has-portrait .hero-main { --name-size: min(84px, calc(var(--tw) * .15)); } /* set where --tw is known */
+
+/* Judge: the row of logos below the NJA Hall of Fame box (logosLast) */
+.page-box + .logo-row { margin-top: 56px; }
+@media (max-width: 640px) { .page-box + .logo-row { margin-top: 32px; } }
+
+/* Text tabs (Judge, Arranger, Instructor): the gap from the tabs down to the text matches the gap from the page's
+   introduction down to the tabs (36px; the tab bar itself keeps 28px below it, so 8px more here) */
+.ptab-panel > .tab-page { padding-top: 8px; }
+
+/* Even spacing under page titles: the visible gap from the title down to the first paragraph is the site's standard gap,
+   and the gap from that paragraph down to whatever follows (the tabs, the link list, the contact form) matches it. Gaps
+   are judged by what the eye sees: from the last line of text to the next box, or from a box to the next line of text. */
+.page-intro > :last-child { margin-bottom: 0; }
+.page-head + .page-body > .prose:first-child { margin-top: -6px; }
+.page-head + .page-body > .contact-form:first-child { margin-top: -6px; }
+.tabs-lead { margin-bottom: 28px; }
+.link-list { margin-top: 28px; }
+.ptab-panel > .tab-page { padding-top: 2px; }
+/* Percussionist text tabs: the gap from the opening paragraph down to the lists' first heading (Arranger, Instructor) or to
+   the highlight box (Judge) matches the gap under the page title, judged by what the eye sees */
+.tab-page > .prose + .page-lists { margin-top: 21px; }
+.tab-page > .prose + .page-box { margin-top: 28px; }
+/* ...and the gap from the highlight box down to the logo row (Judge) matches too, on every screen size */
+.tab-page > .page-box + .logo-row { margin-top: 36px; }
+
+/* Home: the welcome box's inner margins match the About David box (32px at the top and sides, 28px at the bottom).
+   Phones keep their own slightly tighter margins (set above). */
+@media (min-width: 641px) { .hero-card.has-portrait .hero-main { padding: 32px 32px 28px; } }
+/* When the welcome box is stretched to the About box's height (side by side), the two links below the buttons sit at the
+   bottom of the box, so the spare room falls between the buttons and the links rather than under the links */
+@media (min-width: 641px) {
+  .hero-card.has-portrait .hero-main { grid-template-rows: repeat(4, auto) 1fr; }
+  .hero-card.has-portrait .hero-main > .btns + .artist-link { align-self: end; }
+}
+/* Welcome box: even visible gaps from the logo (on phones, the photo) to the line above the name, from that line to the
+   name, and from the name to the two buttons: 32px on larger screens, 24px on phones. The gaps are measured from the
+   edge of the logo or button to the letters themselves, so each margin takes off the room above and below the text
+   (in em, because the name and the line above it change size with the box). */
+.hero-card.has-portrait .hero-main { --hg: 32px; }
+@media (max-width: 640px) { .hero-card.has-portrait .hero-main { --hg: 24px; } }
+.hero-card.has-portrait .hero-main > .eyebrow { margin-top: calc(var(--hg) - 24px - .42em); margin-bottom: -.38em; }
+.hero-card.has-portrait .hero-main > h1 { margin-top: calc(var(--hg) - 24px - .165em); margin-bottom: -.11em; }
+.hero-card.has-portrait .hero-main > .btns { margin-top: calc(var(--hg) - 30px); }
+
+/* Footer: the space from the line at the top of the footer down to the logo and links (and below them) is the same as
+   the space under the menu bar (--menu-gap, about 1cm), on every page and screen size */
+/* (the logo is 4px shorter than the name and copyright line beside it and sits centred on them, hence the 4px) */
+.foot-in { padding-top: calc(var(--menu-gap) - 4px); padding-bottom: calc(var(--menu-gap) - 4px); }
+
+/* Links page: a logo with its own dark-theme file (the Steve Weiss Music yeti) shows that file on the dark theme
+   instead of being turned light-on-dark */
+.link-thumb .logo-dark { display: none; }
+html:not([data-mode="light"]) .link-thumb .logo-light { display: none; }
+html:not([data-mode="light"]) .link-thumb.is-logo img.logo-dark { display: block; filter: none; }

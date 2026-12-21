@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Site editor · David Gambal</title>
+<link rel="icon" href="../assets/logo/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/brand/favicon-48.png" sizes="48x48" type="image/png">
+<link rel="icon" href="../assets/brand/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../assets/brand/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..700&amp;display=swap">
+<link rel="stylesheet" href="../assets/base.css">
+<link rel="stylesheet" href="../assets/theme.css">
+<link rel="stylesheet" href="../assets/admin.css">
+<script>
+  // The site editor. It shares the website's code (one folder up) and opens on the editor screen.
+  window.SITE_BASE = '../';
+  window.IS_EDITOR = true;
+  (function () {
+    // GitHub sign-in comes back here as #token=... (or #error=...). Keep the token for this tab only, then
+    // take it out of the address bar.
+    var h = location.hash.replace(/^#/, '');
+    if (/^(token|error)=/.test(h)) {
+      var p = new URLSearchParams(h);
+      try {
+        if (p.get('token')) sessionStorage.setItem('gambal-gh-token', p.get('token'));
+        if (p.get('error')) sessionStorage.setItem('gambal-gh-error', p.get('error'));
+      } catch (e) { /* storage blocked: the sign-in screen shows again */ }
+      history.replaceState(null, '', location.pathname + '#/admin');
+    } else if (!h || h === '/') {
+      history.replaceState(null, '', location.pathname + '#/admin');
+    }
+  })();
+</script>
+</head>
+<body class="is-admin">
+<div id="app"><noscript>The site editor needs JavaScript turned on.</noscript></div>
+<script src="../assets/config.js"></script>
+<script src="../assets/theme.js"></script>
+<script src="../assets/content.js"></script>
+<script src="../assets/core.js"></script>
+<script src="../assets/site.js"></script>
+<script src="../assets/admin.js"></script>
+</body>
+</html>
