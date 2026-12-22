@@ -4,7 +4,7 @@ compatibility_date = "2026-11-01"
 
 [vars]
 # Public values. The client secret is stored separately with `npx wrangler secret put GITHUB_CLIENT_SECRET`.
-GITHUB_CLIENT_ID = "REPLACE_WITH_GITHUB_APP_CLIENT_ID"
+GITHUB_CLIENT_ID = "Iv23liTapW7qtzsKtfqs"
 # The only GitHub account allowed to edit (Dave's GitHub username)
 ALLOWED_LOGIN = "7jcmhp7tr6-cpu"
 # The only pages allowed to receive a sign-in: the live editor, and the local test copy (tools/serve.ps1, port 8410)
