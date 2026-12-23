@@ -1,615 +1,614 @@
 {
-  "version": 2,
-  "settings": {
-    "siteTitle": "David Gambal",
-    "seoDescription": "David Gambal: percussionist, arranger, instructor and judge. Gambal Music cymbal straps and pads, the history of Gambal Manufacturing, podcasts and videos.",
-    "contactEmail": "",
-    "social": {
-      "youtube": "",
-      "instagram": "",
-      "facebook": ""
-    },
-    "footerLink": {
-      "label": "Cymbal straps/pads",
-      "url": "https://www.steveweissmusic.com/collections/vendors?q=Gambal%20Music"
-    },
-    "artistLink": {
-      "label": "Innovative Percussion Artist Profile",
-      "url": "https://www.innovativepercussion.com/artists/david_gambal"
-    }
+ "version": 2,
+ "settings": {
+  "siteTitle": "David Gambal",
+  "seoDescription": "David Gambal: percussionist, arranger, instructor and judge. Gambal Music cymbal straps and pads, the history of Gambal Manufacturing, podcasts and videos.",
+  "contactEmail": "",
+  "social": {
+   "youtube": "",
+   "instagram": "",
+   "facebook": ""
   },
-  "home": {
-    "eyebrow": "Percussionist · Arranger · Instructor · Judge",
-    "heading": "David Gambal",
-    "welcome": "",
-    "primaryLabel": "Watch & listen",
-    "secondaryLabel": "Get in touch",
-    "heroImage": "",
-    "recentMode": "auto",
-    "recentIds": [],
-    "aboutTitle": "About David",
-    "about": "David Gambal has spent more than 40 years in the marching arts as a percussion arranger, instructor, judge, clinician and performer. He marched with the Bridgemen when they won three straight DCI Best Percussion titles (1980–82), and has judged for DCA, NJA, WGI and KIDA.\n\nAs an arranger and instructor, Dave has helped bands to 18 Atlantic Coast Championship titles and eight Best Percussion awards, and his indoor lines have won KIDA and TIA championships. He also owns Gambal Music, maker of leather cymbal straps and pads, and co-founded Gambal Manufacturing.",
-    "shopLink": {
-      "label": "Buy Gambal Music cymbal straps/pads at Steve Weiss Music",
-      "url": "https://www.steveweissmusic.com/collections/vendors?q=Gambal%20Music"
-    },
-    "portrait": "assets/img/david-gambal-portrait.jpg",
-    "portraitAlt": "David Gambal, smiling, holding a pair of drumsticks"
+  "footerLink": {
+   "label": "Cymbal straps/pads",
+   "url": "https://www.steveweissmusic.com/collections/vendors?q=Gambal%20Music"
   },
-  "sections": [
+  "artistLink": {
+   "label": "Innovative Percussion Artist Profile",
+   "url": "https://www.innovativepercussion.com/artists/david_gambal"
+  }
+ },
+ "home": {
+  "eyebrow": "Percussionist · Arranger · Instructor · Judge",
+  "heading": "David Gambal",
+  "welcome": "",
+  "primaryLabel": "Watch & listen",
+  "secondaryLabel": "Get in touch",
+  "heroImage": "",
+  "recentMode": "auto",
+  "recentIds": [],
+  "aboutTitle": "About David",
+  "about": "With more than four decades of experience as a percussion arranger, educator, adjudicator, clinician, and performer, David Gambal has dedicated his musical career to the advancement of percussion education and the marching arts. His contributions span virtually every aspect of the activity, from performing with championship drum corps and developing award-winning percussion programs to adjudicating some of the finest ensembles in the country.\n\nIn 2026, Gambal was inducted into the National Judges Association Hall of Fame, recognizing his distinguished contributions to music adjudication. With more than 40 years of judging experience, he has served as an adjudicator for Drum Corps Associates (DCA), the National Judges Association (NJA), Tournament of Bands (TOB), Tournament Indoor Association (TIA), Winter Guard International (WGI), and the Keystone Indoor Drill Association (KIDA). These experiences have provided him with the opportunity to observe, evaluate, and learn from exceptional performers and programs throughout the marching activity.\n\nAs a percussion arranger and instructor, Gambal has enjoyed an extensive history of competitive success. His percussion sections have earned the Tournament of Bands Atlantic Coast Championship Best Percussion award across all four competitive group-size divisions. Throughout his career, Gambal has served as the percussion arranger and instructor for ensembles earning 18 Atlantic Coast Championship overall band titles and eight Atlantic Coast Best Percussion titles. His indoor percussion ensembles have also achieved championship success, earning Keystone Indoor Drill Association (KIDA) Concert and Marching Championships, as well as Tournament Indoor Association (TIA) Concert and Marching Championships.\n\nBeyond competitive achievements, Gambal believes the true value of percussion education extends well beyond the rehearsal room and performance field. His philosophy centers on challenging students while providing them with attainable musical goals, allowing performers to experience the satisfaction, excitement, and personal rewards of successful performances. Equally important to him is helping young musicians recognize how the discipline, preparation, teamwork, and perseverance developed through music can translate into valuable lessons for everyday life.\n\nGambal's performance background includes four years as a member of the legendary Bridgemen Drum & Bugle Corps of Bayonne, New Jersey, performing on cymbals and toms. During his tenure, the Bridgemen captured Drum Corps International's Best Percussion Trophy in three consecutive years: 1980, 1981, and 1982. His brother, Dan, was also a member of the corps' 1980 championship percussion section. Gambal's drum corps experience also includes performing with the Minute Men Drum & Bugle Corps of Old Forge, Pennsylvania, and the Royal Brigade Drum & Bugle Corps of Meadowlands, New Jersey. He later returned to his Bridgemen roots as a member of the Bridgemen Alumni Drum & Bugle Corps from 2005 through 2009 and again for the ensemble's final season in 2016.\n\nHis contributions to the drum corps activity have extended beyond performing. Gambal has served as a percussion arranger and instructor for both the Bridgemen and Westshoremen Drum & Bugle Corps. He has also provided consultation for the Brigadiers Drum & Bugle Corps of Syracuse, New York, and the Caballeros Drum & Bugle Corps of Hawthorne, New Jersey.\n\nThroughout his educational career, Gambal has served as a percussion arranger and instructor for numerous high school marching band programs, including Lake-Lehman High School in Lehman, Pennsylvania; West Deptford High School in West Deptford, New Jersey; Pocono Mountain High School in Swiftwater, Pennsylvania; Pocono Mountain West High School in Pocono Summit, Pennsylvania; Montrose Area High School in Montrose, Pennsylvania; Dallas High School in Dallas, Pennsylvania; Pittston Area High School in Pittston, Pennsylvania; Hazleton Area High School in Hazleton, Pennsylvania; and John S. Fine High School in Nanticoke, Pennsylvania.\n\nGambal has also shared his knowledge and experience as a featured clinician for the Percussive Arts Society, the Pennsylvania Music Educators Association, and numerous other organizations. His arranging experience includes serving on the staff of Pocono Marching Concepts, and he continues to contribute as a percussion arranger for GL Designs LLC. creating custom percussion arrangements for some of its clients. He also remains active working with high school percussion programs and presenting educational clinics upon request.\n\nHis involvement in the percussion industry extends into business and product development. Gambal is the owner of Gambal Music, a percussion retail company that manufactures Gambal Music Leather Cymbal Straps and Pads. He was also a co-founder of Gambal Manufacturing, a percussion implement and accessory manufacturer. These experiences have given him a valuable perspective on the percussion industry from both the performer’s and manufacturer's viewpoints.\n\nWhile much of his professional career has centered on marching percussion, Gambal continues to enjoy making music in a variety of settings. He performs on drumset with Unpolished-The Band, a local four-piece group performing music from the 1970s, 1980s, and contemporary favorites. His wife, Laura, performs alongside him on bass guitar. He also occasionally lends his talents to local church performances.\n\nFor Gambal, the greatest rewards of a lifetime in music have never been limited to trophies or championships. They come from the energy and enthusiasm of performers who discover what they can accomplish through dedication and hard work. Having experienced those extraordinary moments himself, he remains passionate about helping others discover the personal satisfaction that comes from preparing, performing, and sharing music.\n\nGambal has been a proud endorser of Innovative Percussion for more than 15 years, with a relationship extending back to 1993, when he first met company founder and president Erik Johnson during the company's early years. His appreciation for Innovative Percussion products is rooted in their quality, consistency, and variety, qualities he values as a performer, educator, and arranger. He is proud to represent a company whose products support percussionists throughout their musical journeys.",
+  "shopLink": {
+   "label": "Buy Gambal Music cymbal straps/pads at Steve Weiss Music",
+   "url": "https://www.steveweissmusic.com/collections/vendors?q=Gambal%20Music"
+  },
+  "portrait": "assets/img/david-gambal-portrait.jpg",
+  "portraitAlt": "David Gambal, smiling, holding a pair of drumsticks"
+ },
+ "sections": [
+  {
+   "id": "s-music",
+   "type": "products",
+   "slug": "gambal-music",
+   "title": "Gambal Music",
+   "menuTitle": "Gambal Music",
+   "visible": true,
+   "html": "<p>David is the owner of Gambal Music, which manufactures leather cymbal straps and pads. David was also the co-founder of Gambal Manufacturing, a percussion mallet and accessory manufacturer.</p>",
+   "products": [
     {
-      "id": "s-music",
-      "type": "products",
-      "slug": "gambal-music",
-      "title": "Gambal Music",
-      "menuTitle": "Gambal Music",
-      "visible": true,
-      "html": "<p>David is the owner of Gambal Music, which manufactures leather cymbal straps and pads. David was also the co-founder of Gambal Manufacturing, a percussion mallet and accessory manufacturer.</p>",
-      "products": [
-        {
-          "id": "pr1",
-          "name": "Cymbal straps",
-          "image": "assets/img/gambal-cymbal-straps.png",
-          "description": "A line or two about the straps goes here: what makes them different, materials, and who they are for.",
-          "buttonLabel": "Buy at Steve Weiss Music",
-          "url": "https://www.steveweissmusic.com/products/gambal-music-cymbal-straps-1-pair",
-          "imageAlt": "A pair of black leather Gambal Music cymbal straps"
-        },
-        {
-          "id": "pr-pads",
-          "name": "Cymbal pads",
-          "image": "assets/img/gambal-cymbal-pads.png",
-          "imageAlt": "A pair of black leather Gambal Music cymbal pads",
-          "description": "A line or two about the pads goes here: what they're made of, and how they go with the straps.",
-          "buttonLabel": "Buy at Steve Weiss Music",
-          "url": "https://www.steveweissmusic.com/products/gambal-music-cymbal-pads-1pair"
-        }
-      ],
-      "productsHeading": "",
-      "photos": []
+     "id": "pr1",
+     "name": "Cymbal straps",
+     "image": "assets/img/gambal-cymbal-straps.png",
+     "description": "A line or two about the straps goes here: what makes them different, materials, and who they are for.",
+     "buttonLabel": "Buy at Steve Weiss Music",
+     "url": "https://www.steveweissmusic.com/products/gambal-music-cymbal-straps-1-pair",
+     "imageAlt": "A pair of black leather Gambal Music cymbal straps"
     },
     {
-      "id": "s-percussionist",
-      "type": "page",
-      "slug": "percussionist",
-      "title": "Percussionist",
-      "menuTitle": "Percussionist",
-      "visible": true,
-      "html": "<p>As a performer, David was a member of the percussion section of the infamous Bridgemen Drum &amp; Bugle Corps, Bayonne, New Jersey for 4 years. During his time, the Bridgemen won the Drum Corps International’s Best Percussion Trophy in 1980, 1981, and 1982. David has continued to perform throughout his life, and is now a member of the band Unpolished with his beautiful wife Laura, who plays bass. Unpolished plays throughout NEPA.</p>",
-      "tabs": [
-        {
-          "id": "tab-performing",
-          "name": "Performer",
-          "image": "https://images.unsplash.com/photo-1549223565-49541e8416dc?auto=format&fit=max&q=75&w=1800",
-          "imageAlt": "Sample photo: a drummer playing on stage",
-          "description": "David's performing goes here: ensembles, venues and highlights.\n\nA second short paragraph can follow.",
-          "buttonLabel": "",
-          "url": ""
-        }
-      ],
-      "tabOrder": [
-        "arranger",
-        "instructor",
-        "consultant",
-        "judge",
-        "performer"
-      ]
-    },
-    {
-      "id": "s-judge",
-      "type": "page",
-      "slug": "judge",
-      "title": "Judge",
-      "menuTitle": "Judge",
-      "visible": true,
-      "html": "<p>David has judged for the National Judges Association (NJA), Drum Corps Associates (DCA), Winter Guard International (WGI), the Keystone Indoor Drill Association (KIDA) and the Philadelphia Mummers String Band Association (PMSBA), evaluating some of the finest programs in the marching arts.</p><figure data-img=\"assets/img/logo-tob-tia.png\" data-href=\"https://njatob.org/\"><img data-img=\"assets/img/logo-tob-tia.png\" alt=\"Tournament of Bands and Tournament Indoor Association (NJA)\"></figure><figure data-img=\"assets/img/logo-dca.png\" data-href=\"https://dcacorps.org/\"><img data-img=\"assets/img/logo-dca.png\" alt=\"Drum Corps Associates (DCA)\"></figure><figure data-img=\"assets/img/logo-wgi.png\" data-href=\"https://www.wgi.org/\"><img data-img=\"assets/img/logo-wgi.png\" alt=\"Winter Guard International (WGI)\"></figure><figure data-img=\"assets/img/logo-kida.png\" data-href=\"https://www.wgi.org/circuit_partner/keystone-indoor-drill-association/\"><img data-img=\"assets/img/logo-kida.png\" alt=\"Keystone Indoor Drill Association (KIDA)\"></figure><figure data-img=\"assets/img/logo-pmsba.png\" data-href=\"https://www.pmsba.org/\"><img data-img=\"assets/img/logo-pmsba.png\" alt=\"Philadelphia Mummers String Band Association (PMSBA)\"></figure>",
-      "boxHtml": "<h2>NJA Hall of Fame, Class of 2026</h2><figure data-img=\"assets/img/gambal-nja-hall-of-fame-2026.jpg\"><img data-img=\"assets/img/gambal-nja-hall-of-fame-2026.jpg\" alt=\"David Gambal speaking at a microphone\"><figcaption>David at his NJA Hall of Fame induction, July 2026</figcaption></figure><p>In July 2026, David was inducted into the National Judges Association Hall of Fame as a member of its Class of 2026. The NJA, the judging association for Tournament of Bands and Tournament Indoor Association events, gives the honor for a lifetime of service and dedication to the association and to the marching arts.</p><p><a href=\"https://njatob.org/nja-hall-of-fame-announces-the-class-of-2026/\">Read the NJA announcement →</a></p>",
-      "tabOf": "s-percussionist",
-      "logosLast": true
-    },
-    {
-      "id": "s-arranger",
-      "type": "page",
-      "slug": "arranger",
-      "title": "Arranger",
-      "menuTitle": "Arranger",
-      "visible": true,
-      "html": "<p>David's arranging goes here: the kinds of groups he writes for, and a few arrangements to listen to.</p><p>The groups below are sample entries for now.</p>",
-      "lists": [
-        {
-          "id": "list-groups",
-          "title": "Groups",
-          "columns": [
-            "School",
-            "Years"
-          ],
-          "rows": [
-            [
-              "John Doe High School",
-              "1992–1994; 1997–2024"
-            ],
-            [
-              "Jane Doe Regional High School",
-              "1995–2003"
-            ],
-            [
-              "Maple Ridge High School",
-              "2001–2009; 2015–2019"
-            ],
-            [
-              "Riverbend Area High School",
-              "2008–2016"
-            ],
-            [
-              "Cedar Valley High School",
-              "2012–2018"
-            ],
-            [
-              "Northfield Township High School",
-              "2019–2024"
-            ]
-          ]
-        }
-      ],
-      "tabOf": "s-percussionist"
-    },
-    {
-      "id": "s-instructor",
-      "type": "page",
-      "slug": "instructor",
-      "title": "Instructor",
-      "menuTitle": "Instructor",
-      "visible": true,
-      "html": "<p>David's teaching goes here: students, programs, clinics and masterclasses.</p><p>The groups and awards below are sample entries for now.</p>",
-      "lists": [
-        {
-          "id": "list-instructor-groups",
-          "title": "Groups",
-          "columns": [
-            "School",
-            "Years"
-          ],
-          "rows": [
-            [
-              "John Doe High School",
-              "1995–2000; 2017–2021"
-            ],
-            [
-              "Jane Doe Regional High School",
-              "2002–2006"
-            ],
-            [
-              "Maple Ridge High School",
-              "2009–2013"
-            ],
-            [
-              "Riverbend Area High School",
-              "2014–2018"
-            ],
-            [
-              "Northfield Township High School",
-              "2020–2024"
-            ],
-            [
-              "Oakwood Hills High School",
-              "2022–2024"
-            ]
-          ]
-        },
-        {
-          "id": "list-awards",
-          "title": "Awards",
-          "columns": [
-            "Year",
-            "Group",
-            "Result"
-          ],
-          "rows": [
-            [
-              "2023",
-              "Northfield Township High School",
-              "Overall 1st, Percussion 1st"
-            ],
-            [
-              "2019",
-              "John Doe High School",
-              "Overall 2nd, Percussion 1st"
-            ],
-            [
-              "2016",
-              "Riverbend Area High School",
-              "Percussion 1st"
-            ],
-            [
-              "2011",
-              "Maple Ridge High School",
-              "Overall 1st, Music 2nd"
-            ],
-            [
-              "2004",
-              "Jane Doe Regional High School",
-              "Overall 3rd, Percussion 1st"
-            ],
-            [
-              "1997",
-              "John Doe High School",
-              "Overall 1st, Percussion 2nd"
-            ]
-          ]
-        }
-      ],
-      "tabOf": "s-percussionist"
-    },
-    {
-      "id": "s-consultant",
-      "type": "page",
-      "slug": "consultant",
-      "title": "Consultant",
-      "menuTitle": "Consultant",
-      "visible": true,
-      "html": "<p>David's consulting work goes here: the bands, programs and organizations he advises, and what he helps them with.</p>",
-      "tabOf": "s-percussionist"
-    },
-    {
-      "id": "s-podcasts",
-      "type": "media",
-      "slug": "media",
-      "title": "Media",
-      "menuTitle": "Media",
-      "visible": true,
-      "html": "<p>Podcasts and videos. Play one right here, or open it on YouTube. The newest are always at the top.</p>",
-      "items": [
-        {
-          "id": "pod-wwm-10",
-          "title": "When We Marched #10: The judges' view",
-          "type": "podcast",
-          "date": "2026-12-14",
-          "url": "https://www.youtube.com/watch?v=RxegIevsDqk",
-          "description": "The marching arts from the judging side: Dave talks with fellow judges Duane DeWire and Thomas BeeBe about judging, and the corps each of them marched with and taught.",
-          "pinned": false
-        },
-        {
-          "id": "pod-wwm-8",
-          "title": "When We Marched #8: Drum corps stories",
-          "type": "podcast",
-          "date": "2026-11-17",
-          "url": "https://www.youtube.com/watch?v=yg34Vkb9wMc",
-          "description": "Dave, Duane DeWire and J. Frank Nash trade stories from their marching years, from the Bridgemen and St. Rita's Brassmen to the Skyliners and the Madison Scouts.",
-          "pinned": false
-        },
-        {
-          "id": "pod-wwm-6",
-          "title": "When We Marched #6: Dave Gambal",
-          "type": "podcast",
-          "date": "2026-11-07",
-          "url": "https://www.youtube.com/watch?v=lsseYzjrKBI",
-          "description": "Dave tells his story: from playing cymbals with the Minute Men at age seven, to three DCI Best Percussion titles with the Bridgemen, to arranging and teaching.",
-          "pinned": false
-        },
-        {
-          "id": "m2",
-          "title": "[Lesson video title]",
-          "type": "lesson",
-          "date": "2026-10-02",
-          "url": "",
-          "description": "A sentence about this lesson.",
-          "pinned": false
-        },
-        {
-          "id": "m3",
-          "title": "[Performance video title]",
-          "type": "performance",
-          "date": "2026-08-14",
-          "url": "",
-          "description": "A sentence about this performance.",
-          "pinned": false
-        },
-        {
-          "id": "m5",
-          "title": "[Lesson video title]",
-          "type": "lesson",
-          "date": "2026-04-11",
-          "url": "",
-          "description": "A sentence about this lesson.",
-          "pinned": false
-        },
-        {
-          "id": "m6",
-          "title": "[Interview title]",
-          "type": "interview",
-          "date": "2026-02-03",
-          "url": "",
-          "description": "A sentence about this interview.",
-          "pinned": false
-        }
-      ],
-      "grid": true,
-      "mediaTabs": true,
-      "photos": [
-        {
-          "id": "gal-1",
-          "src": "https://images.unsplash.com/photo-1777730933589-754048c25864?auto=format&fit=max&q=75&w=1800",
-          "alt": "Sample photo: a marimba and drum set on a stage",
-          "caption": ""
-        },
-        {
-          "id": "gal-2",
-          "src": "https://images.unsplash.com/photo-1588032786045-59cefda005c0?auto=format&fit=max&q=75&w=1800",
-          "alt": "Sample photo: drummer playing a kit on stage",
-          "caption": ""
-        },
-        {
-          "id": "gal-3",
-          "src": "https://images.unsplash.com/photo-1600779547877-be592ef5aad3?auto=format&fit=max&q=75&w=1800",
-          "alt": "Sample photo: instruments on a stage in blue light and haze",
-          "caption": ""
-        },
-        {
-          "id": "gal-4",
-          "src": "https://images.unsplash.com/photo-1524230659092-07f99a75c013?auto=format&fit=max&q=75&w=1800",
-          "alt": "Sample photo: drummer mid-performance",
-          "caption": ""
-        },
-        {
-          "id": "gal-5",
-          "src": "https://images.unsplash.com/photo-1524368535928-5b5e00ddc76b?auto=format&fit=max&q=75&w=1800",
-          "alt": "Sample photo: a band performing for a crowd",
-          "caption": ""
-        },
-        {
-          "id": "gal-6",
-          "src": "https://images.unsplash.com/photo-1777730917106-354fa013be29?auto=format&fit=max&q=75&w=1800",
-          "alt": "Sample photo: two mallets resting on a vibraphone",
-          "caption": ""
-        },
-        {
-          "id": "gal-7",
-          "src": "https://images.unsplash.com/photo-1786729950772-b1b16803793e?auto=format&fit=max&q=75&w=1800",
-          "alt": "Sample photo: a cymbal catching warm light",
-          "caption": ""
-        },
-        {
-          "id": "gal-8",
-          "src": "https://images.unsplash.com/photo-1719753458800-c09cfb167ac5?auto=format&fit=max&q=75&w=1800",
-          "alt": "Sample photo: a conductor and orchestra in a concert hall",
-          "caption": ""
-        },
-        {
-          "id": "gal-9",
-          "src": "https://images.unsplash.com/photo-1759502418465-62fb7c781e73?auto=format&fit=max&q=75&w=1800",
-          "alt": "Sample photo: an orchestra under spotlights",
-          "caption": ""
-        },
-        {
-          "id": "gal-10",
-          "src": "https://images.unsplash.com/photo-1523689119443-df96632084a1?auto=format&fit=max&q=75&w=1800",
-          "alt": "Sample photo: a hand-drum circle outdoors",
-          "caption": ""
-        },
-        {
-          "id": "gal-11",
-          "src": "https://images.unsplash.com/photo-1616382519098-57806dfc551a?auto=format&fit=max&q=75&w=1800",
-          "alt": "Sample photo: drummers rehearsing outside",
-          "caption": ""
-        },
-        {
-          "id": "gal-12",
-          "src": "https://images.unsplash.com/photo-1774558396250-1571cdddc61c?auto=format&fit=max&q=75&w=1800",
-          "alt": "Sample photo: a young student playing xylophone with mallets",
-          "caption": ""
-        }
-      ],
-      "photosHeading": "Gallery"
-    },
-    {
-      "id": "s-links",
-      "type": "page",
-      "slug": "links",
-      "title": "Links",
-      "menuTitle": "Links",
-      "visible": true,
-      "linkCards": true,
-      "html": "<p>Where to buy Gambal Music cymbal straps and pads, David's Innovative Percussion artist profile, and the drum corps and judging circuits he has been part of.</p>",
-      "tabs": [
-        {
-          "id": "ln-weiss",
-          "name": "Gambal Music at Steve Weiss Music",
-          "image": "assets/img/logo-steve-weiss-music.png",
-          "imageAlt": "Steve Weiss Music",
-          "description": "Leather cymbal straps and pads from Gambal Music.",
-          "buttonLabel": "Shop",
-          "url": "https://www.steveweissmusic.com/collections/vendors?q=Gambal%20Music"
-        },
-        {
-          "id": "ln-ip",
-          "name": "Innovative Percussion",
-          "image": "assets/img/logo-innovative-percussion.png",
-          "imageAlt": "Innovative Percussion",
-          "description": "David's artist profile.",
-          "buttonLabel": "View profile",
-          "url": "https://www.innovativepercussion.com/artists/david_gambal"
-        },
-        {
-          "id": "ln-unpolished",
-          "name": "Unpolished",
-          "image": "assets/img/logo-unpolished.png",
-          "imageAlt": "Unpolished",
-          "description": "David's band, with his wife Laura on bass. Unpolished plays throughout NEPA.",
-          "buttonLabel": "Facebook",
-          "url": "https://www.facebook.com/share/g/1CdfJynjGp/"
-        },
-        {
-          "id": "pr-1217",
-          "name": "1217 Percussion",
-          "image": "assets/img/logo-percussion-1217.png",
-          "imageAlt": "Percussion 1217, Old Forge, PA",
-          "description": "David has a partnership with Dave Roche of 1217 Percussion.\n\nA line or two more about the partnership goes here.",
-          "buttonLabel": "Visit",
-          "url": "https://www.percussion1217.com/about"
-        },
-        {
-          "id": "ln-dci",
-          "name": "Drum Corps International (DCI)",
-          "image": "assets/img/logo-dci.png",
-          "imageAlt": "Drum Corps International (DCI)",
-          "description": "",
-          "buttonLabel": "dci.org",
-          "url": "https://www.dci.org/"
-        },
-        {
-          "id": "ln-dca",
-          "name": "Drum Corps Associates (DCA)",
-          "image": "assets/img/logo-dca.png",
-          "imageAlt": "Drum Corps Associates (DCA)",
-          "description": "",
-          "buttonLabel": "dcacorps.org",
-          "url": "https://dcacorps.org/"
-        },
-        {
-          "id": "ln-wgi",
-          "name": "Winter Guard International (WGI)",
-          "image": "assets/img/logo-wgi.png",
-          "imageAlt": "Winter Guard International (WGI)",
-          "description": "",
-          "buttonLabel": "wgi.org",
-          "url": "https://www.wgi.org/"
-        },
-        {
-          "id": "ln-kida",
-          "name": "Keystone Indoor Drill Association (KIDA)",
-          "image": "assets/img/logo-kida.png",
-          "imageAlt": "Keystone Indoor Drill Association (KIDA)",
-          "description": "",
-          "buttonLabel": "wgi.org",
-          "url": "https://www.wgi.org/circuit_partner/keystone-indoor-drill-association/"
-        },
-        {
-          "id": "ln-pmsba",
-          "name": "Philadelphia Mummers String Band Association (PMSBA)",
-          "image": "assets/img/logo-pmsba.png",
-          "imageAlt": "Philadelphia Mummers String Band Association (PMSBA)",
-          "description": "",
-          "buttonLabel": "pmsba.org",
-          "url": "https://www.pmsba.org/"
-        },
-        {
-          "id": "ln-nja",
-          "name": "National Judges Association (NJA)",
-          "image": "assets/img/logo-tob-tia.png",
-          "imageAlt": "Tournament of Bands and Tournament Indoor Association",
-          "description": "The judging association for Tournament of Bands (TOB) and Tournament Indoor Association (TIA) events.",
-          "buttonLabel": "njatob.org",
-          "url": "https://njatob.org/"
-        },
-        {
-          "id": "ln-facebook",
-          "name": "David Gambal on Facebook",
-          "image": "assets/img/logo-facebook-mono.svg",
-          "imageAlt": "Facebook",
-          "description": "Follow David on his personal Facebook page.",
-          "buttonLabel": "Facebook",
-          "url": "https://www.facebook.com/david.gambal/"
-        }
-      ]
-    },
-    {
-      "id": "s-mallets",
-      "type": "page",
-      "slug": "gambal-mfg",
-      "title": "History of Gambal Manufacturing",
-      "menuTitle": "Gambal Mfg",
-      "visible": true,
-      "html": "<p>A short introduction to the history of Gambal Manufacturing goes here.</p><h2>How it started</h2><p>The story of the first pair: when and why David made them, and who played them first.</p><h2>Through the years</h2><p>Milestones, models and the players and ensembles who used them.</p><ul><li>A milestone</li><li>Another milestone</li><li>And another</li></ul><h2>Today</h2><p>Where the mallets are now, and where to find them.</p>",
-      "photos": [
-        {
-          "id": "p31",
-          "src": "https://images.unsplash.com/photo-1788296817269-8df0458ab799?auto=format&fit=max&q=75&w=1800",
-          "alt": "Tools on a workbench in a sunlit workshop",
-          "caption": ""
-        },
-        {
-          "id": "p32",
-          "src": "https://images.unsplash.com/photo-1659930087003-2d64e33181f7?auto=format&fit=max&q=75&w=1800",
-          "alt": "Marking a line on a wooden board",
-          "caption": ""
-        },
-        {
-          "id": "p33",
-          "src": "https://images.unsplash.com/photo-1679797850019-3d0d8659a695?auto=format&fit=max&q=75&w=1800",
-          "alt": "Shaping a piece of wood",
-          "caption": ""
-        },
-        {
-          "id": "p34",
-          "src": "https://images.unsplash.com/photo-1497219055242-93359eeed651?auto=format&fit=max&q=75&w=1800",
-          "alt": "Carving with a chisel",
-          "caption": ""
-        },
-        {
-          "id": "p35",
-          "src": "https://images.unsplash.com/photo-1761544775659-aaa6fa2e5b3d?auto=format&fit=max&q=75&w=1800",
-          "alt": "Woodworking tools on the wall",
-          "caption": ""
-        },
-        {
-          "id": "p36",
-          "src": "https://images.unsplash.com/photo-1779031242515-205111711b23?auto=format&fit=max&q=75&w=1800",
-          "alt": "Working wood at the bench",
-          "caption": ""
-        },
-        {
-          "id": "p37",
-          "src": "https://images.unsplash.com/photo-1639274032746-22a80d3f6636?auto=format&fit=max&q=75&w=1800",
-          "alt": "A drum set in black and white",
-          "caption": ""
-        },
-        {
-          "id": "p38",
-          "src": "https://images.unsplash.com/photo-1620726990396-e0e479cf4f04?auto=format&fit=max&q=75&w=1800",
-          "alt": "An old drum set",
-          "caption": ""
-        },
-        {
-          "id": "p39",
-          "src": "https://images.unsplash.com/photo-1570372323342-7d843e3d80ac?auto=format&fit=max&q=75&w=1800",
-          "alt": "A row of snare drums",
-          "caption": ""
-        },
-        {
-          "id": "p40",
-          "src": "https://images.unsplash.com/photo-1721179389414-8c3f507e2bc2?auto=format&fit=max&q=75&w=1800",
-          "alt": "A drummer in black and white",
-          "caption": ""
-        },
-        {
-          "id": "p41",
-          "src": "https://images.unsplash.com/photo-1445375011782-2384686778a0?auto=format&fit=max&q=75&w=1800",
-          "alt": "Musicians with their instruments",
-          "caption": ""
-        }
-      ],
-      "photosHeading": "Pictures"
-    },
-    {
-      "id": "s-contact",
-      "type": "contact",
-      "slug": "contact",
-      "title": "Contact",
-      "menuTitle": "Contact",
-      "visible": true,
-      "html": "<p>For lessons, arranging, clinics or anything else, send David a note and he'll get back to you.</p>",
-      "reasons": [
-        "Lessons",
-        "Arranging",
-        "Clinics or masterclasses",
-        "Products",
-        "Something else"
-      ]
+     "id": "pr-pads",
+     "name": "Cymbal pads",
+     "image": "assets/img/gambal-cymbal-pads.png",
+     "imageAlt": "A pair of black leather Gambal Music cymbal pads",
+     "description": "A line or two about the pads goes here: what they're made of, and how they go with the straps.",
+     "buttonLabel": "Buy at Steve Weiss Music",
+     "url": "https://www.steveweissmusic.com/products/gambal-music-cymbal-pads-1pair"
     }
-  ],
-  "layout": "stage-2026-12",
-  "stageStep": 44,
-  "media": {},
-  "rev": "rmxxyba9fo0xy9",
-  "publishedAt": "2026-12-22T00:14:04.467Z"
+   ],
+   "productsHeading": "",
+   "photos": []
+  },
+  {
+   "id": "s-percussionist",
+   "type": "page",
+   "slug": "percussionist",
+   "title": "Percussionist",
+   "menuTitle": "Percussionist",
+   "visible": true,
+   "html": "<p>As a performer, David was a member of the percussion section of the infamous Bridgemen Drum &amp; Bugle Corps, Bayonne, New Jersey for 4 years. During his time, the Bridgemen won the Drum Corps International’s Best Percussion Trophy in 1980, 1981, and 1982. David has continued to perform throughout his life, and is now a member of the band Unpolished with his beautiful wife Laura, who plays bass. Unpolished plays throughout NEPA.</p>",
+   "tabs": [
+    {
+     "id": "tab-performing",
+     "name": "Performer",
+     "image": "https://images.unsplash.com/photo-1549223565-49541e8416dc?auto=format&fit=max&q=75&w=1800",
+     "imageAlt": "Sample photo: a drummer playing on stage",
+     "description": "David's performing goes here: ensembles, venues and highlights.\n\nA second short paragraph can follow.",
+     "buttonLabel": "",
+     "url": ""
+    }
+   ],
+   "tabOrder": [
+    "arranger",
+    "instructor",
+    "consultant",
+    "judge",
+    "performer"
+   ]
+  },
+  {
+   "id": "s-judge",
+   "type": "page",
+   "slug": "judge",
+   "title": "Judge",
+   "menuTitle": "Judge",
+   "visible": true,
+   "html": "<p>David has judged for the National Judges Association (NJA), Drum Corps Associates (DCA), Winter Guard International (WGI), the Keystone Indoor Drill Association (KIDA) and the Philadelphia Mummers String Band Association (PMSBA), evaluating some of the finest programs in the marching arts.</p><figure data-img=\"assets/img/logo-tob-tia.png\" data-href=\"https://njatob.org/\"><img data-img=\"assets/img/logo-tob-tia.png\" alt=\"Tournament of Bands and Tournament Indoor Association (NJA)\"></figure><figure data-img=\"assets/img/logo-dca.png\" data-href=\"https://dcacorps.org/\"><img data-img=\"assets/img/logo-dca.png\" alt=\"Drum Corps Associates (DCA)\"></figure><figure data-img=\"assets/img/logo-wgi.png\" data-href=\"https://www.wgi.org/\"><img data-img=\"assets/img/logo-wgi.png\" alt=\"Winter Guard International (WGI)\"></figure><figure data-img=\"assets/img/logo-kida.png\" data-href=\"https://www.wgi.org/circuit_partner/keystone-indoor-drill-association/\"><img data-img=\"assets/img/logo-kida.png\" alt=\"Keystone Indoor Drill Association (KIDA)\"></figure><figure data-img=\"assets/img/logo-pmsba.png\" data-href=\"https://www.pmsba.org/\"><img data-img=\"assets/img/logo-pmsba.png\" alt=\"Philadelphia Mummers String Band Association (PMSBA)\"></figure>",
+   "boxHtml": "<h2>NJA Hall of Fame, Class of 2026</h2><figure data-img=\"assets/img/gambal-nja-hall-of-fame-2026.jpg\"><img data-img=\"assets/img/gambal-nja-hall-of-fame-2026.jpg\" alt=\"David Gambal speaking at a microphone\"><figcaption>David at his NJA Hall of Fame induction, July 2026</figcaption></figure><p>In July 2026, David was inducted into the National Judges Association Hall of Fame as a member of its Class of 2026. The NJA, the judging association for Tournament of Bands and Tournament Indoor Association events, gives the honor for a lifetime of service and dedication to the association and to the marching arts.</p><p><a href=\"https://njatob.org/nja-hall-of-fame-announces-the-class-of-2026/\">Read the NJA announcement →</a></p>",
+   "tabOf": "s-percussionist",
+   "logosLast": true
+  },
+  {
+   "id": "s-arranger",
+   "type": "page",
+   "slug": "arranger",
+   "title": "Arranger",
+   "menuTitle": "Arranger",
+   "visible": true,
+   "html": "<p>David's arranging goes here: the kinds of groups he writes for, and a few arrangements to listen to.</p><p>The groups below are sample entries for now.</p>",
+   "lists": [
+    {
+     "id": "list-groups",
+     "title": "Groups",
+     "columns": [
+      "School",
+      "Years"
+     ],
+     "rows": [
+      [
+       "John Doe High School",
+       "1992–1994; 1997–2024"
+      ],
+      [
+       "Jane Doe Regional High School",
+       "1995–2003"
+      ],
+      [
+       "Maple Ridge High School",
+       "2001–2009; 2015–2019"
+      ],
+      [
+       "Riverbend Area High School",
+       "2008–2016"
+      ],
+      [
+       "Cedar Valley High School",
+       "2012–2018"
+      ],
+      [
+       "Northfield Township High School",
+       "2019–2024"
+      ]
+     ]
+    }
+   ],
+   "tabOf": "s-percussionist"
+  },
+  {
+   "id": "s-instructor",
+   "type": "page",
+   "slug": "instructor",
+   "title": "Instructor",
+   "menuTitle": "Instructor",
+   "visible": true,
+   "html": "<p>David's teaching goes here: students, programs, clinics and masterclasses.</p><p>The groups and awards below are sample entries for now.</p>",
+   "lists": [
+    {
+     "id": "list-instructor-groups",
+     "title": "Groups",
+     "columns": [
+      "School",
+      "Years"
+     ],
+     "rows": [
+      [
+       "John Doe High School",
+       "1995–2000; 2017–2021"
+      ],
+      [
+       "Jane Doe Regional High School",
+       "2002–2006"
+      ],
+      [
+       "Maple Ridge High School",
+       "2009–2013"
+      ],
+      [
+       "Riverbend Area High School",
+       "2014–2018"
+      ],
+      [
+       "Northfield Township High School",
+       "2020–2024"
+      ],
+      [
+       "Oakwood Hills High School",
+       "2022–2024"
+      ]
+     ]
+    },
+    {
+     "id": "list-awards",
+     "title": "Awards",
+     "columns": [
+      "Year",
+      "Group",
+      "Result"
+     ],
+     "rows": [
+      [
+       "2023",
+       "Northfield Township High School",
+       "Overall 1st, Percussion 1st"
+      ],
+      [
+       "2019",
+       "John Doe High School",
+       "Overall 2nd, Percussion 1st"
+      ],
+      [
+       "2016",
+       "Riverbend Area High School",
+       "Percussion 1st"
+      ],
+      [
+       "2011",
+       "Maple Ridge High School",
+       "Overall 1st, Music 2nd"
+      ],
+      [
+       "2004",
+       "Jane Doe Regional High School",
+       "Overall 3rd, Percussion 1st"
+      ],
+      [
+       "1997",
+       "John Doe High School",
+       "Overall 1st, Percussion 2nd"
+      ]
+     ]
+    }
+   ],
+   "tabOf": "s-percussionist"
+  },
+  {
+   "id": "s-consultant",
+   "type": "page",
+   "slug": "consultant",
+   "title": "Consultant",
+   "menuTitle": "Consultant",
+   "visible": true,
+   "html": "<p>David's consulting work goes here: the bands, programs and organizations he advises, and what he helps them with.</p>",
+   "tabOf": "s-percussionist"
+  },
+  {
+   "id": "s-podcasts",
+   "type": "media",
+   "slug": "media",
+   "title": "Media",
+   "menuTitle": "Media",
+   "visible": true,
+   "html": "<p>Podcasts and videos. Play one right here, or open it on YouTube. The newest are always at the top.</p>",
+   "items": [
+    {
+     "id": "pod-wwm-10",
+     "title": "When We Marched #10: The judges' view",
+     "type": "podcast",
+     "date": "2026-12-14",
+     "url": "https://www.youtube.com/watch?v=RxegIevsDqk",
+     "description": "The marching arts from the judging side: Dave talks with fellow judges Duane DeWire and Thomas BeeBe about judging, and the corps each of them marched with and taught.",
+     "pinned": false
+    },
+    {
+     "id": "pod-wwm-8",
+     "title": "When We Marched #8: Drum corps stories",
+     "type": "podcast",
+     "date": "2026-11-17",
+     "url": "https://www.youtube.com/watch?v=yg34Vkb9wMc",
+     "description": "Dave, Duane DeWire and J. Frank Nash trade stories from their marching years, from the Bridgemen and St. Rita's Brassmen to the Skyliners and the Madison Scouts.",
+     "pinned": false
+    },
+    {
+     "id": "pod-wwm-6",
+     "title": "When We Marched #6: Dave Gambal",
+     "type": "podcast",
+     "date": "2026-11-07",
+     "url": "https://www.youtube.com/watch?v=lsseYzjrKBI",
+     "description": "Dave tells his story: from playing cymbals with the Minute Men at age seven, to three DCI Best Percussion titles with the Bridgemen, to arranging and teaching.",
+     "pinned": false
+    },
+    {
+     "id": "m2",
+     "title": "[Lesson video title]",
+     "type": "lesson",
+     "date": "2026-10-02",
+     "url": "",
+     "description": "A sentence about this lesson.",
+     "pinned": false
+    },
+    {
+     "id": "m3",
+     "title": "[Performance video title]",
+     "type": "performance",
+     "date": "2026-08-14",
+     "url": "",
+     "description": "A sentence about this performance.",
+     "pinned": false
+    },
+    {
+     "id": "m5",
+     "title": "[Lesson video title]",
+     "type": "lesson",
+     "date": "2026-04-11",
+     "url": "",
+     "description": "A sentence about this lesson.",
+     "pinned": false
+    },
+    {
+     "id": "m6",
+     "title": "[Interview title]",
+     "type": "interview",
+     "date": "2026-02-03",
+     "url": "",
+     "description": "A sentence about this interview.",
+     "pinned": false
+    }
+   ],
+   "grid": true,
+   "mediaTabs": true,
+   "photos": [
+    {
+     "id": "gal-1",
+     "src": "https://images.unsplash.com/photo-1777730933589-754048c25864?auto=format&fit=max&q=75&w=1800",
+     "alt": "Sample photo: a marimba and drum set on a stage",
+     "caption": ""
+    },
+    {
+     "id": "gal-2",
+     "src": "https://images.unsplash.com/photo-1588032786045-59cefda005c0?auto=format&fit=max&q=75&w=1800",
+     "alt": "Sample photo: drummer playing a kit on stage",
+     "caption": ""
+    },
+    {
+     "id": "gal-3",
+     "src": "https://images.unsplash.com/photo-1600779547877-be592ef5aad3?auto=format&fit=max&q=75&w=1800",
+     "alt": "Sample photo: instruments on a stage in blue light and haze",
+     "caption": ""
+    },
+    {
+     "id": "gal-4",
+     "src": "https://images.unsplash.com/photo-1524230659092-07f99a75c013?auto=format&fit=max&q=75&w=1800",
+     "alt": "Sample photo: drummer mid-performance",
+     "caption": ""
+    },
+    {
+     "id": "gal-5",
+     "src": "https://images.unsplash.com/photo-1524368535928-5b5e00ddc76b?auto=format&fit=max&q=75&w=1800",
+     "alt": "Sample photo: a band performing for a crowd",
+     "caption": ""
+    },
+    {
+     "id": "gal-6",
+     "src": "https://images.unsplash.com/photo-1777730917106-354fa013be29?auto=format&fit=max&q=75&w=1800",
+     "alt": "Sample photo: two mallets resting on a vibraphone",
+     "caption": ""
+    },
+    {
+     "id": "gal-7",
+     "src": "https://images.unsplash.com/photo-1786729950772-b1b16803793e?auto=format&fit=max&q=75&w=1800",
+     "alt": "Sample photo: a cymbal catching warm light",
+     "caption": ""
+    },
+    {
+     "id": "gal-8",
+     "src": "https://images.unsplash.com/photo-1719753458800-c09cfb167ac5?auto=format&fit=max&q=75&w=1800",
+     "alt": "Sample photo: a conductor and orchestra in a concert hall",
+     "caption": ""
+    },
+    {
+     "id": "gal-9",
+     "src": "https://images.unsplash.com/photo-1759502418465-62fb7c781e73?auto=format&fit=max&q=75&w=1800",
+     "alt": "Sample photo: an orchestra under spotlights",
+     "caption": ""
+    },
+    {
+     "id": "gal-10",
+     "src": "https://images.unsplash.com/photo-1523689119443-df96632084a1?auto=format&fit=max&q=75&w=1800",
+     "alt": "Sample photo: a hand-drum circle outdoors",
+     "caption": ""
+    },
+    {
+     "id": "gal-11",
+     "src": "https://images.unsplash.com/photo-1616382519098-57806dfc551a?auto=format&fit=max&q=75&w=1800",
+     "alt": "Sample photo: drummers rehearsing outside",
+     "caption": ""
+    },
+    {
+     "id": "gal-12",
+     "src": "https://images.unsplash.com/photo-1774558396250-1571cdddc61c?auto=format&fit=max&q=75&w=1800",
+     "alt": "Sample photo: a young student playing xylophone with mallets",
+     "caption": ""
+    }
+   ],
+   "photosHeading": "Gallery"
+  },
+  {
+   "id": "s-links",
+   "type": "page",
+   "slug": "links",
+   "title": "Links",
+   "menuTitle": "Links",
+   "visible": true,
+   "linkCards": true,
+   "html": "<p>Where to buy Gambal Music cymbal straps and pads, David's Innovative Percussion artist profile, and the drum corps and judging circuits he has been part of.</p>",
+   "tabs": [
+    {
+     "id": "ln-weiss",
+     "name": "Gambal Music at Steve Weiss Music",
+     "image": "assets/img/logo-steve-weiss-music.png",
+     "imageAlt": "Steve Weiss Music",
+     "description": "Leather cymbal straps and pads from Gambal Music.",
+     "buttonLabel": "Shop",
+     "url": "https://www.steveweissmusic.com/collections/vendors?q=Gambal%20Music"
+    },
+    {
+     "id": "ln-ip",
+     "name": "Innovative Percussion",
+     "image": "assets/img/logo-innovative-percussion.png",
+     "imageAlt": "Innovative Percussion",
+     "description": "David's artist profile.",
+     "buttonLabel": "View profile",
+     "url": "https://www.innovativepercussion.com/artists/david_gambal"
+    },
+    {
+     "id": "ln-unpolished",
+     "name": "Unpolished",
+     "image": "assets/img/logo-unpolished.png",
+     "imageAlt": "Unpolished",
+     "description": "David's band, with his wife Laura on bass. Unpolished plays throughout NEPA.",
+     "buttonLabel": "Facebook",
+     "url": "https://www.facebook.com/share/g/1CdfJynjGp/"
+    },
+    {
+     "id": "pr-1217",
+     "name": "1217 Percussion",
+     "image": "assets/img/logo-percussion-1217.png",
+     "imageAlt": "Percussion 1217, Old Forge, PA",
+     "description": "David has a partnership with Dave Roche of 1217 Percussion.\n\nA line or two more about the partnership goes here.",
+     "buttonLabel": "Visit",
+     "url": "https://www.percussion1217.com/about"
+    },
+    {
+     "id": "ln-dci",
+     "name": "Drum Corps International (DCI)",
+     "image": "assets/img/logo-dci.png",
+     "imageAlt": "Drum Corps International (DCI)",
+     "description": "",
+     "buttonLabel": "dci.org",
+     "url": "https://www.dci.org/"
+    },
+    {
+     "id": "ln-dca",
+     "name": "Drum Corps Associates (DCA)",
+     "image": "assets/img/logo-dca.png",
+     "imageAlt": "Drum Corps Associates (DCA)",
+     "description": "",
+     "buttonLabel": "dcacorps.org",
+     "url": "https://dcacorps.org/"
+    },
+    {
+     "id": "ln-wgi",
+     "name": "Winter Guard International (WGI)",
+     "image": "assets/img/logo-wgi.png",
+     "imageAlt": "Winter Guard International (WGI)",
+     "description": "",
+     "buttonLabel": "wgi.org",
+     "url": "https://www.wgi.org/"
+    },
+    {
+     "id": "ln-kida",
+     "name": "Keystone Indoor Drill Association (KIDA)",
+     "image": "assets/img/logo-kida.png",
+     "imageAlt": "Keystone Indoor Drill Association (KIDA)",
+     "description": "",
+     "buttonLabel": "wgi.org",
+     "url": "https://www.wgi.org/circuit_partner/keystone-indoor-drill-association/"
+    },
+    {
+     "id": "ln-pmsba",
+     "name": "Philadelphia Mummers String Band Association (PMSBA)",
+     "image": "assets/img/logo-pmsba.png",
+     "imageAlt": "Philadelphia Mummers String Band Association (PMSBA)",
+     "description": "",
+     "buttonLabel": "pmsba.org",
+     "url": "https://www.pmsba.org/"
+    },
+    {
+     "id": "ln-nja",
+     "name": "National Judges Association (NJA)",
+     "image": "assets/img/logo-tob-tia.png",
+     "imageAlt": "Tournament of Bands and Tournament Indoor Association",
+     "description": "The judging association for Tournament of Bands (TOB) and Tournament Indoor Association (TIA) events.",
+     "buttonLabel": "njatob.org",
+     "url": "https://njatob.org/"
+    },
+    {
+     "id": "tabmxy0kqg3au3z3",
+     "name": "My Facebook",
+     "image": "",
+     "description": "My personal Facebook page.",
+     "buttonLabel": "Facebook",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "id": "s-mallets",
+   "type": "page",
+   "slug": "gambal-mfg",
+   "title": "History of Gambal Manufacturing",
+   "menuTitle": "Gambal Mfg",
+   "visible": true,
+   "html": "<p>A short introduction to the history of Gambal Manufacturing goes here.</p><h2>How it started</h2><p>The story of the first pair: when and why David made them, and who played them first.</p><h2>Through the years</h2><p>Milestones, models and the players and ensembles who used them.</p><ul><li>A milestone</li><li>Another milestone</li><li>And another</li></ul><h2>Today</h2><p>Where the mallets are now, and where to find them.</p>",
+   "photos": [
+    {
+     "id": "p31",
+     "src": "https://images.unsplash.com/photo-1788296817269-8df0458ab799?auto=format&fit=max&q=75&w=1800",
+     "alt": "Tools on a workbench in a sunlit workshop",
+     "caption": ""
+    },
+    {
+     "id": "p32",
+     "src": "https://images.unsplash.com/photo-1659930087003-2d64e33181f7?auto=format&fit=max&q=75&w=1800",
+     "alt": "Marking a line on a wooden board",
+     "caption": ""
+    },
+    {
+     "id": "p33",
+     "src": "https://images.unsplash.com/photo-1679797850019-3d0d8659a695?auto=format&fit=max&q=75&w=1800",
+     "alt": "Shaping a piece of wood",
+     "caption": ""
+    },
+    {
+     "id": "p34",
+     "src": "https://images.unsplash.com/photo-1497219055242-93359eeed651?auto=format&fit=max&q=75&w=1800",
+     "alt": "Carving with a chisel",
+     "caption": ""
+    },
+    {
+     "id": "p35",
+     "src": "https://images.unsplash.com/photo-1761544775659-aaa6fa2e5b3d?auto=format&fit=max&q=75&w=1800",
+     "alt": "Woodworking tools on the wall",
+     "caption": ""
+    },
+    {
+     "id": "p36",
+     "src": "https://images.unsplash.com/photo-1779031242515-205111711b23?auto=format&fit=max&q=75&w=1800",
+     "alt": "Working wood at the bench",
+     "caption": ""
+    },
+    {
+     "id": "p37",
+     "src": "https://images.unsplash.com/photo-1639274032746-22a80d3f6636?auto=format&fit=max&q=75&w=1800",
+     "alt": "A drum set in black and white",
+     "caption": ""
+    },
+    {
+     "id": "p38",
+     "src": "https://images.unsplash.com/photo-1620726990396-e0e479cf4f04?auto=format&fit=max&q=75&w=1800",
+     "alt": "An old drum set",
+     "caption": ""
+    },
+    {
+     "id": "p39",
+     "src": "https://images.unsplash.com/photo-1570372323342-7d843e3d80ac?auto=format&fit=max&q=75&w=1800",
+     "alt": "A row of snare drums",
+     "caption": ""
+    },
+    {
+     "id": "p40",
+     "src": "https://images.unsplash.com/photo-1721179389414-8c3f507e2bc2?auto=format&fit=max&q=75&w=1800",
+     "alt": "A drummer in black and white",
+     "caption": ""
+    },
+    {
+     "id": "p41",
+     "src": "https://images.unsplash.com/photo-1445375011782-2384686778a0?auto=format&fit=max&q=75&w=1800",
+     "alt": "Musicians with their instruments",
+     "caption": ""
+    }
+   ],
+   "photosHeading": "Pictures"
+  },
+  {
+   "id": "s-contact",
+   "type": "contact",
+   "slug": "contact",
+   "title": "Contact",
+   "menuTitle": "Contact",
+   "visible": true,
+   "html": "<p>For lessons, arranging, clinics or anything else, send David a note and he'll get back to you.</p>",
+   "reasons": [
+    "Lessons",
+    "Arranging",
+    "Clinics or masterclasses",
+    "Products",
+    "Something else"
+   ]
+  }
+ ],
+ "layout": "stage-2026-12",
+ "stageStep": 44,
+ "media": {},
+ "rev": "rmy0lvh6g91usi",
+ "publishedAt": "2026-12-23T20:49:10.072Z"
 }
