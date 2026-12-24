@@ -1,21 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
   <title id="title">From the Pressbox</title>
-  <desc id="desc">Monochrome circular wordmark with a bugle, drum, and flag</desc>
-  <circle cx="64" cy="64" r="59" fill="none" stroke="#111" stroke-width="3"/>
-  <text x="64" y="25" text-anchor="middle" fill="#111" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="2">FROM THE</text>
-  <text x="64" y="44" text-anchor="middle" fill="#111" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" letter-spacing="1">PRESSBOX</text>
-  <path d="M22 52h84" stroke="#111" stroke-width="1.5"/>
-  <g fill="none" stroke="#111" stroke-width="2.7" stroke-linecap="square" stroke-linejoin="round">
-    <!-- Bugle: bell, mouthpiece, valves, and coiled tubing -->
-    <path d="M17 70h13l9-8h13l-5 8 5 8H39l-9-8H17z"/>
-    <path d="M52 70h7c5 0 8 3 8 8v3c0 4-3 7-7 7H48c-5 0-8-3-8-7v-3m5-9v7m6-10v10m6-10v10"/>
-    <!-- Drum: clear shell and hoops -->
-    <ellipse cx="64" cy="94" rx="22" ry="6"/>
-    <path d="M42 94v11c0 4 10 7 22 7s22-3 22-7V94M43 99c8 6 34 6 42 0"/>
-    <path d="M49 88v5m10-6v5m12-5v5m10-4v5" stroke-width="1.8"/>
-    <!-- Flag on a straight staff -->
-    <path d="M105 59v48m-4 0h8"/>
-    <path d="M105 60h14l-4 6 4 6h-14z" fill="#111"/>
-    <path d="M108 63v5m5-5v5" stroke="#fff" stroke-width="1.2"/>
+  <desc id="desc">A monochrome stadium seal with a bugle and snare drum, labeled as a drum corps score archive</desc>
+  <defs>
+    <path id="topArc" d="M 110 512 A 402 402 0 0 1 914 512"/>
+    <path id="bottomArc" d="M 110 512 A 402 402 0 0 0 914 512"/>
+  </defs>
+  <image href="logo-from-the-pressbox-art.png" x="0" y="0" width="1024" height="1024"/>
+  <g fill="#111" font-family="Georgia, 'Times New Roman', serif" font-weight="700" text-anchor="middle">
+    <text font-size="48" letter-spacing="3"><textPath href="#topArc" startOffset="50%">FROM THE PRESSBOX</textPath></text>
+    <text font-size="31" letter-spacing="2"><textPath href="#bottomArc" startOffset="50%">DRUM &amp; BUGLE CORPS SCORES ARCHIVE</textPath></text>
   </g>
 </svg>
