@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">Drum and bugle corps emblem with a flag</title>
+  <circle cx="64" cy="64" r="57" fill="none" stroke="#111" stroke-width="5"/>
+  <g fill="none" stroke="#111" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M18 39h31l10-9h10l-7 14 7 14H59l-10-9H18z" stroke-width="4"/>
+    <path d="M32 39v10m9-10v10" stroke-width="3"/>
+    <path d="M88 20v42" stroke-width="4"/>
+    <path d="M89 21h22l-7 9 7 9H89z" stroke-width="3"/>
+    <ellipse cx="61" cy="83" rx="26" ry="8" stroke-width="4"/>
+    <path d="M35 83v18c0 5 12 9 26 9s26-4 26-9V83M36 92c9 9 41 9 50 0" stroke-width="4"/>
+    <path d="M41 69l26 13m-2-15L48 84" stroke-width="3"/>
+  </g>
+</svg>
