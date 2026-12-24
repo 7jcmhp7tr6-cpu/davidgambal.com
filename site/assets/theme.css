@@ -547,6 +547,7 @@ a.link-row:hover, a.link-row:focus-visible { box-shadow: inset 0 0 0 1px var(--h
 html:not([data-mode="light"]) .link-thumb.is-cutout { background: #8C8C8C; }
 .link-thumb.is-logo { padding: 6px; }
 html:not([data-mode="light"]) .link-thumb.is-logo img { filter: invert(1); }
+html:not([data-mode="light"]) .link-item.is-detail .link-thumb.is-logo img { filter: none; }
 .link-thumb.is-text { border: 1px solid var(--line); font-size: 22px; font-weight: 600; letter-spacing: .04em; color: var(--text); }
 .link-text { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
 .link-name { font-size: 19px; font-weight: 600; color: var(--text); }
