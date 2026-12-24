@@ -1088,7 +1088,7 @@
       var inner = thumb + '<span class="link-text"><span class="link-name">' + esc(p.name) + '</span>' +
         ((p.description || '').trim() ? '<span class="link-desc">' + esc(p.description.trim()).replace(/\n\s*\n/g, '<br><br>').replace(/\n/g, ' ') + '</span>' : '') + '</span>' +
         (p.url ? '<span class="link-go">' + esc(p.buttonLabel || 'Visit') + ' <span aria-hidden="true">↗</span></span>' : '');
-      return '<li class="link-item" id="link-' + esc(key) + '">' + (p.url ? '<a class="link-row" href="' + G.safeURL(p.url) + '" target="_blank" rel="noopener">' + inner + '<span class="sr-only"> (opens in a new tab)</span></a>' : '<div class="link-row">' + inner + '</div>') + '</li>';
+      return '<li class="link-item' + (p.id === 'ln-frank-nash' ? ' is-detail' : '') + '" id="link-' + esc(key) + '">' + (p.url ? '<a class="link-row" href="' + G.safeURL(p.url) + '" target="_blank" rel="noopener">' + inner + '<span class="sr-only"> (opens in a new tab)</span></a>' : '<div class="link-row">' + inner + '</div>') + '</li>';
     });
     return {
       html: S.pageHead(sec) + '<div class="wrap page-body">' + proseWithLogos(sec.html).html + (rows.length ? '<ul class="link-list" role="list">' + rows.join('') + '</ul>' : '') + boxHtml(sec) + listsHtml(sec, null) + ph.html + '</div>',
