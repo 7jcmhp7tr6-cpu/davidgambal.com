@@ -605,8 +605,8 @@
     {
      "id": "ln-frank-nash",
      "name": "Frank Nash’s Original Music",
-     "image": "assets/img/logo-frank-nash-original-music.svg",
-     "imageAlt": "Frank Nash Original Music logo",
+     "image": "assets/img/logo-frank-nash-original-music-portrait.png",
+     "imageAlt": "Illustrated portrait of Frank Nash with a music note",
      "description": "Listen to Frank Nash’s original music on ReverbNation.",
      "buttonLabel": "Listen on ReverbNation",
      "url": "https://www.reverbnation.com/fastone2/"
@@ -714,4 +714,5 @@
  "rev": "rmy1t7pden0oa9",
  "publishedAt": "2026-12-24T17:02:24.050Z"
 }
+
 
