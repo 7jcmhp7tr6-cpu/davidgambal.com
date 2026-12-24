@@ -29,6 +29,15 @@
     setTimeout(function () { root.classList.remove('mode-anim'); }, 450);
   });
 
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('.about-more');
+    if (!b) return;
+    var box = b.closest('.about-box');
+    var open = b.getAttribute('aria-expanded') !== 'true';
+    box.classList.toggle('is-expanded', open);
+    b.setAttribute('aria-expanded', open ? 'true' : 'false');
+    b.textContent = open ? 'Read Less' : 'Read More';
+  });
   /* Stage's page layout (December 2026, from Dave): Gambal Music (products + pictures), Percussionist, Arranger,
      Instructor, Judge, Podcasts, Videos, Gambal Mallets (+ pictures), Contact. No About page (it's a box on the
      homepage), no gallery, no Plant-Based Living. restructure() turns the older layout into this one, keeping
@@ -1170,7 +1179,7 @@
         (c ? '<a class="btn btn-glass" href="' + ctx.href(c) + '">' + esc(h.secondaryLabel || 'Get in touch') + '</a>' : '');
       // "About" box beside the welcome (it replaced Recent media; there is no About page)
       var panel = (h.about || '').trim() ? '<aside class="recent about-box glass" aria-labelledby="about-h"><h2 class="panel-label" id="about-h">' + esc(h.aboutTitle || 'About David') + '</h2>' +
-        '<div class="about-text">' + G.textToHtml(h.about) + '</div></aside>' : '';
+        '<div class="about-text" id="about-text">' + G.textToHtml(h.about) + '</div><button class="about-more" type="button" aria-expanded="false" aria-controls="about-text">Read More</button></aside>' : '';
       var reel = { html: '', after: null }; // no gallery on this design
       // a photo of David in the top-right corner of the welcome box; the name and the line above it shrink to stay on one line beside it
       var pic = window.THEME.homePortrait && h.portrait;
@@ -1266,3 +1275,4 @@
     if (nav && !nav.contains(e.relatedTarget) && !nav.matches(':hover')) pillOff(nav);
   });
 })();
+
