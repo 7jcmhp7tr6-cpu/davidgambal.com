@@ -174,7 +174,7 @@ html:not([data-mode="light"]) .topbar-in { background: rgba(0, 0, 0, .8); border
 .about-more { flex: 0 0 auto; align-self: flex-start; margin-top: 14px; padding: 0; border: 0; background: transparent; color: var(--hl); font: inherit; font-size: 15px; font-weight: 600; cursor: pointer; }
 .about-more:hover { text-decoration: underline; }
 .about-more:focus-visible { outline: 2px solid var(--hl); outline-offset: 4px; }
-.about-box.is-expanded .about-text { overflow: visible; mask-image: none; }
+.about-box.is-expanded .about-text { flex: 0 0 auto; overflow: visible; mask-image: none; }
 
 /* Nine menu items in one line: slightly smaller type; below 1261px the Menu button takes over */
 html:not(.nav-collapsed) #site-nav { font-size: 16px; column-gap: 22px; }
@@ -652,5 +652,6 @@ a.link-row:hover .link-name, a.link-row:hover .link-go, a.link-row:focus-visible
 .link-thumb .logo-dark { display: none; }
 html:not([data-mode="light"]) .link-thumb .logo-light { display: none; }
 html:not([data-mode="light"]) .link-thumb.is-logo img.logo-dark { display: block; filter: none; }
+
 
 
