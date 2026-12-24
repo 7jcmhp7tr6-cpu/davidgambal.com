@@ -531,6 +531,15 @@
      "url": "https://www.facebook.com/share/g/1CdfJynjGp/"
     },
     {
+     "id": "ln-frank-nash",
+     "name": "Frank Nash’s Original Music",
+     "image": "assets/img/logo-frank-nash-original-music-portrait.png",
+     "imageAlt": "Illustrated portrait of Frank Nash with a music note",
+     "description": "Listen to Frank Nash’s original music on ReverbNation.",
+     "buttonLabel": "Listen on ReverbNation",
+     "url": "https://www.reverbnation.com/fastone2/"
+    },
+    {
      "id": "pr-1217",
      "name": "1217 Percussion",
      "image": "assets/img/logo-percussion-1217.png",
@@ -619,15 +628,6 @@
      "description": "Follow David on his personal Facebook page.",
      "buttonLabel": "Facebook",
      "url": "https://www.facebook.com/david.gambal/"
-    },
-    {
-     "id": "ln-frank-nash",
-     "name": "Frank Nash’s Original Music",
-     "image": "assets/img/logo-frank-nash-original-music-portrait.png",
-     "imageAlt": "Illustrated portrait of Frank Nash with a music note",
-     "description": "Listen to Frank Nash’s original music on ReverbNation.",
-     "buttonLabel": "Listen on ReverbNation",
-     "url": "https://www.reverbnation.com/fastone2/"
     }
    ]
   },
@@ -732,6 +732,8 @@
  "rev": "rmy1t7pden0oa9",
  "publishedAt": "2026-12-24T17:02:24.050Z"
 }
+
+
 
 
 
