@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
   <title id="title">Minute Men Drum and Bugle Corps</title>
-  <desc id="desc">A clear Minute Men wordmark below a three-corner hat</desc>
+  <desc id="desc">A clear Minute Men wordmark with a distinct three-corner hat above it</desc>
   <circle cx="64" cy="64" r="59" fill="none" stroke="#111" stroke-width="3"/>
-  <!-- Three-corner hat, separated from the lettering below -->
-  <path d="M18 45c7-4 12-12 15-23 10 5 18 12 27 18-1-10 0-19 4-26 5 7 7 16 6 26 9-6 17-13 27-18 3 11 8 19 15 23-14 7-30 10-47 10S32 52 18 45Z" fill="#111"/>
-  <path d="M24 45c12 5 26 7 40 7s28-2 40-7" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
-  <circle cx="64" cy="39" r="4" fill="#fff"/>
-  <path d="M29 61h70" stroke="#111" stroke-width="1.5"/>
-  <text x="64" y="83" text-anchor="middle" fill="#111" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="800" letter-spacing=".4">MINUTE</text>
+  <!-- Front-facing tricorne: three raised corners with a separate curved brim -->
+  <path d="M16 48c9-6 13-14 16-25 10 6 20 14 30 17-1-10-1-19 2-25 4 6 4 15 3 25 10-3 20-11 29-17 3 11 7 19 16 25-15 7-31 10-48 10S31 55 16 48Z" fill="#111"/>
+  <path d="M21 48c12 5 27 7 43 7s31-2 43-7" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="64" cy="39" r="3.5" fill="#fff"/>
+  <path d="M31 64h66" stroke="#111" stroke-width="1.5"/>
+  <text x="64" y="84" text-anchor="middle" fill="#111" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="800" letter-spacing=".4">MINUTE</text>
   <text x="64" y="103" text-anchor="middle" fill="#111" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="800" letter-spacing="1.2">MEN</text>
-  <path d="M37 108h54" stroke="#111" stroke-width="1.4"/>
-  <text x="64" y="117" text-anchor="middle" fill="#111" font-family="Arial, Helvetica, sans-serif" font-size="5.8" font-weight="700" letter-spacing=".7">DRUM &amp; BUGLE CORPS</text>
+  <path d="M39 109h50" stroke="#111" stroke-width="1.4"/>
+  <text x="64" y="117" text-anchor="middle" fill="#111" font-family="Arial, Helvetica, sans-serif" font-size="5.7" font-weight="700" letter-spacing=".35">DRUM &amp; BUGLE CORPS</text>
 </svg>
