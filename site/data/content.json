@@ -558,15 +558,6 @@
      "url": "https://www.dci.org/"
     },
     {
-     "id": "ln-dca",
-     "name": "Drum Corps Associates (DCA)",
-     "image": "assets/img/logo-dca.png",
-     "imageAlt": "Drum Corps Associates (DCA)",
-     "description": "",
-     "buttonLabel": "dcacorps.org",
-     "url": "https://dcacorps.org/"
-    },
-    {
      "id": "ln-wgi",
      "name": "Winter Guard International (WGI)",
      "image": "assets/img/logo-wgi.png",
@@ -732,6 +723,7 @@
  "rev": "rmy1t7pden0oa9",
  "publishedAt": "2026-12-24T17:02:24.050Z"
 }
+
 
 
 
