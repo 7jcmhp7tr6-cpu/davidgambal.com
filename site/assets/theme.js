@@ -796,9 +796,14 @@
     return { html: rows ? out : '<div class="prose">' + G.renderRich(html) + '</div>', rows: rows, text: textOnly, logos: logoOnly };
   }
   // a page's text and highlight box; with logosLast (Judge), its rows of logos go below the box instead of in the text
+  function hasRichContent(html) {
+    var s = String(html || '');
+    return !!(s.replace(/<[^>]*>/g, '').replace(/&nbsp;|&#160;/gi, '').trim() || /<(img|figure|video|iframe|audio|svg)\b/i.test(s));
+  }
   function textAndBox(sec) {
-    var p = proseWithLogos(sec.html);
-    return sec.logosLast && p.rows && boxHtml(sec) ? p.text + boxHtml(sec) + p.logos : p.html + boxHtml(sec);
+    var p = hasRichContent(sec.html) ? proseWithLogos(sec.html) : { html: '', text: '', logos: '', rows: 0 };
+    var box = boxHtml(sec);
+    return sec.logosLast && p.rows && box ? p.text + box + p.logos : p.html + box;
   }
   // each logo's shape (width ÷ height) sets its size, so they all cover about the same area
   function sizeLogos(root) {
@@ -1275,4 +1280,3 @@
     if (nav && !nav.contains(e.relatedTarget) && !nav.matches(':hover')) pillOff(nav);
   });
 })();
-

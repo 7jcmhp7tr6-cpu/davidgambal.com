@@ -114,7 +114,7 @@
    "title": "Arranger",
    "menuTitle": "Arranger",
    "visible": true,
-   "html": "Content<p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p>",
+   "html": "",
    "lists": [
     {
      "id": "listmy1rp9e08xrat",
@@ -272,7 +272,7 @@
     }
    ],
    "tabOf": "s-percussionist",
-   "boxHtml": "<p>Highlight</p>"
+   "boxHtml": ""
   },
   {
    "id": "s-instructor",
@@ -713,4 +713,3 @@
  "rev": "rmy1t7pden0oa9",
  "publishedAt": "2026-12-24T17:02:24.050Z"
 }
-
