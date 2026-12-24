@@ -1,23 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
-  <title id="title">From the Pressbox</title>
-  <desc id="desc">A clear Pressbox wordmark above a stadium, bugle, drum, and flag</desc>
-  <text x="64" y="17" text-anchor="middle" fill="#111" font-family="Arial, Helvetica, sans-serif" font-size="7" font-weight="700" letter-spacing="1.8">FROM THE</text>
-  <text x="64" y="37" text-anchor="middle" fill="#111" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="800" letter-spacing=".6">PRESSBOX</text>
-  <path d="M16 43h96" stroke="#111" stroke-width="2"/>
-  <g fill="none" stroke="#111" stroke-width="3" stroke-linecap="square" stroke-linejoin="round">
-    <!-- Press box and the field below it -->
-    <path d="M27 52h74M32 56v20h64V56M25 77h78"/>
-    <path d="M40 60h12v10H40zM58 60h12v10H58zM76 60h12v10H76z" stroke-width="2.5"/>
-    <path d="M35 81h58m-44 0-5 6m19-6v6m19-6 5 6" stroke-width="2.5"/>
-    <!-- Flag at the stadium edge -->
-    <path d="M108 53v31"/>
-    <path d="M108 54h12l-4 5 4 5h-12z" fill="#111" stroke-width="2"/>
-    <!-- Bugle -->
-    <path d="M12 101h12l10-7h9l-4 7 4 7h-9l-10-7H12z"/>
-    <path d="M43 101h13c6 0 9 4 9 9v1c0 5-3 7-8 7H48c-5 0-8-2-8-7v-3m9-7v7m7-9v9" stroke-width="2.5"/>
-    <!-- Snare drum -->
-    <ellipse cx="93" cy="100" rx="19" ry="6"/>
-    <path d="M74 100v13c0 4 8 7 19 7s19-3 19-7v-13m-36 5c7 5 27 5 34 0"/>
-    <path d="M81 91l23 14m-2-16-20 16" stroke-width="2.5"/>
+  <title id="title">From the Pressbox scoresheet</title>
+  <desc id="desc">A bold scoresheet with a clear heading and score rows</desc>
+  <path d="M25 12h61l18 18v86H25z" fill="none" stroke="#111" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M86 13v19h18" fill="none" stroke="#111" stroke-width="4" stroke-linejoin="round"/>
+  <text x="64" y="53" text-anchor="middle" fill="#111" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="800" letter-spacing="1">SCORES</text>
+  <path d="M35 61h50" stroke="#111" stroke-width="3"/>
+  <text x="37" y="76" fill="#111" font-family="Arial, Helvetica, sans-serif" font-size="6.5" font-weight="700" letter-spacing=".5">CORPS</text>
+  <text x="84" y="76" fill="#111" font-family="Arial, Helvetica, sans-serif" font-size="6.5" font-weight="700" letter-spacing=".4">SCORE</text>
+  <g fill="none" stroke="#111" stroke-width="2.5" stroke-linecap="round">
+    <path d="M37 84h34m-34 12h34m-34 12h34"/>
+    <rect x="78" y="80" width="20" height="9" rx="1"/>
+    <rect x="78" y="92" width="20" height="9" rx="1"/>
+    <rect x="78" y="104" width="20" height="9" rx="1"/>
   </g>
 </svg>
