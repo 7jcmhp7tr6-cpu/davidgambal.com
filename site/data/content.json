@@ -501,7 +501,7 @@
    "menuTitle": "Links",
    "visible": true,
    "linkCards": true,
-   "html": "<p>Links associated with Dave.</p>",
+   "html": "<p>Where to buy Gambal Music cymbal straps and pads, David's Innovative Percussion artist profile, and the drum corps and judging circuits he has been part of.</p>",
    "tabs": [
     {
      "id": "ln-weiss",
@@ -524,72 +524,18 @@
     {
      "id": "ln-unpolished",
      "name": "Unpolished",
-     "image": "assets/img/logo-unpolished-the-band.svg",
-     "imageAlt": "Unpolished - The Band logo",
+     "image": "assets/img/logo-unpolished.png",
+     "imageAlt": "Unpolished",
      "description": "David's band, with his wife Laura on bass. Unpolished plays throughout NEPA.",
      "buttonLabel": "Facebook",
      "url": "https://www.facebook.com/share/g/1CdfJynjGp/"
-    },
-    {
-     "id": "tabmxy0kqg3au3z3",
-     "name": "David Gambal on Facebook",
-     "image": "assets/img/logo-facebook-mono.svg",
-     "imageAlt": "Facebook",
-     "description": "Follow David on his personal Facebook page.",
-     "buttonLabel": "Facebook",
-     "url": "https://www.facebook.com/david.gambal/"
-    },
-    {
-     "id": "ln-nja-hall-of-fame",
-     "name": "National Judges Association (NJA) Hall of Fame",
-     "image": "assets/img/logo-nja-hall-of-fame-clean.svg",
-     "imageAlt": "NJA Hall of Fame badge",
-     "description": "Explore the NJA Hall of Fame and its honorees.",
-     "buttonLabel": "Hall of Fame",
-     "url": "https://njatob.org/nja-hall-of-fame/"
-    },
-    {
-     "id": "ln-nja",
-     "name": "National Judges Association (NJA)",
-     "image": "assets/img/logo-tob-tia.png",
-     "imageAlt": "Tournament of Bands and Tournament Indoor Association",
-     "description": "The judging association for Tournament of Bands (TOB) and Tournament Indoor Association (TIA) events.",
-     "buttonLabel": "njatob.org",
-     "url": "https://njatob.org/"
-    },
-    {
-     "id": "ln-tob-info-archive",
-     "name": "Tournament of Bands Information Archive & Scores",
-     "image": "assets/img/logo-tob-info-archive.png",
-     "imageAlt": "Tournament of Bands and Tournament Indoor Association logo",
-     "description": "An archive of Tournament of Bands information and competition scores.",
-     "buttonLabel": "tob-info.net",
-     "url": "https://www.tob-info.net/"
-    },
-    {
-     "id": "ln-minute-men-drum-and-bugle-corps",
-     "name": "Minute Men Drum and Bugle Corps",
-     "image": "assets/img/logo-minute-men-drum-and-bugle-corps.svg",
-     "imageAlt": "Minute Men Drum and Bugle Corps monogram badge",
-     "description": "Connect with the Minute Men Drum and Bugle Corps community on Facebook.",
-     "buttonLabel": "Facebook group",
-     "url": "https://www.facebook.com/groups/23549209995"
-    },
-    {
-     "id": "ln-frank-nash",
-     "name": "Frank Nash’s Original Music",
-     "image": "assets/img/logo-frank-nash-original-music-portrait.png",
-     "imageAlt": "Illustrated portrait of Frank Nash with a music note",
-     "description": "Listen to Frank Nash’s original music on ReverbNation.",
-     "buttonLabel": "Listen on ReverbNation",
-     "url": "https://www.reverbnation.com/fastone2/"
     },
     {
      "id": "pr-1217",
      "name": "1217 Percussion",
      "image": "assets/img/logo-percussion-1217.png",
      "imageAlt": "Percussion 1217, Old Forge, PA",
-     "description": "Handcrafted rope-tension snare drums, custom built in Old Forge, Pennsylvania.",
+     "description": "David has a partnership with Dave Roche of 1217 Percussion.\n\nA line or two more about the partnership goes here.",
      "buttonLabel": "Visit",
      "url": "https://www.percussion1217.com/about"
     },
@@ -603,40 +549,13 @@
      "url": "https://www.dci.org/"
     },
     {
-     "id": "ln-bridgemen-alumni",
-     "name": "Bridgemen Alumni",
-     "image": "assets/img/logo-bridgemen-alumni.svg",
-     "imageAlt": "Bridgemen Alumni badge",
-     "description": "A Facebook community for Bridgemen alumni.",
-     "buttonLabel": "Facebook group",
-     "url": "https://www.facebook.com/groups/261938140488057/"
-    },
-    {
-     "id": "ln-bridgemen-fan-page",
-     "name": "Bridgemen Fan Page",
-     "image": "assets/img/logo-bridgemen-fan-page.svg",
-     "imageAlt": "Bridgemen Fan Page community badge",
-     "description": "A Facebook community for fans of the Bridgemen.",
-     "buttonLabel": "Facebook group",
-     "url": "https://www.facebook.com/groups/563042034735165/"
-    },
-    {
-     "id": "ln-bridgemen-brass",
-     "name": "Bridgemen Brass",
-     "image": "assets/img/logo-bridgemen-brass.svg",
-     "imageAlt": "Bridgemen Brass bugle badge",
-     "description": "A brass ensemble and minicorps performing exhibitions, competitions, parades, and community events.",
-     "buttonLabel": "Visit website",
-     "url": "https://www.bridgemenbrass.com/"
-    },
-    {
-     "id": "ln-from-the-pressbox",
-     "name": "From the Pressbox",
-     "image": "assets/img/logo-from-the-pressbox-corps.svg",
-     "imageAlt": "From the Pressbox scoresheet icon",
-     "description": "Browse archives of Drum and Bugle Corps scores.",
-     "buttonLabel": "Browse scores",
-     "url": "https://fromthepressbox.com/"
+     "id": "ln-dca",
+     "name": "Drum Corps Associates (DCA)",
+     "image": "assets/img/logo-dca.png",
+     "imageAlt": "Drum Corps Associates (DCA)",
+     "description": "",
+     "buttonLabel": "dcacorps.org",
+     "url": "https://dcacorps.org/"
     },
     {
      "id": "ln-wgi",
@@ -653,8 +572,8 @@
      "image": "assets/img/logo-kida.png",
      "imageAlt": "Keystone Indoor Drill Association (KIDA)",
      "description": "",
-     "buttonLabel": "kida.org",
-     "url": "https://www.kida.org/"
+     "buttonLabel": "wgi.org",
+     "url": "https://www.wgi.org/circuit_partner/keystone-indoor-drill-association/"
     },
     {
      "id": "ln-pmsba",
@@ -666,13 +585,49 @@
      "url": "https://www.pmsba.org/"
     },
     {
-     "id": "ln-brian-sebastian-movie-reviews",
-     "name": "Brian Sebastian’s Movie Reviews & More",
-     "image": "assets/img/logo-brian-sebastian-movie-reviews.svg",
-     "imageAlt": "Monochrome film frame and play button logo",
-     "description": "Watch movie reviews and entertainment videos from Brian Sebastian.",
-     "buttonLabel": "Watch on YouTube",
-     "url": "https://www.youtube.com/moviereviewsnmore"
+     "id": "ln-nja",
+     "name": "National Judges Association (NJA)",
+     "image": "assets/img/logo-tob-tia.png",
+     "imageAlt": "Tournament of Bands and Tournament Indoor Association",
+     "description": "The judging association for Tournament of Bands (TOB) and Tournament Indoor Association (TIA) events.",
+     "buttonLabel": "njatob.org",
+     "url": "https://njatob.org/"
+    },
+    {
+     "id": "ln-nja-hall-of-fame",
+     "name": "National Judges Association (NJA) Hall of Fame",
+     "image": "assets/img/logo-nja-hall-of-fame-clean.svg",
+     "imageAlt": "NJA Hall of Fame badge",
+     "description": "Explore the NJA Hall of Fame and its honorees.",
+     "buttonLabel": "Hall of Fame",
+     "url": "https://njatob.org/nja-hall-of-fame/"
+    },
+    {
+     "id": "ln-tob-info-archive",
+     "name": "Tournament of Bands Information Archive & Scores",
+     "image": "assets/img/logo-tob-info-archive.png",
+     "imageAlt": "Tournament of Bands and Tournament Indoor Association logo",
+     "description": "An archive of Tournament of Bands information and competition scores.",
+     "buttonLabel": "tob-info.net",
+     "url": "https://www.tob-info.net/"
+    },
+    {
+     "id": "tabmxy0kqg3au3z3",
+     "name": "David Gambal on Facebook",
+     "image": "assets/img/logo-facebook-mono.svg",
+     "imageAlt": "Facebook",
+     "description": "Follow David on his personal Facebook page.",
+     "buttonLabel": "Facebook",
+     "url": "https://www.facebook.com/david.gambal/"
+    },
+    {
+     "id": "ln-frank-nash",
+     "name": "Frank Nash’s Original Music",
+     "image": "assets/img/logo-frank-nash-original-music-portrait.png",
+     "imageAlt": "Illustrated portrait of Frank Nash with a music note",
+     "description": "Listen to Frank Nash’s original music on ReverbNation.",
+     "buttonLabel": "Listen on ReverbNation",
+     "url": "https://www.reverbnation.com/fastone2/"
     }
    ]
   },
@@ -683,73 +638,47 @@
    "title": "History of Gambal Manufacturing",
    "menuTitle": "Gambal Mfg",
    "visible": true,
-   "html": "<p>A short introduction to the history of Gambal Manufacturing goes here.</p><h2>How it started</h2><p>The story of the first pair: when and why David made them, and who played them first.</p><h2>Through the years</h2><p>Milestones, models and the players and ensembles who used them.</p><ul><li>A milestone</li><li>Another milestone</li><li>And another</li></ul><h2>Today</h2><p>Where the mallets are now, and where to find them.</p>",
+   "html": "<p><br></p>",
    "photos": [
     {
-     "id": "p31",
-     "src": "https://images.unsplash.com/photo-1788296817269-8df0458ab799?auto=format&fit=max&q=75&w=1800",
-     "alt": "Tools on a workbench in a sunlit workshop",
-     "caption": ""
+     "id": "pmy236j7dn91qd",
+     "src": "img:imy236j7b3w80z",
+     "alt": "",
+     "caption": "",
+     "w": 1736,
+     "h": 1181
     },
     {
-     "id": "p32",
-     "src": "https://images.unsplash.com/photo-1659930087003-2d64e33181f7?auto=format&fit=max&q=75&w=1800",
-     "alt": "Marking a line on a wooden board",
-     "caption": ""
+     "id": "pmy236j8kohdsp",
+     "src": "img:imy236j8iibm01",
+     "alt": "",
+     "caption": "",
+     "w": 1728,
+     "h": 1174
     },
     {
-     "id": "p33",
-     "src": "https://images.unsplash.com/photo-1679797850019-3d0d8659a695?auto=format&fit=max&q=75&w=1800",
-     "alt": "Shaping a piece of wood",
-     "caption": ""
+     "id": "pmy236j9s6xgej",
+     "src": "img:imy236j9pjzhqq",
+     "alt": "",
+     "caption": "",
+     "w": 1741,
+     "h": 1185
     },
     {
-     "id": "p34",
-     "src": "https://images.unsplash.com/photo-1497219055242-93359eeed651?auto=format&fit=max&q=75&w=1800",
-     "alt": "Carving with a chisel",
-     "caption": ""
+     "id": "pmy236j68jznm6",
+     "src": "img:imy236j65mwb0j",
+     "alt": "",
+     "caption": "",
+     "w": 1742,
+     "h": 1181
     },
     {
-     "id": "p35",
-     "src": "https://images.unsplash.com/photo-1761544775659-aaa6fa2e5b3d?auto=format&fit=max&q=75&w=1800",
-     "alt": "Woodworking tools on the wall",
-     "caption": ""
-    },
-    {
-     "id": "p36",
-     "src": "https://images.unsplash.com/photo-1779031242515-205111711b23?auto=format&fit=max&q=75&w=1800",
-     "alt": "Working wood at the bench",
-     "caption": ""
-    },
-    {
-     "id": "p37",
-     "src": "https://images.unsplash.com/photo-1639274032746-22a80d3f6636?auto=format&fit=max&q=75&w=1800",
-     "alt": "A drum set in black and white",
-     "caption": ""
-    },
-    {
-     "id": "p38",
-     "src": "https://images.unsplash.com/photo-1620726990396-e0e479cf4f04?auto=format&fit=max&q=75&w=1800",
-     "alt": "An old drum set",
-     "caption": ""
-    },
-    {
-     "id": "p39",
-     "src": "https://images.unsplash.com/photo-1570372323342-7d843e3d80ac?auto=format&fit=max&q=75&w=1800",
-     "alt": "A row of snare drums",
-     "caption": ""
-    },
-    {
-     "id": "p40",
-     "src": "https://images.unsplash.com/photo-1721179389414-8c3f507e2bc2?auto=format&fit=max&q=75&w=1800",
-     "alt": "A drummer in black and white",
-     "caption": ""
-    },
-    {
-     "id": "p41",
-     "src": "https://images.unsplash.com/photo-1445375011782-2384686778a0?auto=format&fit=max&q=75&w=1800",
-     "alt": "Musicians with their instruments",
-     "caption": ""
+     "id": "pmy236j3ne7clu",
+     "src": "img:imy236j3js552c",
+     "alt": "",
+     "caption": "",
+     "w": 1536,
+     "h": 2048
     }
    ],
    "photosHeading": "Pictures"
@@ -773,7 +702,33 @@
  ],
  "layout": "stage-2026-12",
  "stageStep": 44,
- "media": {},
- "rev": "rmy1t7pden0oa9",
- "publishedAt": "2026-12-24T17:02:24.050Z"
+ "media": {
+  "imy236j7b3w80z": {
+   "ext": "jpg",
+   "w": 1736,
+   "h": 1181
+  },
+  "imy236j8iibm01": {
+   "ext": "jpg",
+   "w": 1728,
+   "h": 1174
+  },
+  "imy236j9pjzhqq": {
+   "ext": "jpg",
+   "w": 1741,
+   "h": 1185
+  },
+  "imy236j65mwb0j": {
+   "ext": "jpg",
+   "w": 1742,
+   "h": 1181
+  },
+  "imy236j3js552c": {
+   "ext": "jpg",
+   "w": 1536,
+   "h": 2048
+  }
+ },
+ "rev": "rmy237jxkehgxn",
+ "publishedAt": "2026-12-24T21:42:13.160Z"
 }
