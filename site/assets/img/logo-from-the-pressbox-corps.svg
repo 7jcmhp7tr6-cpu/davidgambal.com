@@ -1,20 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
   <title id="title">From the Pressbox</title>
-  <desc id="desc">A bold stadium press box with a bugle and snare drum</desc>
-  <g fill="none" stroke="#111" stroke-width="4" stroke-linecap="square" stroke-linejoin="round">
-    <!-- Large press box silhouette -->
-    <path d="M22 20h84M27 27h74v30H27zM20 58h88"/>
-    <path d="M35 32v19m14-19v19m14-19v19m14-19v19m14-19v19" stroke-width="3"/>
-    <!-- Simplified stadium seating and field -->
-    <path d="M20 64 36 82m72-18L92 82M30 65l12 13m56-13L86 78M44 66h40M39 74h50M36 82h56" stroke-width="3"/>
-    <path d="M46 84v6m18-6v7m18-7v6" stroke-width="2.5"/>
-    <!-- Bugle: broad bell and easy-to-read loop -->
-    <path d="M13 99h16l12-9h10l-5 9 5 9H41l-12-9H13z"/>
-    <path d="M51 99h16c7 0 11 4 11 10v2c0 5-4 8-9 8H56c-6 0-9-3-9-8v-4"/>
-    <path d="M57 91v7m8-9v9m8-7v7" stroke-width="3"/>
+  <desc id="desc">A clear Pressbox wordmark above a stadium, bugle, drum, and flag</desc>
+  <text x="64" y="17" text-anchor="middle" fill="#111" font-family="Arial, Helvetica, sans-serif" font-size="7" font-weight="700" letter-spacing="1.8">FROM THE</text>
+  <text x="64" y="37" text-anchor="middle" fill="#111" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="800" letter-spacing=".6">PRESSBOX</text>
+  <path d="M16 43h96" stroke="#111" stroke-width="2"/>
+  <g fill="none" stroke="#111" stroke-width="3" stroke-linecap="square" stroke-linejoin="round">
+    <!-- Press box and the field below it -->
+    <path d="M27 52h74M32 56v20h64V56M25 77h78"/>
+    <path d="M40 60h12v10H40zM58 60h12v10H58zM76 60h12v10H76z" stroke-width="2.5"/>
+    <path d="M35 81h58m-44 0-5 6m19-6v6m19-6 5 6" stroke-width="2.5"/>
+    <!-- Flag at the stadium edge -->
+    <path d="M108 53v31"/>
+    <path d="M108 54h12l-4 5 4 5h-12z" fill="#111" stroke-width="2"/>
+    <!-- Bugle -->
+    <path d="M12 101h12l10-7h9l-4 7 4 7h-9l-10-7H12z"/>
+    <path d="M43 101h13c6 0 9 4 9 9v1c0 5-3 7-8 7H48c-5 0-8-2-8-7v-3m9-7v7m7-9v9" stroke-width="2.5"/>
     <!-- Snare drum -->
-    <ellipse cx="96" cy="96" rx="21" ry="7"/>
-    <path d="M75 96v15c0 5 9 8 21 8s21-3 21-8V96M77 101c8 6 30 6 38 0"/>
-    <path d="M83 88l26 16m-2-18L85 103" stroke-width="3"/>
+    <ellipse cx="93" cy="100" rx="19" ry="6"/>
+    <path d="M74 100v13c0 4 8 7 19 7s19-3 19-7v-13m-36 5c7 5 27 5 34 0"/>
+    <path d="M81 91l23 14m-2-16-20 16" stroke-width="2.5"/>
   </g>
 </svg>
