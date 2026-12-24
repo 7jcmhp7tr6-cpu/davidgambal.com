@@ -603,6 +603,33 @@
      "url": "https://www.dci.org/"
     },
     {
+     "id": "ln-bridgemen-alumni",
+     "name": "Bridgemen Alumni",
+     "image": "assets/img/logo-bridgemen-alumni.svg",
+     "imageAlt": "Bridgemen Alumni badge",
+     "description": "A Facebook community for Bridgemen alumni.",
+     "buttonLabel": "Facebook group",
+     "url": "https://www.facebook.com/groups/261938140488057/"
+    },
+    {
+     "id": "ln-bridgemen-fan-page",
+     "name": "Bridgemen Fan Page",
+     "image": "assets/img/logo-bridgemen-fan-page.svg",
+     "imageAlt": "Bridgemen Fan Page community badge",
+     "description": "A Facebook community for fans of the Bridgemen.",
+     "buttonLabel": "Facebook group",
+     "url": "https://www.facebook.com/groups/563042034735165/"
+    },
+    {
+     "id": "ln-bridgemen-brass",
+     "name": "Bridgemen Brass",
+     "image": "assets/img/logo-bridgemen-brass.svg",
+     "imageAlt": "Bridgemen Brass bugle badge",
+     "description": "A brass ensemble and minicorps performing exhibitions, competitions, parades, and community events.",
+     "buttonLabel": "Visit website",
+     "url": "https://www.bridgemenbrass.com/"
+    },
+    {
      "id": "ln-from-the-pressbox",
      "name": "From the Pressbox",
      "image": "assets/img/logo-from-the-pressbox-corps.svg",

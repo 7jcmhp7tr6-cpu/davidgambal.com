@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">Bridgemen Fan Page</title>
+  <desc id="desc">A monochrome badge for the Bridgemen fan community</desc>
+  <circle cx="64" cy="64" r="59" fill="none" stroke="#111" stroke-width="3"/>
+  <text x="64" y="27" text-anchor="middle" fill="#111" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="800" letter-spacing="1.1">BRIDGEMEN</text>
+  <path d="M32 35h64" stroke="#111" stroke-width="1.5"/>
+  <g fill="#111">
+    <circle cx="64" cy="50" r="6"/>
+    <circle cx="45" cy="55" r="4.5"/>
+    <circle cx="83" cy="55" r="4.5"/>
+    <path d="M52 68c0-7 5-12 12-12s12 5 12 12v3H52z"/>
+    <path d="M34 69c0-6 4-10 10-10s10 4 10 10v2H34zM74 69c0-6 4-10 10-10s10 4 10 10v2H74z"/>
+  </g>
+  <path d="M28 80h72" stroke="#111" stroke-width="1.5"/>
+  <text x="64" y="101" text-anchor="middle" fill="#111" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="800" letter-spacing="1.6">FAN PAGE</text>
+  <text x="64" y="115" text-anchor="middle" fill="#111" font-family="Arial, Helvetica, sans-serif" font-size="6.2" font-weight="700" letter-spacing="1">FACEBOOK COMMUNITY</text>
+</svg>

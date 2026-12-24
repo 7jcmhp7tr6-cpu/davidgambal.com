@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">Bridgemen Brass</title>
+  <desc id="desc">A monochrome badge with a bold bugle and Bridgemen Brass lettering</desc>
+  <circle cx="64" cy="64" r="59" fill="none" stroke="#111" stroke-width="3"/>
+  <text x="64" y="29" text-anchor="middle" fill="#111" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="800" letter-spacing="1.2">BRIDGEMEN</text>
+  <path d="M30 36h68" stroke="#111" stroke-width="1.5"/>
+  <g fill="none" stroke="#111" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 65h18l11-9h13l-5 9 5 9H49l-11-9H20z" fill="#111"/>
+    <path d="M60 65h24c7 0 11 4 11 11v5c0 7-4 11-11 11H63c-8 0-12-4-12-11v-4m15-12v-8m9 8v-8m9 8v-8"/>
+    <path d="M71 81v1" stroke="#fff" stroke-width="2"/>
+  </g>
+  <path d="M38 103h52" stroke="#111" stroke-width="1.5"/>
+  <text x="64" y="118" text-anchor="middle" fill="#111" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="800" letter-spacing="3">BRASS</text>
+</svg>
