@@ -280,7 +280,7 @@
    "title": "Instructor",
    "menuTitle": "Instructor",
    "visible": true,
-   "html": "<p>David's teaching goes here: students, programs, clinics and masterclasses.</p><p>The groups and awards below are sample entries for now.</p>",
+   "html": "<br>",
    "lists": [
     {
      "id": "list-instructor-groups",
@@ -291,28 +291,8 @@
      ],
      "rows": [
       [
-       "John Doe High School",
-       "1995–2000; 2017–2021"
-      ],
-      [
-       "Jane Doe Regional High School",
-       "2002–2006"
-      ],
-      [
-       "Maple Ridge High School",
-       "2009–2013"
-      ],
-      [
-       "Riverbend Area High School",
-       "2014–2018"
-      ],
-      [
-       "Northfield Township High School",
-       "2020–2024"
-      ],
-      [
-       "Oakwood Hills High School",
-       "2022–2024"
+       "",
+       ""
       ]
      ]
     },
@@ -326,34 +306,9 @@
      ],
      "rows": [
       [
-       "2023",
-       "Northfield Township High School",
-       "Overall 1st, Percussion 1st"
-      ],
-      [
-       "2019",
-       "John Doe High School",
-       "Overall 2nd, Percussion 1st"
-      ],
-      [
-       "2016",
-       "Riverbend Area High School",
-       "Percussion 1st"
-      ],
-      [
-       "2011",
-       "Maple Ridge High School",
-       "Overall 1st, Music 2nd"
-      ],
-      [
-       "2004",
-       "Jane Doe Regional High School",
-       "Overall 3rd, Percussion 1st"
-      ],
-      [
-       "1997",
-       "John Doe High School",
-       "Overall 1st, Percussion 2nd"
+       "",
+       "",
+       ""
       ]
      ]
     }
@@ -367,8 +322,24 @@
    "title": "Consultant",
    "menuTitle": "Consultant",
    "visible": true,
-   "html": "<p>David's consulting work goes here: the bands, programs and organizations he advises, and what he helps them with.</p>",
-   "tabOf": "s-percussionist"
+   "html": "<p><br></p>",
+   "tabOf": "s-percussionist",
+   "lists": [
+    {
+     "id": "listmy1spby2wwjmf",
+     "title": "Consultant",
+     "columns": [
+      "Ensemble Name",
+      "Details"
+     ],
+     "rows": [
+      [
+       "",
+       ""
+      ]
+     ]
+    }
+   ]
   },
   {
    "id": "s-podcasts",
@@ -729,6 +700,6 @@
  "layout": "stage-2026-12",
  "stageStep": 44,
  "media": {},
- "rev": "rmy1snorklolsf",
- "publishedAt": "2026-12-24T16:46:50.144Z"
+ "rev": "rmy1sprdqcxjet",
+ "publishedAt": "2026-12-24T16:48:26.846Z"
 }
