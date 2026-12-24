@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">Unpolished - The Band</title>
+  <circle cx="64" cy="64" r="60" fill="#111"/>
+  <circle cx="64" cy="64" r="54" fill="none" stroke="#fff" stroke-width="2"/>
+  <path d="M58 17v22c-1-4-5-6-9-4-5 2-5 9-1 11 4 2 10-1 10-7m0-22 14-3v19c-1-4-5-5-9-3-4 2-5 8-1 10 4 2 10-1 10-7V14z" fill="#fff"/>
+  <text x="64" y="62" text-anchor="middle" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="1.05">UNPOLISHED</text>
+  <path d="M31 69h66" stroke="#fff" stroke-width="1.5"/>
+  <text x="64" y="86" text-anchor="middle" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" letter-spacing="2">THE BAND</text>
+  <path d="M45 99v8m8-12v12m8-16v16m8-12v12m8-8v8" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

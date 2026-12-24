@@ -524,11 +524,20 @@
     {
      "id": "ln-unpolished",
      "name": "Unpolished",
-     "image": "assets/img/logo-unpolished.png",
-     "imageAlt": "Unpolished",
+     "image": "assets/img/logo-unpolished-the-band.svg",
+     "imageAlt": "Unpolished - The Band logo",
      "description": "David's band, with his wife Laura on bass. Unpolished plays throughout NEPA.",
      "buttonLabel": "Facebook",
      "url": "https://www.facebook.com/share/g/1CdfJynjGp/"
+    },
+    {
+     "id": "tabmxy0kqg3au3z3",
+     "name": "David Gambal on Facebook",
+     "image": "assets/img/logo-facebook-mono.svg",
+     "imageAlt": "Facebook",
+     "description": "Follow David on his personal Facebook page.",
+     "buttonLabel": "Facebook",
+     "url": "https://www.facebook.com/david.gambal/"
     },
     {
      "id": "ln-frank-nash",
@@ -572,8 +581,8 @@
      "image": "assets/img/logo-kida.png",
      "imageAlt": "Keystone Indoor Drill Association (KIDA)",
      "description": "",
-     "buttonLabel": "wgi.org",
-     "url": "https://www.wgi.org/circuit_partner/keystone-indoor-drill-association/"
+     "buttonLabel": "kida.org",
+     "url": "https://www.kida.org/"
     },
     {
      "id": "ln-pmsba",
@@ -610,15 +619,6 @@
      "description": "An archive of Tournament of Bands information and competition scores.",
      "buttonLabel": "tob-info.net",
      "url": "https://www.tob-info.net/"
-    },
-    {
-     "id": "tabmxy0kqg3au3z3",
-     "name": "David Gambal on Facebook",
-     "image": "assets/img/logo-facebook-mono.svg",
-     "imageAlt": "Facebook",
-     "description": "Follow David on his personal Facebook page.",
-     "buttonLabel": "Facebook",
-     "url": "https://www.facebook.com/david.gambal/"
     }
    ]
   },
@@ -723,6 +723,7 @@
  "rev": "rmy1t7pden0oa9",
  "publishedAt": "2026-12-24T17:02:24.050Z"
 }
+
 
 
 
