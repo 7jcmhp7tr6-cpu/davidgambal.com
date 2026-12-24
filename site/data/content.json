@@ -595,11 +595,12 @@
     },
     {
      "id": "tabmxy0kqg3au3z3",
-     "name": "My Facebook",
-     "image": "",
-     "description": "My personal Facebook page.",
+     "name": "David Gambal on Facebook",
+     "image": "assets/img/logo-facebook-mono.svg",
+     "imageAlt": "Facebook",
+     "description": "Follow David on his personal Facebook page.",
      "buttonLabel": "Facebook",
-     "url": ""
+     "url": "https://www.facebook.com/david.gambal/"
     },
     {
      "id": "ln-frank-nash",
@@ -713,3 +714,4 @@
  "rev": "rmy1t7pden0oa9",
  "publishedAt": "2026-12-24T17:02:24.050Z"
 }
+
