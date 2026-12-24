@@ -628,6 +628,15 @@
      "description": "",
      "buttonLabel": "pmsba.org",
      "url": "https://www.pmsba.org/"
+    },
+    {
+     "id": "ln-brian-sebastian-movie-reviews",
+     "name": "Brian Sebastian’s Movie Reviews & More",
+     "image": "assets/img/logo-brian-sebastian-movie-reviews.svg",
+     "imageAlt": "Monochrome film frame and play button logo",
+     "description": "Watch movie reviews and entertainment videos from Brian Sebastian.",
+     "buttonLabel": "Watch on YouTube",
+     "url": "https://www.youtube.com/moviereviewsnmore"
     }
    ]
   },

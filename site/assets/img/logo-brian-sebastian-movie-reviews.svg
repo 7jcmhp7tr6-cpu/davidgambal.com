@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">Brian Sebastian’s Movie Reviews and More</title>
+  <circle cx="64" cy="64" r="58" fill="none" stroke="#111" stroke-width="4"/>
+  <g fill="none" stroke="#111" stroke-width="3">
+    <rect x="27" y="24" width="74" height="54" rx="2"/>
+    <path d="M27 37h74M27 65h74"/>
+    <path d="M37 24v13m18-13v13m18-13v13m18-13v13M37 65v13m18-13v13m18-13v13m18-13v13"/>
+    <path d="M53 43v16l16-8z" fill="#111" stroke-linejoin="round"/>
+    <path d="M34 88h60"/>
+  </g>
+  <text x="64" y="108" text-anchor="middle" fill="#111" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="700" letter-spacing="2">MRM</text>
+</svg>
