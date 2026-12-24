@@ -114,7 +114,7 @@
    "title": "Arranger",
    "menuTitle": "Arranger",
    "visible": true,
-   "html": "<p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p>",
+   "html": "Content<p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p>",
    "lists": [
     {
      "id": "listmy1rp9e08xrat",
@@ -271,7 +271,8 @@
      ]
     }
    ],
-   "tabOf": "s-percussionist"
+   "tabOf": "s-percussionist",
+   "boxHtml": "<p>Highlight</p>"
   },
   {
    "id": "s-instructor",
@@ -700,6 +701,6 @@
  "layout": "stage-2026-12",
  "stageStep": 44,
  "media": {},
- "rev": "rmy1sprdqcxjet",
- "publishedAt": "2026-12-24T16:48:26.846Z"
+ "rev": "rmy1t7pden0oa9",
+ "publishedAt": "2026-12-24T17:02:24.050Z"
 }
