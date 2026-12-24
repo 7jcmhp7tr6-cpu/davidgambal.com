@@ -114,7 +114,7 @@
    "title": "Arranger",
    "menuTitle": "Arranger",
    "visible": true,
-   "html": "<p><br></p><p>Pocono Mountain High School Indoor Percussion, Pocono Summit, PA</p><p>Pocono Mountain West High School Marching Band</p><p><br></p><p>Lake-Lehman High School Marching Band, Lehman, PA</p><p>Lake-Lehman High School Indoor Percussion, Lehman, PA</p><p><br></p><p>Montrose Area High School Marching Band, Montrose, PA</p><p>Montrose Area High School Indoor Percussion, Montrose, PA</p><p><br></p><p>Dallas High School Marching Band, Dallas, PA</p><p>Dallas High School Indoor Percussion, Dallas, PA</p><p>Dallas High School Indoor Guard - Drill Design, Dallas, PA</p><p><br></p><p>West Deptford High School Marching Band, West Deptford, NJ\n\n</p><p><br></p><p>Huntingdon Area High School Marching Band, Huntingdon, PA</p><p>Huntingdon Area High School Indoor Percussion, Huntingdon, PA</p><p><br></p><p>Middletown South High School Marching Band, Middletown, NJ</p><br><p>Hazleton Area High School Marching Band, Hazleton, PA</p><p><br></p><p>Pittston Area High School Marching Band, Pittston, PA</p>\n\n<p><br></p><p>Manheim Central High School Marching Band, Manheim, PA</p><p><br></p><p>Hoboken High School Marching Band, Hoboken, NJ\n\n</p><p><br></p><p>East Stroudsburg North High School Marching Band, East Stroudsburg, PA</p><p>East Stroudsburg South High School Marching Band, East Stroudsburg, PA</p><p><br></p><p>Columbus High School Marching Band, Columbus, NE</p><p><br></p><p>Salisbury High School Marching Band, Salisbury, PA</p><p><br></p><p>Tyrone Area High School, Tyrone, PA</p><p><br></p><p>Old Forge High School Marching Band, Old Forge, PA</p><br><p>Bridgemen Drum and Bugle Corps, Bayonne, NJ</p><p><br></p><p>Westshoremen Drum and Bugle Corps, Harrisburg, PA</p><p><br></p><p>Bloomsburg University Marching Band, Bloomsburg, PA</p><p><br></p><p>South Hagerstown High School Indoor Percussion - Drill Design, Hagerstown, MD</p>",
+   "html": "<p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p>",
    "lists": [
     {
      "id": "listmy1rp9e08xrat",
@@ -127,6 +127,86 @@
       [
        "Pocono Mountain High School Marching Band, Swiftwater, PA",
        "1994-2001"
+      ],
+      [
+       "Pocono Mountain West High School Marching Band",
+       "2002-2005;2014-2025"
+      ],
+      [
+       "Lake-Lehman High School Marching Band, Lehman, PA",
+       "1989-2005;2012-2013"
+      ],
+      [
+       "Montrose Area High School Marching Band, Montrose, PA",
+       "1989-1993;1998-1999"
+      ],
+      [
+       "Dallas High School Marching Band, Dallas, PA",
+       "1987-2007"
+      ],
+      [
+       "West Deptford High School Marching Band, West Deptford, NJ ",
+       "2006-2015"
+      ],
+      [
+       "Huntingdon Area High School Marching Band, Huntingdon, PA",
+       "2003-2006"
+      ],
+      [
+       "Middletown South High School Marching Band, Middletown, NJ",
+       "2026"
+      ],
+      [
+       "Hazleton Area High School Marching Band, Hazleton, PA",
+       "1994-1995"
+      ],
+      [
+       "Manheim Central High School Marching Band, Manheim, PA",
+       "2003-2004"
+      ],
+      [
+       "Hoboken High School Marching Band, Hoboken, NJ ",
+       "2026"
+      ],
+      [
+       "East Stroudsburg North High School Marching Band, East Stroudsburg, PA",
+       "2004"
+      ],
+      [
+       "East Stroudsburg South High School Marching Band, East Stroudsburg, PA",
+       "2004"
+      ],
+      [
+       "Columbus High School Marching Band, Columbus, NE",
+       "2003-2004"
+      ],
+      [
+       "Salisbury High School Marching Band, Salisbury, PA",
+       "2000"
+      ],
+      [
+       "Tyrone Area High School, Tyrone, PA",
+       "1985"
+      ],
+      [
+       "Old Forge High School Marching Band, Old Forge, PA",
+       "1980"
+      ],
+      [
+       "Bridgemen Drum and Bugle Corps, Bayonne, NJ",
+       "1987"
+      ],
+      [
+       "Westshoremen Drum and Bugle Corps, Harrisburg, PA",
+       "1985-1986"
+      ],
+      [
+       "Bloomsburg University Marching Band, Bloomsburg, PA",
+       "2005"
+      ],
+      [
+       "",
+       ""
       ]
      ]
     },
@@ -139,28 +219,24 @@
      ],
      "rows": [
       [
-       "",
-       ""
+       "Lake-Lehman High School Indoor Percussion, Lehman, PA",
+       "1999-2000-2002-2003-2004-2005-2012-2013"
       ],
       [
-       "",
-       ""
+       "Pocono Mountain High School Indoor Percussion, Swiftwater, PA",
+       "1999-2000-2001-2002"
       ],
       [
-       "",
-       ""
+       "Dallas High School Indoor Percussion, Dallas, PA",
+       "2005-2006-2007"
       ],
       [
-       "",
-       ""
+       "Huntingdon Area High School Indoor Percussion, Huntingdon, PA",
+       "2001-2011"
       ],
       [
-       "",
-       ""
-      ],
-      [
-       "",
-       ""
+       "Montrose Area High School Indoor Percussion, Montrose, PA",
+       "1992"
       ]
      ]
     },
@@ -173,19 +249,23 @@
      ],
      "rows": [
       [
-       "Lake-Lehman High School Indoor Percussion",
+       "Lake-Lehman High School Indoor Percussion, Lehman, PA",
        "2003-2004-2005"
       ],
       [
-       "Dallas Area High School Indoor Guard",
+       "Pocono Mountain High School Indoor Percussion, Swiftwater, PA",
+       "2002"
+      ],
+      [
+       "Dallas High School Indoor Guard, Dallas, PA",
        "1997-1998"
       ],
       [
-       "South Hagerstown High School Indoor Percussion",
+       "South Hagerstown High School Indoor Percussion, Hagerstown, MD",
        "1989"
       ],
       [
-       "Montrose Area High School Indoor Percussion",
+       "Montrose Area High School Indoor Percussion, Montrose, PA",
        "1992"
       ]
      ]
@@ -649,6 +729,6 @@
  "layout": "stage-2026-12",
  "stageStep": 44,
  "media": {},
- "rev": "rmy1rsgaxbh7oa",
- "publishedAt": "2026-12-24T16:22:32.841Z"
+ "rev": "rmy1snorklolsf",
+ "publishedAt": "2026-12-24T16:46:50.144Z"
 }
