@@ -553,7 +553,7 @@
      "name": "1217 Percussion",
      "image": "assets/img/logo-percussion-1217.png",
      "imageAlt": "Percussion 1217, Old Forge, PA",
-     "description": "David has a partnership with Dave Roche of 1217 Percussion.\n\nA line or two more about the partnership goes here.",
+     "description": "",
      "buttonLabel": "Visit",
      "url": "https://www.percussion1217.com/about"
     },
@@ -565,6 +565,15 @@
      "description": "",
      "buttonLabel": "dci.org",
      "url": "https://www.dci.org/"
+    },
+    {
+     "id": "ln-from-the-pressbox",
+     "name": "From the Pressbox",
+     "image": "assets/img/logo-from-the-pressbox.svg",
+     "imageAlt": "From the Pressbox score archive icon",
+     "description": "Browse archives of Drum and Bugle Corps scores.",
+     "buttonLabel": "Browse scores",
+     "url": "https://fromthepressbox.com/"
     },
     {
      "id": "ln-wgi",
@@ -723,6 +732,7 @@
  "rev": "rmy1t7pden0oa9",
  "publishedAt": "2026-12-24T17:02:24.050Z"
 }
+
 
 
 
