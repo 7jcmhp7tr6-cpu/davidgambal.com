@@ -114,39 +114,79 @@
    "title": "Arranger",
    "menuTitle": "Arranger",
    "visible": true,
-   "html": "<p>David's arranging goes here: the kinds of groups he writes for, and a few arrangements to listen to.</p><p>The groups below are sample entries for now.</p>",
+   "html": "<p><br></p><p>Pocono Mountain High School Indoor Percussion, Pocono Summit, PA</p><p>Pocono Mountain West High School Marching Band</p><p><br></p><p>Lake-Lehman High School Marching Band, Lehman, PA</p><p>Lake-Lehman High School Indoor Percussion, Lehman, PA</p><p><br></p><p>Montrose Area High School Marching Band, Montrose, PA</p><p>Montrose Area High School Indoor Percussion, Montrose, PA</p><p><br></p><p>Dallas High School Marching Band, Dallas, PA</p><p>Dallas High School Indoor Percussion, Dallas, PA</p><p>Dallas High School Indoor Guard - Drill Design, Dallas, PA</p><p><br></p><p>West Deptford High School Marching Band, West Deptford, NJ\n\n</p><p><br></p><p>Huntingdon Area High School Marching Band, Huntingdon, PA</p><p>Huntingdon Area High School Indoor Percussion, Huntingdon, PA</p><p><br></p><p>Middletown South High School Marching Band, Middletown, NJ</p><br><p>Hazleton Area High School Marching Band, Hazleton, PA</p><p><br></p><p>Pittston Area High School Marching Band, Pittston, PA</p>\n\n<p><br></p><p>Manheim Central High School Marching Band, Manheim, PA</p><p><br></p><p>Hoboken High School Marching Band, Hoboken, NJ\n\n</p><p><br></p><p>East Stroudsburg North High School Marching Band, East Stroudsburg, PA</p><p>East Stroudsburg South High School Marching Band, East Stroudsburg, PA</p><p><br></p><p>Columbus High School Marching Band, Columbus, NE</p><p><br></p><p>Salisbury High School Marching Band, Salisbury, PA</p><p><br></p><p>Tyrone Area High School, Tyrone, PA</p><p><br></p><p>Old Forge High School Marching Band, Old Forge, PA</p><br><p>Bridgemen Drum and Bugle Corps, Bayonne, NJ</p><p><br></p><p>Westshoremen Drum and Bugle Corps, Harrisburg, PA</p><p><br></p><p>Bloomsburg University Marching Band, Bloomsburg, PA</p><p><br></p><p>South Hagerstown High School Indoor Percussion - Drill Design, Hagerstown, MD</p>",
    "lists": [
     {
-     "id": "list-groups",
-     "title": "Groups",
+     "id": "listmy1rp9e08xrat",
+     "title": "Marching Band Percussion Arrangements",
      "columns": [
-      "School",
+      "Name",
+      "Details"
+     ],
+     "rows": [
+      [
+       "Pocono Mountain High School Marching Band, Swiftwater, PA",
+       "1994-2001"
+      ]
+     ]
+    },
+    {
+     "id": "list-groups",
+     "title": "Indoor Percussion Arrangements",
+     "columns": [
+      "Ensemble Name",
       "Years"
      ],
      "rows": [
       [
-       "John Doe High School",
-       "1992–1994; 1997–2024"
+       "",
+       ""
       ],
       [
-       "Jane Doe Regional High School",
-       "1995–2003"
+       "",
+       ""
       ],
       [
-       "Maple Ridge High School",
-       "2001–2009; 2015–2019"
+       "",
+       ""
       ],
       [
-       "Riverbend Area High School",
-       "2008–2016"
+       "",
+       ""
       ],
       [
-       "Cedar Valley High School",
-       "2012–2018"
+       "",
+       ""
       ],
       [
-       "Northfield Township High School",
-       "2019–2024"
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "id": "listmy1rhejrma1v8",
+     "title": "Drill Design",
+     "columns": [
+      "Ensemble Name",
+      "Years"
+     ],
+     "rows": [
+      [
+       "Lake-Lehman High School Indoor Percussion",
+       "2003-2004-2005"
+      ],
+      [
+       "Dallas Area High School Indoor Guard",
+       "1997-1998"
+      ],
+      [
+       "South Hagerstown High School Indoor Percussion",
+       "1989"
+      ],
+      [
+       "Montrose Area High School Indoor Percussion",
+       "1992"
       ]
      ]
     }
@@ -609,6 +649,6 @@
  "layout": "stage-2026-12",
  "stageStep": 44,
  "media": {},
- "rev": "rmy0lvh6g91usi",
- "publishedAt": "2026-12-23T20:49:10.072Z"
+ "rev": "rmy1rsgaxbh7oa",
+ "publishedAt": "2026-12-24T16:22:32.841Z"
 }
