@@ -567,6 +567,15 @@
      "url": "https://www.tob-info.net/"
     },
     {
+     "id": "ln-minute-men-drum-and-bugle-corps",
+     "name": "Minute Men Drum and Bugle Corps",
+     "image": "assets/img/logo-minute-men-drum-and-bugle-corps.svg",
+     "imageAlt": "Minute Men Drum and Bugle Corps monogram badge",
+     "description": "Connect with the Minute Men Drum and Bugle Corps community on Facebook.",
+     "buttonLabel": "Facebook group",
+     "url": "https://www.facebook.com/groups/23549209995"
+    },
+    {
      "id": "ln-frank-nash",
      "name": "Frank Nash’s Original Music",
      "image": "assets/img/logo-frank-nash-original-music-portrait.png",
