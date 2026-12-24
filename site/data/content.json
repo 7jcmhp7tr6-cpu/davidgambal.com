@@ -596,8 +596,8 @@
     {
      "id": "ln-nja-hall-of-fame",
      "name": "National Judges Association (NJA) Hall of Fame",
-     "image": "assets/img/logo-nja-hall-of-fame.svg",
-     "imageAlt": "NJA Hall of Fame badge with laurel branches",
+     "image": "assets/img/logo-nja-hall-of-fame-clean.svg",
+     "imageAlt": "NJA Hall of Fame badge",
      "description": "Explore the NJA Hall of Fame and its honorees.",
      "buttonLabel": "Hall of Fame",
      "url": "https://njatob.org/nja-hall-of-fame/"
@@ -732,6 +732,7 @@
  "rev": "rmy1t7pden0oa9",
  "publishedAt": "2026-12-24T17:02:24.050Z"
 }
+
 
 
 
