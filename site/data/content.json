@@ -524,18 +524,72 @@
     {
      "id": "ln-unpolished",
      "name": "Unpolished",
-     "image": "assets/img/logo-unpolished.png",
-     "imageAlt": "Unpolished",
+     "image": "assets/img/logo-unpolished-the-band.svg",
+     "imageAlt": "Unpolished - The Band logo",
      "description": "David's band, with his wife Laura on bass. Unpolished plays throughout NEPA.",
      "buttonLabel": "Facebook",
      "url": "https://www.facebook.com/share/g/1CdfJynjGp/"
+    },
+    {
+     "id": "tabmxy0kqg3au3z3",
+     "name": "David Gambal on Facebook",
+     "image": "assets/img/logo-facebook-mono.svg",
+     "imageAlt": "Facebook",
+     "description": "Follow David on his personal Facebook page.",
+     "buttonLabel": "Facebook",
+     "url": "https://www.facebook.com/david.gambal/"
+    },
+    {
+     "id": "ln-nja-hall-of-fame",
+     "name": "National Judges Association (NJA) Hall of Fame",
+     "image": "assets/img/logo-nja-hall-of-fame-clean.svg",
+     "imageAlt": "NJA Hall of Fame badge",
+     "description": "Explore the NJA Hall of Fame and its honorees.",
+     "buttonLabel": "Hall of Fame",
+     "url": "https://njatob.org/nja-hall-of-fame/"
+    },
+    {
+     "id": "ln-nja",
+     "name": "National Judges Association (NJA)",
+     "image": "assets/img/logo-tob-tia.png",
+     "imageAlt": "Tournament of Bands and Tournament Indoor Association",
+     "description": "The judging association for Tournament of Bands (TOB) and Tournament Indoor Association (TIA) events.",
+     "buttonLabel": "njatob.org",
+     "url": "https://njatob.org/"
+    },
+    {
+     "id": "ln-tob-info-archive",
+     "name": "Tournament of Bands Information Archive & Scores",
+     "image": "assets/img/logo-tob-info-archive.png",
+     "imageAlt": "Tournament of Bands and Tournament Indoor Association logo",
+     "description": "An archive of Tournament of Bands information and competition scores.",
+     "buttonLabel": "tob-info.net",
+     "url": "https://www.tob-info.net/"
+    },
+    {
+     "id": "ln-minute-men-drum-and-bugle-corps",
+     "name": "Minute Men Drum and Bugle Corps",
+     "image": "assets/img/logo-minute-men-drum-and-bugle-corps.svg",
+     "imageAlt": "Minute Men Drum and Bugle Corps monogram badge",
+     "description": "Connect with the Minute Men Drum and Bugle Corps community on Facebook.",
+     "buttonLabel": "Facebook group",
+     "url": "https://www.facebook.com/groups/23549209995"
+    },
+    {
+     "id": "ln-frank-nash",
+     "name": "Frank Nash’s Original Music",
+     "image": "assets/img/logo-frank-nash-original-music-portrait.png",
+     "imageAlt": "Illustrated portrait of Frank Nash with a music note",
+     "description": "Listen to Frank Nash’s original music on ReverbNation.",
+     "buttonLabel": "Listen on ReverbNation",
+     "url": "https://www.reverbnation.com/fastone2/"
     },
     {
      "id": "pr-1217",
      "name": "1217 Percussion",
      "image": "assets/img/logo-percussion-1217.png",
      "imageAlt": "Percussion 1217, Old Forge, PA",
-     "description": "David has a partnership with Dave Roche of 1217 Percussion.\n\nA line or two more about the partnership goes here.",
+     "description": "Handcrafted rope-tension snare drums, custom built in Old Forge, Pennsylvania.",
      "buttonLabel": "Visit",
      "url": "https://www.percussion1217.com/about"
     },
@@ -549,13 +603,40 @@
      "url": "https://www.dci.org/"
     },
     {
-     "id": "ln-dca",
-     "name": "Drum Corps Associates (DCA)",
-     "image": "assets/img/logo-dca.png",
-     "imageAlt": "Drum Corps Associates (DCA)",
-     "description": "",
-     "buttonLabel": "dcacorps.org",
-     "url": "https://dcacorps.org/"
+     "id": "ln-bridgemen-alumni",
+     "name": "Bridgemen Alumni",
+     "image": "assets/img/logo-bridgemen-alumni.svg",
+     "imageAlt": "Bridgemen Alumni badge",
+     "description": "A Facebook community for Bridgemen alumni.",
+     "buttonLabel": "Facebook group",
+     "url": "https://www.facebook.com/groups/261938140488057/"
+    },
+    {
+     "id": "ln-bridgemen-fan-page",
+     "name": "Bridgemen Fan Page",
+     "image": "assets/img/logo-bridgemen-fan-page.svg",
+     "imageAlt": "Bridgemen Fan Page community badge",
+     "description": "A Facebook community for fans of the Bridgemen.",
+     "buttonLabel": "Facebook group",
+     "url": "https://www.facebook.com/groups/563042034735165/"
+    },
+    {
+     "id": "ln-bridgemen-brass",
+     "name": "Bridgemen Brass",
+     "image": "assets/img/logo-bridgemen-brass.svg",
+     "imageAlt": "Bridgemen Brass bugle badge",
+     "description": "A brass ensemble and minicorps performing exhibitions, competitions, parades, and community events.",
+     "buttonLabel": "Visit website",
+     "url": "https://www.bridgemenbrass.com/"
+    },
+    {
+     "id": "ln-from-the-pressbox",
+     "name": "From the Pressbox",
+     "image": "assets/img/logo-from-the-pressbox-corps.svg",
+     "imageAlt": "From the Pressbox scoresheet icon",
+     "description": "Browse archives of Drum and Bugle Corps scores.",
+     "buttonLabel": "Browse scores",
+     "url": "https://fromthepressbox.com/"
     },
     {
      "id": "ln-wgi",
@@ -572,8 +653,8 @@
      "image": "assets/img/logo-kida.png",
      "imageAlt": "Keystone Indoor Drill Association (KIDA)",
      "description": "",
-     "buttonLabel": "wgi.org",
-     "url": "https://www.wgi.org/circuit_partner/keystone-indoor-drill-association/"
+     "buttonLabel": "kida.org",
+     "url": "https://www.kida.org/"
     },
     {
      "id": "ln-pmsba",
@@ -585,49 +666,13 @@
      "url": "https://www.pmsba.org/"
     },
     {
-     "id": "ln-nja",
-     "name": "National Judges Association (NJA)",
-     "image": "assets/img/logo-tob-tia.png",
-     "imageAlt": "Tournament of Bands and Tournament Indoor Association",
-     "description": "The judging association for Tournament of Bands (TOB) and Tournament Indoor Association (TIA) events.",
-     "buttonLabel": "njatob.org",
-     "url": "https://njatob.org/"
-    },
-    {
-     "id": "ln-nja-hall-of-fame",
-     "name": "National Judges Association (NJA) Hall of Fame",
-     "image": "assets/img/logo-nja-hall-of-fame-clean.svg",
-     "imageAlt": "NJA Hall of Fame badge",
-     "description": "Explore the NJA Hall of Fame and its honorees.",
-     "buttonLabel": "Hall of Fame",
-     "url": "https://njatob.org/nja-hall-of-fame/"
-    },
-    {
-     "id": "ln-tob-info-archive",
-     "name": "Tournament of Bands Information Archive & Scores",
-     "image": "assets/img/logo-tob-info-archive.png",
-     "imageAlt": "Tournament of Bands and Tournament Indoor Association logo",
-     "description": "An archive of Tournament of Bands information and competition scores.",
-     "buttonLabel": "tob-info.net",
-     "url": "https://www.tob-info.net/"
-    },
-    {
-     "id": "tabmxy0kqg3au3z3",
-     "name": "David Gambal on Facebook",
-     "image": "assets/img/logo-facebook-mono.svg",
-     "imageAlt": "Facebook",
-     "description": "Follow David on his personal Facebook page.",
-     "buttonLabel": "Facebook",
-     "url": "https://www.facebook.com/david.gambal/"
-    },
-    {
-     "id": "ln-frank-nash",
-     "name": "Frank Nash’s Original Music",
-     "image": "assets/img/logo-frank-nash-original-music-portrait.png",
-     "imageAlt": "Illustrated portrait of Frank Nash with a music note",
-     "description": "Listen to Frank Nash’s original music on ReverbNation.",
-     "buttonLabel": "Listen on ReverbNation",
-     "url": "https://www.reverbnation.com/fastone2/"
+     "id": "ln-brian-sebastian-movie-reviews",
+     "name": "Brian Sebastian’s Movie Reviews & More",
+     "image": "assets/img/logo-brian-sebastian-movie-reviews.svg",
+     "imageAlt": "Monochrome film frame and play button logo",
+     "description": "Watch movie reviews and entertainment videos from Brian Sebastian.",
+     "buttonLabel": "Watch on YouTube",
+     "url": "https://www.youtube.com/moviereviewsnmore"
     }
    ]
   },
