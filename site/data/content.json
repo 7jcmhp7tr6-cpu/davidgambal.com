@@ -585,6 +585,15 @@
      "url": "https://www.reverbnation.com/fastone2/"
     },
     {
+     "id": "ln-applehugger",
+     "name": "Applehugger",
+     "image": "assets/img/logo-applehugger.svg",
+     "imageAlt": "Monochrome Applehugger apple mark",
+     "description": "Looking for a car or custom snare drum? Check out Applehugger.",
+     "buttonLabel": "Visit website",
+     "url": "https://applehugger.com/"
+    },
+    {
      "id": "pr-1217",
      "name": "1217 Percussion",
      "image": "assets/img/logo-percussion-1217.png",
