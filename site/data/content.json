@@ -284,13 +284,49 @@
    "html": "<br>",
    "lists": [
     {
-     "id": "list-instructor-groups",
-     "title": "Groups",
+     "id": "list-instructor-arrangements",
+     "title": "Marching Band Percussion Arrangements",
      "columns": [
-      "School",
-      "Years"
+      "Name",
+      "Details"
      ],
      "rows": [
+      [
+       "Pocono Mountain High School Marching Band, Swiftwater, PA",
+       "1994-2001"
+      ],
+      [
+       "Pocono Mountain West High School Marching Band",
+       "2002-2005;2014-2025"
+      ],
+      [
+       "Lake-Lehman High School Marching Band, Lehman, PA",
+       "1989-2005;2012-2013"
+      ],
+      [
+       "Montrose Area High School Marching Band, Montrose, PA",
+       "1989-1993;1998-1999"
+      ],
+      [
+       "Dallas High School Marching Band, Dallas, PA",
+       "1987-2007"
+      ],
+      [
+       "Hazleton Area High School Marching Band, Hazleton, PA",
+       "1994-1995"
+      ],
+      [
+       "Old Forge High School Marching Band, Old Forge, PA",
+       "1980"
+      ],
+      [
+       "Bridgemen Drum and Bugle Corps, Bayonne, NJ",
+       "1987"
+      ],
+      [
+       "Westshoremen Drum and Bugle Corps, Harrisburg, PA",
+       "1985-1986"
+      ],
       [
        "",
        ""
@@ -298,22 +334,62 @@
      ]
     },
     {
-     "id": "list-awards",
-     "title": "Awards",
+     "id": "list-instructor-indoor",
+     "title": "Indoor Percussion Arrangements",
      "columns": [
-      "Year",
-      "Group",
-      "Result"
+      "Ensemble Name",
+      "Years"
      ],
      "rows": [
       [
-       "",
-       "",
-       ""
+       "Lake-Lehman High School Indoor Percussion, Lehman, PA",
+       "1999-2000-2002-2003-2004-2005-2012-2013"
+      ],
+      [
+       "Pocono Mountain High School Indoor Percussion, Swiftwater, PA",
+       "1999-2000-2001-2002"
+      ],
+      [
+       "Dallas High School Indoor Percussion, Dallas, PA",
+       "2005-2006-2007"
+      ],
+      [
+       "Montrose Area High School Indoor Percussion, Montrose, PA",
+       "1992"
+      ]
+     ]
+    },
+    {
+     "id": "list-instructor-drill",
+     "title": "Drill Design",
+     "columns": [
+      "Ensemble Name",
+      "Years"
+     ],
+     "rows": [
+      [
+       "Lake-Lehman High School Indoor Percussion, Lehman, PA",
+       "2003-2004-2005"
+      ],
+      [
+       "Pocono Mountain High School Indoor Percussion, Swiftwater, PA",
+       "2002"
+      ],
+      [
+       "Dallas High School Indoor Guard, Dallas, PA",
+       "1997-1998"
+      ],
+      [
+       "South Hagerstown High School Indoor Percussion, Hagerstown, MD",
+       "1989"
+      ],
+      [
+       "Montrose Area High School Indoor Percussion, Montrose, PA",
+       "1992"
       ]
      ]
     }
-   ],
+    ],
    "tabOf": "s-percussionist"
   },
   {
