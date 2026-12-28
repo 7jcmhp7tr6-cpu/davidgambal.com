@@ -285,7 +285,7 @@
    "lists": [
     {
      "id": "list-instructor-arrangements",
-     "title": "Marching Band Percussion Arrangements",
+     "title": "Marching Band Instructor",
      "columns": [
       "Name",
       "Details"
@@ -335,7 +335,7 @@
     },
     {
      "id": "list-instructor-indoor",
-     "title": "Indoor Percussion Arrangements",
+     "title": "Indoor Percussion Instructor",
      "columns": [
       "Ensemble Name",
       "Years"
@@ -361,7 +361,7 @@
     },
     {
      "id": "list-instructor-drill",
-     "title": "Drill Design",
+     "title": "Visual Instructor",
      "columns": [
       "Ensemble Name",
       "Years"
@@ -389,7 +389,7 @@
       ]
      ]
     }
-    ],
+   ],
    "tabOf": "s-percussionist"
   },
   {
@@ -859,6 +859,6 @@
    "h": 2048
   }
  },
- "rev": "rmy237jxkehgxn",
- "publishedAt": "2026-12-24T21:42:13.160Z"
+ "rev": "rmy7ofork24ci5",
+ "publishedAt": "2026-12-28T19:35:15.488Z"
 }
