@@ -2,8 +2,8 @@
  "version": 2,
  "settings": {
   "siteTitle": "David Gambal",
-  "seoDescription": "David Gambal: percussionist, arranger, instructor and judge. Gambal Music cymbal straps and pads, the history of Gambal Manufacturing, podcasts and videos.",
-  "contactEmail": "",
+  "seoDescription": "David Gambal: percussionist, arranger, instructor, judge, and consultant. Gambal Music cymbal straps and pads, the history of Gambal Manufacturing, podcasts and videos.",
+  "contactEmail": "dgambal@yahoo.com",
   "social": {
    "youtube": "",
    "instagram": "",
@@ -407,144 +407,20 @@
    "tabOf": "s-percussionist",
    "lists": [
     {
-     "id": "list-consultant-arrangements",
-     "title": "Marching Band Percussion Arrangements",
+     "id": "listmy1spby2wwjmf",
+     "title": "Consultant",
      "columns": [
-      "Name",
+      "Ensemble Name",
       "Details"
      ],
      "rows": [
-      [
-       "Pocono Mountain High School Marching Band, Swiftwater, PA",
-       "1994-2001"
-      ],
-      [
-       "Pocono Mountain West High School Marching Band",
-       "2002-2005;2014-2025"
-      ],
-      [
-       "Lake-Lehman High School Marching Band, Lehman, PA",
-       "1989-2005;2012-2013"
-      ],
-      [
-       "Montrose Area High School Marching Band, Montrose, PA",
-       "1989-1993;1998-1999"
-      ],
-      [
-       "Dallas High School Marching Band, Dallas, PA",
-       "1987-2007"
-      ],
-      [
-       "West Deptford High School Marching Band, West Deptford, NJ ",
-       "2006-2015"
-      ],
-      [
-       "Huntingdon Area High School Marching Band, Huntingdon, PA",
-       "2003-2006"
-      ],
-      [
-       "Middletown South High School Marching Band, Middletown, NJ",
-       "2026"
-      ],
-      [
-       "Hazleton Area High School Marching Band, Hazleton, PA",
-       "1994-1995"
-      ],
-      [
-       "Manheim Central High School Marching Band, Manheim, PA",
-       "2003-2004"
-      ],
-      [
-       "Hoboken High School Marching Band, Hoboken, NJ ",
-       "2026"
-      ],
-      [
-       "Tyrone Area High School, Tyrone, PA",
-       "1985"
-      ],
-      [
-       "Old Forge High School Marching Band, Old Forge, PA",
-       "1980"
-      ],
-      [
-       "Bridgemen Drum and Bugle Corps, Bayonne, NJ",
-       "1987"
-      ],
-      [
-       "Westshoremen Drum and Bugle Corps, Harrisburg, PA",
-       "1985-1986"
-      ],
-      [
-       "Bloomsburg University Marching Band, Bloomsburg, PA",
-       "2005"
-      ],
       [
        "",
        ""
       ]
      ]
-    },
-    {
-     "id": "list-consultant-indoor",
-     "title": "Indoor Percussion Arrangements",
-     "columns": [
-      "Ensemble Name",
-      "Years"
-     ],
-     "rows": [
-      [
-       "Lake-Lehman High School Indoor Percussion, Lehman, PA",
-       "1999-2000-2002-2003-2004-2005-2012-2013"
-      ],
-      [
-       "Pocono Mountain High School Indoor Percussion, Swiftwater, PA",
-       "1999-2000-2001-2002"
-      ],
-      [
-       "Dallas High School Indoor Percussion, Dallas, PA",
-       "2005-2006-2007"
-      ],
-      [
-       "Huntingdon Area High School Indoor Percussion, Huntingdon, PA",
-       "2001-2011"
-      ],
-      [
-       "Montrose Area High School Indoor Percussion, Montrose, PA",
-       "1992"
-      ]
-     ]
-    },
-    {
-     "id": "list-consultant-drill",
-     "title": "Drill Design",
-     "columns": [
-      "Ensemble Name",
-      "Years"
-     ],
-     "rows": [
-      [
-       "Lake-Lehman High School Indoor Percussion, Lehman, PA",
-       "2003-2004-2005"
-      ],
-      [
-       "Pocono Mountain High School Indoor Percussion, Swiftwater, PA",
-       "2002"
-      ],
-      [
-       "Dallas High School Indoor Guard, Dallas, PA",
-       "1997-1998"
-      ],
-      [
-       "South Hagerstown High School Indoor Percussion, Hagerstown, MD",
-       "1989"
-      ],
-      [
-       "Montrose Area High School Indoor Percussion, Montrose, PA",
-       "1992"
-      ]
-     ]
     }
-    ]
+   ]
   },
   {
    "id": "s-podcasts",
@@ -987,6 +863,6 @@
    "h": 2048
   }
  },
- "rev": "rmy7ohdb8xhay5",
- "publishedAt": "2026-12-28T19:36:33.956Z"
+ "rev": "rmy7pu7nx61890",
+ "publishedAt": "2026-12-28T20:14:32.781Z"
 }
