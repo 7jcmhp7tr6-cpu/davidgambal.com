@@ -91,6 +91,7 @@
     "instructor",
     "consultant",
     "judge",
+    "clinician",
     "performer"
    ],
    "photos": [
@@ -285,6 +286,16 @@
      "h": 3000
     }
    ]
+  },
+  {
+   "id": "s-clinician",
+   "type": "page",
+   "slug": "clinician",
+   "title": "Clinician",
+   "menuTitle": "Clinician",
+   "visible": true,
+   "html": "<p><br></p>",
+   "tabOf": "s-percussionist"
   },
   {
    "id": "s-arranger",
