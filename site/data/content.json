@@ -850,17 +850,9 @@
      "id": "pmy236j68jznm6",
      "src": "img:imy236j65mwb0j",
      "alt": "",
-     "caption": "",
+     "caption": "Display at NAMM in the late 80's",
      "w": 1742,
      "h": 1181
-    },
-    {
-     "id": "pmy236j3ne7clu",
-     "src": "img:imy236j3js552c",
-     "alt": "",
-     "caption": "",
-     "w": 1536,
-     "h": 2048
     },
     {
      "id": "pmya92ivy03y98",
@@ -869,6 +861,14 @@
      "caption": "Gambal Drum Key (GRK)",
      "w": 593,
      "h": 381
+    },
+    {
+     "id": "pmya95vt17ez0l",
+     "src": "img:imya95vsxkv7vj",
+     "alt": "",
+     "caption": "",
+     "w": 2048,
+     "h": 1536
     }
    ],
    "photosHeading": "Pictures"
@@ -918,17 +918,17 @@
    "w": 1742,
    "h": 1181
   },
-  "imy236j3js552c": {
-   "ext": "jpg",
-   "w": 1536,
-   "h": 2048
-  },
   "imya92ivs9lsjb": {
    "ext": "png",
    "w": 593,
    "h": 381
+  },
+  "imya95vsxkv7vj": {
+   "ext": "jpg",
+   "w": 2048,
+   "h": 1536
   }
  },
- "rev": "rmya936ntgor1t",
- "publishedAt": "2026-12-30T14:48:56.441Z"
+ "rev": "rmya973r68rays",
+ "publishedAt": "2026-12-30T14:51:59.298Z"
 }
