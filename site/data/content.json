@@ -91,7 +91,6 @@
     "instructor",
     "consultant",
     "judge",
-    "clinician",
     "performer"
    ],
    "photos": [
@@ -201,19 +200,91 @@
    "menuTitle": "Judge",
    "visible": true,
    "html": "<p>David has judged for the National Judges Association (NJA), Drum Corps Associates (DCA), Winter Guard International (WGI), the Keystone Indoor Drill Association (KIDA) and the Philadelphia Mummers String Band Association (PMSBA), evaluating some of the finest programs in the marching arts.</p><figure data-img=\"assets/img/logo-tob-tia.png\" data-href=\"https://njatob.org/\"><img data-img=\"assets/img/logo-tob-tia.png\" alt=\"Tournament of Bands and Tournament Indoor Association (NJA)\"></figure><figure data-img=\"assets/img/logo-dca.png\" data-href=\"https://dcacorps.org/\"><img data-img=\"assets/img/logo-dca.png\" alt=\"Drum Corps Associates (DCA)\"></figure><figure data-img=\"assets/img/logo-wgi.png\" data-href=\"https://www.wgi.org/\"><img data-img=\"assets/img/logo-wgi.png\" alt=\"Winter Guard International (WGI)\"></figure><figure data-img=\"assets/img/logo-kida.png\" data-href=\"https://www.wgi.org/circuit_partner/keystone-indoor-drill-association/\"><img data-img=\"assets/img/logo-kida.png\" alt=\"Keystone Indoor Drill Association (KIDA)\"></figure><figure data-img=\"assets/img/logo-pmsba.png\" data-href=\"https://www.pmsba.org/\"><img data-img=\"assets/img/logo-pmsba.png\" alt=\"Philadelphia Mummers String Band Association (PMSBA)\"></figure>",
-   "boxHtml": "<h2>NJA Hall of Fame, Class of 2026</h2><figure data-img=\"assets/img/gambal-nja-hall-of-fame-2026.jpg\"><img data-img=\"assets/img/gambal-nja-hall-of-fame-2026.jpg\" alt=\"David Gambal speaking at a microphone\"><figcaption>David at his NJA Hall of Fame induction, July 2026</figcaption></figure><p>In July 2026, David was inducted into the National Judges Association Hall of Fame as a member of its Class of 2026. The NJA, the judging association for Tournament of Bands and Tournament Indoor Association events, gives the honor for a lifetime of service and dedication to the association and to the marching arts.</p><p><a href=\"https://njatob.org/nja-hall-of-fame-announces-the-class-of-2026/\">Read the NJA announcement →</a></p>",
+   "boxHtml": "<h2>NJA Hall of Fame, Class of 2026</h2><p>In July 2026, David was inducted into the National Judges Association Hall of Fame as a member of its Class of 2026. The NJA, the judging association for Tournament of Bands and Tournament Indoor Association events, gives the honor for a lifetime of service and dedication to the association and to the marching arts.</p><p><a href=\"https://njatob.org/nja-hall-of-fame-announces-the-class-of-2026/\">Read the NJA announcement →</a></p><figure data-img=\"imyann6m8bw91w\"><img data-img=\"imyann6m8bw91w\" alt=\"Acceptance speech for the National Judges Association - Hall of Fame\"><figcaption>Acceptance speech for the National Judges Association - Hall of Fame</figcaption></figure><p><br></p>",
    "tabOf": "s-percussionist",
-   "logosLast": true
-  },
-  {
-   "id": "s-clinician",
-   "type": "page",
-   "slug": "clinician",
-   "title": "Clinician",
-   "menuTitle": "Clinician",
-   "visible": true,
-   "html": "<p><br></p>",
-   "tabOf": "s-percussionist"
+   "logosLast": true,
+   "photos": [
+    {
+     "id": "pmyanow2dxvnqc",
+     "src": "img:imyanow2apzhco",
+     "alt": "",
+     "caption": "",
+     "w": 2048,
+     "h": 1376
+    },
+    {
+     "id": "pmyanouqnbkuew",
+     "src": "img:imyanouqkc4496",
+     "alt": "",
+     "caption": "",
+     "w": 3024,
+     "h": 4032
+    },
+    {
+     "id": "pmyanovwe9nlz7",
+     "src": "img:imyanovwah815h",
+     "alt": "",
+     "caption": "",
+     "w": 4032,
+     "h": 3024
+    },
+    {
+     "id": "pmyanowfyi8s3h",
+     "src": "img:imyanowfv8zx0p",
+     "alt": "",
+     "caption": "",
+     "w": 604,
+     "h": 405
+    },
+    {
+     "id": "pmyanovyes4s3t",
+     "src": "img:imyanovybiajq8",
+     "alt": "",
+     "caption": "",
+     "w": 1536,
+     "h": 2048
+    },
+    {
+     "id": "pmyanou668vndk",
+     "src": "img:imyanou63xpldh",
+     "alt": "",
+     "caption": "",
+     "w": 1436,
+     "h": 1035
+    },
+    {
+     "id": "pmyanowfc100xw",
+     "src": "img:imyanowf8nfps3",
+     "alt": "",
+     "caption": "",
+     "w": 5344,
+     "h": 3006
+    },
+    {
+     "id": "pmyanoubcghmwj",
+     "src": "img:imyanoub92ydlq",
+     "alt": "",
+     "caption": "",
+     "w": 2250,
+     "h": 3000
+    },
+    {
+     "id": "pmyanoue5m6yfr",
+     "src": "img:imyanoue240471",
+     "alt": "",
+     "caption": "",
+     "w": 2250,
+     "h": 3000
+    },
+    {
+     "id": "pmyanouh7y395h",
+     "src": "img:imyanouh4x8nyv",
+     "alt": "",
+     "caption": "",
+     "w": 2250,
+     "h": 3000
+    }
+   ]
   },
   {
    "id": "s-arranger",
@@ -380,7 +451,49 @@
     }
    ],
    "tabOf": "s-percussionist",
-   "boxHtml": ""
+   "boxHtml": "",
+   "photos": [
+    {
+     "id": "pmyamqnegqgw70",
+     "src": "img:imyamqnecfta3m",
+     "alt": "",
+     "caption": "",
+     "w": 640,
+     "h": 427
+    },
+    {
+     "id": "pmyamqnhhvwsh4",
+     "src": "img:imyamqnhcfn92o",
+     "alt": "",
+     "caption": "",
+     "w": 1828,
+     "h": 956
+    },
+    {
+     "id": "pmyamqo390edis",
+     "src": "img:imyamqo36cd86b",
+     "alt": "",
+     "caption": "",
+     "w": 5344,
+     "h": 3006
+    },
+    {
+     "id": "pmyamrkz66js97",
+     "src": "img:imyamrkz217ogf",
+     "alt": "",
+     "caption": "",
+     "w": 640,
+     "h": 480
+    },
+    {
+     "id": "pmyamrkzs02o6c",
+     "src": "img:imyamrkzpxf8s8",
+     "alt": "",
+     "caption": "",
+     "w": 640,
+     "h": 480
+    }
+   ]
   },
   {
    "id": "s-instructor",
@@ -598,6 +711,14 @@
      "id": "pmy9bxqp5rzs6x",
      "src": "img:imy9bxqp1pwm1a",
      "alt": "West Deptford High School Percussion Warming up for ACC Finals",
+     "caption": "West Deptford High School Percussion Warming up for ACC Finals",
+     "w": 640,
+     "h": 480
+    },
+    {
+     "id": "pmyamt9qq5ucay",
+     "src": "img:imyamt9qnn4b28",
+     "alt": "",
      "caption": "West Deptford High School Percussion Warming up for ACC Finals",
      "w": 640,
      "h": 480
@@ -1108,6 +1229,81 @@
    "w": 647,
    "h": 600
   },
+  "imyanow2apzhco": {
+   "ext": "jpg",
+   "w": 2048,
+   "h": 1376
+  },
+  "imyanouqkc4496": {
+   "ext": "jpg",
+   "w": 3024,
+   "h": 4032
+  },
+  "imyanovwah815h": {
+   "ext": "jpg",
+   "w": 4032,
+   "h": 3024
+  },
+  "imyanowfv8zx0p": {
+   "ext": "jpg",
+   "w": 604,
+   "h": 405
+  },
+  "imyanovybiajq8": {
+   "ext": "jpg",
+   "w": 1536,
+   "h": 2048
+  },
+  "imyanou63xpldh": {
+   "ext": "jpg",
+   "w": 1436,
+   "h": 1035
+  },
+  "imyanowf8nfps3": {
+   "ext": "jpg",
+   "w": 5344,
+   "h": 3006
+  },
+  "imyanoub92ydlq": {
+   "ext": "jpg",
+   "w": 2250,
+   "h": 3000
+  },
+  "imyanoue240471": {
+   "ext": "jpg",
+   "w": 2250,
+   "h": 3000
+  },
+  "imyanouh4x8nyv": {
+   "ext": "jpg",
+   "w": 2250,
+   "h": 3000
+  },
+  "imyamqnecfta3m": {
+   "ext": "jpg",
+   "w": 640,
+   "h": 427
+  },
+  "imyamqnhcfn92o": {
+   "ext": "jpg",
+   "w": 1828,
+   "h": 956
+  },
+  "imyamqo36cd86b": {
+   "ext": "jpg",
+   "w": 5344,
+   "h": 3006
+  },
+  "imyamrkz217ogf": {
+   "ext": "jpg",
+   "w": 640,
+   "h": 480
+  },
+  "imyamrkzpxf8s8": {
+   "ext": "jpg",
+   "w": 640,
+   "h": 480
+  },
   "imyah5kd2y9mqe": {
    "ext": "jpg",
    "w": 640,
@@ -1124,6 +1320,11 @@
    "h": 3006
   },
   "imy9bxqp1pwm1a": {
+   "ext": "jpg",
+   "w": 640,
+   "h": 480
+  },
+  "imyamt9qnn4b28": {
    "ext": "jpg",
    "w": 640,
    "h": 480
@@ -1167,8 +1368,13 @@
    "ext": "jpg",
    "w": 2048,
    "h": 1536
+  },
+  "imyann6m8bw91w": {
+   "ext": "jpg",
+   "w": 2048,
+   "h": 1376
   }
  },
- "rev": "rmyahfglc47157",
- "publishedAt": "2026-12-30T18:42:26.112Z"
+ "rev": "rmyantqaw3358r",
+ "publishedAt": "2026-12-30T21:41:29.576Z"
 }
