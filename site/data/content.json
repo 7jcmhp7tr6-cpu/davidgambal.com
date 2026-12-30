@@ -91,6 +91,7 @@
     "instructor",
     "consultant",
     "judge",
+    "clinician",
     "performer"
    ],
    "photos": [
@@ -203,6 +204,16 @@
    "boxHtml": "<h2>NJA Hall of Fame, Class of 2026</h2><figure data-img=\"assets/img/gambal-nja-hall-of-fame-2026.jpg\"><img data-img=\"assets/img/gambal-nja-hall-of-fame-2026.jpg\" alt=\"David Gambal speaking at a microphone\"><figcaption>David at his NJA Hall of Fame induction, July 2026</figcaption></figure><p>In July 2026, David was inducted into the National Judges Association Hall of Fame as a member of its Class of 2026. The NJA, the judging association for Tournament of Bands and Tournament Indoor Association events, gives the honor for a lifetime of service and dedication to the association and to the marching arts.</p><p><a href=\"https://njatob.org/nja-hall-of-fame-announces-the-class-of-2026/\">Read the NJA announcement →</a></p>",
    "tabOf": "s-percussionist",
    "logosLast": true
+  },
+  {
+   "id": "s-clinician",
+   "type": "page",
+   "slug": "clinician",
+   "title": "Clinician",
+   "menuTitle": "Clinician",
+   "visible": true,
+   "html": "<p><br></p>",
+   "tabOf": "s-percussionist"
   },
   {
    "id": "s-arranger",
