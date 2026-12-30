@@ -80,9 +80,8 @@
     {
      "id": "tab-performing",
      "name": "Performer",
-     "image": "https://images.unsplash.com/photo-1549223565-49541e8416dc?auto=format&fit=max&q=75&w=1800",
-     "imageAlt": "Sample photo: a drummer playing on stage",
-     "description": "David's performing goes here: ensembles, venues and highlights.\n\nA second short paragraph can follow.",
+     "image": "img:imyah7j6oveazq",
+     "description": "",
      "buttonLabel": "",
      "url": ""
     }
@@ -93,6 +92,104 @@
     "consultant",
     "judge",
     "performer"
+   ],
+   "photos": [
+    {
+     "id": "pmyah7yhwm8ywd",
+     "src": "img:imyah7yhsofgh8",
+     "alt": "",
+     "caption": "",
+     "w": 720,
+     "h": 446
+    },
+    {
+     "id": "pmyah7yipav8ms",
+     "src": "img:imyah7yimah40j",
+     "alt": "",
+     "caption": "",
+     "w": 639,
+     "h": 960
+    },
+    {
+     "id": "pmyah7yn5nukzp",
+     "src": "img:imyah7yn2nvhp4",
+     "alt": "",
+     "caption": "",
+     "w": 1824,
+     "h": 1360
+    },
+    {
+     "id": "pmyah7yoaw6wdd",
+     "src": "img:imyah7yo7wt3ao",
+     "alt": "",
+     "caption": "",
+     "w": 600,
+     "h": 399
+    },
+    {
+     "id": "pmyahaonfkw2k1",
+     "src": "img:imyahaonbo2j81",
+     "alt": "",
+     "caption": "",
+     "w": 1474,
+     "h": 685
+    },
+    {
+     "id": "pmyah7yp98mfa3",
+     "src": "img:imyah7yp60tk1r",
+     "alt": "",
+     "caption": "",
+     "w": 600,
+     "h": 450
+    },
+    {
+     "id": "pmyahaitk5bg1j",
+     "src": "img:imyahaitgzccs3",
+     "alt": "",
+     "caption": "",
+     "w": 800,
+     "h": 600
+    },
+    {
+     "id": "pmyahaj9ssj5fh",
+     "src": "img:imyahaj9pf0c22",
+     "alt": "",
+     "caption": "",
+     "w": 4032,
+     "h": 3024
+    },
+    {
+     "id": "pmyahbha4n56il",
+     "src": "img:imyahbha0wuqul",
+     "alt": "",
+     "caption": "",
+     "w": 1307,
+     "h": 1027
+    },
+    {
+     "id": "pmyahbhcsc4nqf",
+     "src": "img:imyahbhcp6xp0g",
+     "alt": "",
+     "caption": "",
+     "w": 647,
+     "h": 613
+    },
+    {
+     "id": "pmyahbhbd2ytil",
+     "src": "img:imyahbhbaezb1m",
+     "alt": "",
+     "caption": "",
+     "w": 1014,
+     "h": 1057
+    },
+    {
+     "id": "pmyahbheffbgl9",
+     "src": "img:imyahbhecjkgzh",
+     "alt": "",
+     "caption": "",
+     "w": 647,
+     "h": 600
+    }
    ]
   },
   {
@@ -394,7 +491,33 @@
      ]
     }
    ],
-   "tabOf": "s-percussionist"
+   "tabOf": "s-percussionist",
+   "photos": [
+    {
+     "id": "pmyah5kd7ajcfd",
+     "src": "img:imyah5kd2y9mqe",
+     "alt": "",
+     "caption": "Lake Lehman Indoor Percussion Ensemble",
+     "w": 640,
+     "h": 427
+    },
+    {
+     "id": "pmyah5kfwtp8k2",
+     "src": "img:imyah5kfti65vx",
+     "alt": "",
+     "caption": "Westshoremen Drum and Bugle Corps",
+     "w": 1828,
+     "h": 956
+    },
+    {
+     "id": "pmyah5kyihqusd",
+     "src": "img:imyah5kyf1qmvh",
+     "alt": "",
+     "caption": "Pocono Mountain West High School Marching Band",
+     "w": 5344,
+     "h": 3006
+    }
+   ]
   },
   {
    "id": "s-consultant",
@@ -847,6 +970,14 @@
      "h": 1185
     },
     {
+     "id": "pmyahe0ghjd29n",
+     "src": "img:imyahe0gdq5kqf",
+     "alt": "",
+     "caption": "",
+     "w": 1738,
+     "h": 1182
+    },
+    {
      "id": "pmy236j68jznm6",
      "src": "img:imy236j65mwb0j",
      "alt": "",
@@ -861,6 +992,14 @@
      "caption": "Gambal Drum Key (GRK)",
      "w": 593,
      "h": 381
+    },
+    {
+     "id": "pmyahe0cupvl4f",
+     "src": "img:imyahe0cr4vasw",
+     "alt": "",
+     "caption": "",
+     "w": 1742,
+     "h": 1181
     },
     {
      "id": "pmya95vt17ez0l",
@@ -893,6 +1032,86 @@
  "layout": "stage-2026-12",
  "stageStep": 44,
  "media": {
+  "imyah7j6oveazq": {
+   "ext": "jpg",
+   "w": 473,
+   "h": 428
+  },
+  "imyah7yhsofgh8": {
+   "ext": "jpg",
+   "w": 720,
+   "h": 446
+  },
+  "imyah7yimah40j": {
+   "ext": "jpg",
+   "w": 639,
+   "h": 960
+  },
+  "imyah7yn2nvhp4": {
+   "ext": "jpg",
+   "w": 1824,
+   "h": 1360
+  },
+  "imyah7yo7wt3ao": {
+   "ext": "jpg",
+   "w": 600,
+   "h": 399
+  },
+  "imyahaonbo2j81": {
+   "ext": "jpg",
+   "w": 1474,
+   "h": 685
+  },
+  "imyah7yp60tk1r": {
+   "ext": "jpg",
+   "w": 600,
+   "h": 450
+  },
+  "imyahaitgzccs3": {
+   "ext": "jpg",
+   "w": 800,
+   "h": 600
+  },
+  "imyahaj9pf0c22": {
+   "ext": "jpg",
+   "w": 4032,
+   "h": 3024
+  },
+  "imyahbha0wuqul": {
+   "ext": "jpg",
+   "w": 1307,
+   "h": 1027
+  },
+  "imyahbhcp6xp0g": {
+   "ext": "jpg",
+   "w": 647,
+   "h": 613
+  },
+  "imyahbhbaezb1m": {
+   "ext": "jpg",
+   "w": 1014,
+   "h": 1057
+  },
+  "imyahbhecjkgzh": {
+   "ext": "jpg",
+   "w": 647,
+   "h": 600
+  },
+  "imyah5kd2y9mqe": {
+   "ext": "jpg",
+   "w": 640,
+   "h": 427
+  },
+  "imyah5kfti65vx": {
+   "ext": "jpg",
+   "w": 1828,
+   "h": 956
+  },
+  "imyah5kyf1qmvh": {
+   "ext": "jpg",
+   "w": 5344,
+   "h": 3006
+  },
   "imy9bxqp1pwm1a": {
    "ext": "jpg",
    "w": 640,
@@ -913,6 +1132,11 @@
    "w": 1741,
    "h": 1185
   },
+  "imyahe0gdq5kqf": {
+   "ext": "jpg",
+   "w": 1738,
+   "h": 1182
+  },
   "imy236j65mwb0j": {
    "ext": "jpg",
    "w": 1742,
@@ -923,12 +1147,17 @@
    "w": 593,
    "h": 381
   },
+  "imyahe0cr4vasw": {
+   "ext": "jpg",
+   "w": 1742,
+   "h": 1181
+  },
   "imya95vsxkv7vj": {
    "ext": "jpg",
    "w": 2048,
    "h": 1536
   }
  },
- "rev": "rmya973r68rays",
- "publishedAt": "2026-12-30T14:51:59.298Z"
+ "rev": "rmyahfglc47157",
+ "publishedAt": "2026-12-30T18:42:26.112Z"
 }
