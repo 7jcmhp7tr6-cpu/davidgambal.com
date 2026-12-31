@@ -1111,7 +1111,9 @@
         var body = proseWithLogos(sec.html);
         if (!(sec.lists || []).length && !boxHtml(sec) && !body.rows) return null;
         var G = window.G, S = window.SITE, ph = S.sectionPhotos(sec);
-        return { html: S.pageHead(sec) + '<div class="wrap page-body">' + textAndBox(sec) + listsHtml(sec, sub) + ph.html + '</div>',
+        var content = textAndBox(sec) + listsHtml(sec, sub);
+        var orderedContent = sec.id === 's-judge' ? ph.html + content : content + ph.html;
+        return { html: S.pageHead(sec) + '<div class="wrap page-body">' + orderedContent + '</div>',
           after: function (root) { ph.after(root); wireTabs(root); sizeLogos(root); } };
       }
     },
