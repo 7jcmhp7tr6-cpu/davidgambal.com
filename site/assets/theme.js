@@ -1107,7 +1107,7 @@
       // text pages with tabs; a page without any returns nothing, so the engine draws the standard page
       page: function (ctx, sec, sub) {
         if (sec.linkCards) return linkList(ctx, sec, sub);
-        if ((sec.tabs || []).length) return tabbed(ctx, sec, sub, sec.tabs, { lead: true, btn: 'More', slot: 'Photo' });
+        if ((sec.tabs || []).length || ctx.sections.some(function (k) { return k.tabOf === sec.id && k.visible !== false; })) return tabbed(ctx, sec, sub, sec.tabs || [], { lead: true, btn: 'More', slot: 'Photo' });
         var body = proseWithLogos(sec.html);
         if (!(sec.lists || []).length && !boxHtml(sec) && !body.rows) return null;
         var G = window.G, S = window.SITE, ph = S.sectionPhotos(sec);
