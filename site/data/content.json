@@ -1151,6 +1151,14 @@
      "description": "Watch movie reviews and entertainment videos from Brian Sebastian.",
      "buttonLabel": "Watch on YouTube",
      "url": "https://www.youtube.com/moviereviewsnmore"
+    },
+    {
+     "id": "tabmydj8wtvmhyfq",
+     "name": "The Gheronix Chronicles",
+     "image": "img:imydjbrxqy87zu",
+     "description": "",
+     "buttonLabel": "",
+     "url": "https://www.gheronixchronicles.com/"
     }
    ]
   },
@@ -1455,6 +1463,11 @@
    "w": 640,
    "h": 480
   },
+  "imydjbrxqy87zu": {
+   "ext": "png",
+   "w": 372,
+   "h": 377
+  },
   "imy236j7b3w80z": {
    "ext": "jpg",
    "w": 1736,
@@ -1501,6 +1514,6 @@
    "h": 1376
   }
  },
- "rev": "rmydhyekvcue04",
- "publishedAt": "2027-01-01T21:20:28.495Z"
+ "rev": "rmydjcqp69jvj5",
+ "publishedAt": "2027-01-01T21:59:37.002Z"
 }
