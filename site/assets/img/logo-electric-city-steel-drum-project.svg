@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">Electric City Steel Drum Project</title>
+  <desc id="desc">A clean monochrome steelpan with a pair of mallets in a circular badge</desc>
+  <circle cx="64" cy="64" r="59" fill="none" stroke="#111" stroke-width="3"/>
+  <g fill="none" stroke="#111" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M41 27 62 48M87 27 67 48"/>
+    <circle cx="39" cy="25" r="4" fill="#111"/>
+    <circle cx="89" cy="25" r="4" fill="#111"/>
+    <ellipse cx="64" cy="59" rx="37" ry="19"/>
+    <ellipse cx="64" cy="59" rx="31" ry="13" stroke-width="1.6"/>
+    <path d="M27 61c2 13 7 24 16 31 12 9 30 9 42 0 9-7 14-18 16-31"/>
+    <path d="M48 91v15m32-15v15M42 108h44"/>
+    <circle cx="48" cy="57" r="3" fill="#111" stroke="none"/>
+    <circle cx="59" cy="52" r="3.5" fill="#111" stroke="none"/>
+    <circle cx="72" cy="53" r="3" fill="#111" stroke="none"/>
+    <circle cx="82" cy="59" r="3" fill="#111" stroke="none"/>
+    <circle cx="71" cy="65" r="3.5" fill="#111" stroke="none"/>
+    <circle cx="56" cy="66" r="3" fill="#111" stroke="none"/>
+  </g>
+</svg>

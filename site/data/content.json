@@ -1030,6 +1030,15 @@
      "url": "https://applehugger.com/"
     },
     {
+     "id": "ln-electric-city-steel-drum-project",
+     "name": "Electric City Steel Drum Project",
+     "image": "assets/img/logo-electric-city-steel-drum-project.svg",
+     "imageAlt": "Monochrome steelpan and mallets logo",
+     "description": "Explore the Electric City Steel Drum Project on Facebook.",
+     "buttonLabel": "Facebook page",
+     "url": "https://www.facebook.com/ElectricCitySteel"
+    },
+    {
      "id": "pr-1217",
      "name": "1217 Percussion",
      "image": "assets/img/logo-percussion-1217.png",
