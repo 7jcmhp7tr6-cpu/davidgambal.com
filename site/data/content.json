@@ -232,7 +232,7 @@
    "title": "Judge",
    "menuTitle": "Judge",
    "visible": true,
-   "html": "<p>David has judged for the National Judges Association (NJA), Drum Corps Associates (DCA), Winter Guard International (WGI), the Keystone Indoor Drill Association (KIDA) and the Philadelphia Mummers String Band Association (PMSBA), evaluating some of the finest programs in the marching arts.</p><figure data-img=\"assets/img/logo-tob-tia.png\" data-href=\"https://njatob.org/\"><img data-img=\"assets/img/logo-tob-tia.png\" alt=\"Tournament of Bands and Tournament Indoor Association (NJA)\"></figure><figure data-img=\"assets/img/logo-wgi.png\" data-href=\"https://www.wgi.org/\"><img data-img=\"assets/img/logo-wgi.png\" alt=\"Winter Guard International (WGI)\"></figure><figure data-img=\"assets/img/logo-kida.png\" data-href=\"https://www.wgi.org/circuit_partner/keystone-indoor-drill-association/\"><img data-img=\"assets/img/logo-kida.png\" alt=\"Keystone Indoor Drill Association (KIDA)\"></figure><figure data-img=\"assets/img/logo-pmsba.png\" data-href=\"https://www.pmsba.org/\"><img data-img=\"assets/img/logo-pmsba.png\" alt=\"Philadelphia Mummers String Band Association (PMSBA)\"></figure>",
+   "html": "<p>David has judged for the National Judges Association (NJA), Drum Corps Associates (DCA), Winter Guard International (WGI), the Keystone Indoor Drill Association (KIDA) and the Philadelphia Mummers String Band Association (PMSBA), evaluating some of the finest programs in the marching arts.</p><figure data-img=\"assets/img/logo-tob-tia.png\" data-href=\"https://njatob.org/\"><img data-img=\"assets/img/logo-tob-tia.png\" alt=\"Tournament of Bands and Tournament Indoor Association (NJA)\"></figure><figure data-img=\"assets/img/logo-wgi.png\" data-href=\"https://www.wgi.org/\"><img data-img=\"assets/img/logo-wgi.png\" alt=\"Winter Guard International (WGI)\"></figure><figure data-img=\"assets/img/logo-kida.png\" data-href=\"https://kida.org\"><img data-img=\"assets/img/logo-kida.png\" alt=\"Keystone Indoor Drill Association (KIDA)\"></figure><figure data-img=\"assets/img/logo-pmsba.png\" data-href=\"https://www.pmsba.org/\"><img data-img=\"assets/img/logo-pmsba.png\" alt=\"Philadelphia Mummers String Band Association (PMSBA)\"></figure>",
    "boxHtml": "<h2>NJA Hall of Fame, Class of 2026</h2><p>In July 2026, David was inducted into the National Judges Association Hall of Fame as a member of its Class of 2026. The NJA, the judging association for Tournament of Bands and Tournament Indoor Association events, gives the honor for a lifetime of service and dedication to the association and to the marching arts.</p><p><a href=\"https://njatob.org/nja-hall-of-fame-announces-the-class-of-2026/\">Read the NJA announcement →</a></p><figure data-img=\"imyann6m8bw91w\"><img data-img=\"imyann6m8bw91w\" alt=\"Acceptance speech for the National Judges Association - Hall of Fame\"><figcaption>Acceptance speech for the National Judges Association - Hall of Fame</figcaption></figure><p><br></p>",
    "tabOf": "s-percussionist",
    "logosLast": true,
@@ -1453,6 +1453,6 @@
    "h": 1376
   }
  },
- "rev": "rmydev9d8mkw30",
- "publishedAt": "2027-01-01T19:54:02.924Z"
+ "rev": "rmydf0mwtct2th",
+ "publishedAt": "2027-01-01T19:58:13.757Z"
 }
