@@ -128,6 +128,14 @@
      "h": 399
     },
     {
+     "id": "pmydhpd8dbc5gj",
+     "src": "img:imydhpd88kvt93",
+     "alt": "",
+     "caption": "",
+     "w": 2432,
+     "h": 2619
+    },
+    {
      "id": "pmyahaonfkw2k1",
      "src": "img:imyahaonbo2j81",
      "alt": "Electric City Steel Drum Project, Scranton, PA",
@@ -144,70 +152,6 @@
      "h": 450
     },
     {
-     "id": "pmyahaitk5bg1j",
-     "src": "img:imyahaitgzccs3",
-     "alt": "",
-     "caption": "",
-     "w": 800,
-     "h": 600
-    },
-    {
-     "id": "pmyahaj9ssj5fh",
-     "src": "img:imyahaj9pf0c22",
-     "alt": "",
-     "caption": "",
-     "w": 4032,
-     "h": 3024
-    },
-    {
-     "id": "pmyahbha4n56il",
-     "src": "img:imyahbha0wuqul",
-     "alt": "",
-     "caption": "",
-     "w": 1307,
-     "h": 1027
-    },
-    {
-     "id": "pmyahbhcsc4nqf",
-     "src": "img:imyahbhcp6xp0g",
-     "alt": "",
-     "caption": "",
-     "w": 647,
-     "h": 613
-    },
-    {
-     "id": "pmyahbhbd2ytil",
-     "src": "img:imyahbhbaezb1m",
-     "alt": "",
-     "caption": "",
-     "w": 1014,
-     "h": 1057
-    },
-    {
-     "id": "pmyahbheffbgl9",
-     "src": "img:imyahbhecjkgzh",
-     "alt": "",
-     "caption": "",
-     "w": 647,
-     "h": 600
-    },
-    {
-     "id": "pmydeqh18abu17",
-     "src": "img:imydeqh13qwbfh",
-     "alt": "David Gambal playing small drum set",
-     "caption": "",
-     "w": 2369,
-     "h": 1748
-    },
-    {
-     "id": "pmydeqhs2m6ntq",
-     "src": "img:imydeqhrwp12pb",
-     "alt": "Playing big drums in Oahu, HI",
-     "caption": "Playing big drums in Oahu, HI",
-     "w": 4032,
-     "h": 3024
-    },
-    {
      "id": "pmydeqin5dkbdl",
      "src": "img:imydeqin1z64d3",
      "alt": "Performing in North Port, FL",
@@ -222,6 +166,86 @@
      "caption": "Performing at the 2026 Fine Arts Fiesta, Wilkes-Barre, PA with Laura, Sandy, and Bill",
      "w": 920,
      "h": 476
+    },
+    {
+     "id": "pmyahaj9ssj5fh",
+     "src": "img:imyahaj9pf0c22",
+     "alt": "",
+     "caption": "",
+     "w": 4032,
+     "h": 3024
+    },
+    {
+     "id": "pmydhpdgokrlf9",
+     "src": "img:imydhpdglhazcm",
+     "alt": "",
+     "caption": "",
+     "w": 4032,
+     "h": 3024
+    },
+    {
+     "id": "pmydeqh18abu17",
+     "src": "img:imydeqh13qwbfh",
+     "alt": "David Gambal playing small drum set",
+     "caption": "",
+     "w": 2369,
+     "h": 1748
+    },
+    {
+     "id": "pmyahaitk5bg1j",
+     "src": "img:imyahaitgzccs3",
+     "alt": "",
+     "caption": "",
+     "w": 800,
+     "h": 600
+    },
+    {
+     "id": "pmydhpdo7064yz",
+     "src": "img:imydhpdo346t5y",
+     "alt": "",
+     "caption": "",
+     "w": 4032,
+     "h": 3024
+    },
+    {
+     "id": "pmydeqhs2m6ntq",
+     "src": "img:imydeqhrwp12pb",
+     "alt": "Playing big drums in Oahu, HI",
+     "caption": "Playing big drums in Oahu, HI",
+     "w": 4032,
+     "h": 3024
+    },
+    {
+     "id": "pmyahbhcsc4nqf",
+     "src": "img:imyahbhcp6xp0g",
+     "alt": "",
+     "caption": "",
+     "w": 647,
+     "h": 613
+    },
+    {
+     "id": "pmyahbheffbgl9",
+     "src": "img:imyahbhecjkgzh",
+     "alt": "",
+     "caption": "",
+     "w": 647,
+     "h": 600
+    },
+    {
+     "id": "pmyahbhbd2ytil",
+     "src": "img:imyahbhbaezb1m",
+     "alt": "",
+     "caption": "",
+     "w": 1014,
+     "h": 1057
+    },
+    {
+     "id": "pmyahbha4n56il",
+     "src": "img:imyahbha0wuqul",
+     "alt": "",
+     "caption": "",
+     "w": 1307,
+     "h": 1027
     }
    ]
   },
@@ -1251,6 +1275,11 @@
    "w": 600,
    "h": 399
   },
+  "imydhpd88kvt93": {
+   "ext": "jpg",
+   "w": 2432,
+   "h": 2619
+  },
   "imyahaonbo2j81": {
    "ext": "jpg",
    "w": 1474,
@@ -1261,46 +1290,6 @@
    "w": 600,
    "h": 450
   },
-  "imyahaitgzccs3": {
-   "ext": "jpg",
-   "w": 800,
-   "h": 600
-  },
-  "imyahaj9pf0c22": {
-   "ext": "jpg",
-   "w": 4032,
-   "h": 3024
-  },
-  "imyahbha0wuqul": {
-   "ext": "jpg",
-   "w": 1307,
-   "h": 1027
-  },
-  "imyahbhcp6xp0g": {
-   "ext": "jpg",
-   "w": 647,
-   "h": 613
-  },
-  "imyahbhbaezb1m": {
-   "ext": "jpg",
-   "w": 1014,
-   "h": 1057
-  },
-  "imyahbhecjkgzh": {
-   "ext": "jpg",
-   "w": 647,
-   "h": 600
-  },
-  "imydeqh13qwbfh": {
-   "ext": "jpg",
-   "w": 2369,
-   "h": 1748
-  },
-  "imydeqhrwp12pb": {
-   "ext": "jpg",
-   "w": 4032,
-   "h": 3024
-  },
   "imydeqin1z64d3": {
    "ext": "jpg",
    "w": 1574,
@@ -1310,6 +1299,56 @@
    "ext": "jpg",
    "w": 920,
    "h": 476
+  },
+  "imyahaj9pf0c22": {
+   "ext": "jpg",
+   "w": 4032,
+   "h": 3024
+  },
+  "imydhpdglhazcm": {
+   "ext": "jpg",
+   "w": 4032,
+   "h": 3024
+  },
+  "imydeqh13qwbfh": {
+   "ext": "jpg",
+   "w": 2369,
+   "h": 1748
+  },
+  "imyahaitgzccs3": {
+   "ext": "jpg",
+   "w": 800,
+   "h": 600
+  },
+  "imydhpdo346t5y": {
+   "ext": "jpg",
+   "w": 4032,
+   "h": 3024
+  },
+  "imydeqhrwp12pb": {
+   "ext": "jpg",
+   "w": 4032,
+   "h": 3024
+  },
+  "imyahbhcp6xp0g": {
+   "ext": "jpg",
+   "w": 647,
+   "h": 613
+  },
+  "imyahbhecjkgzh": {
+   "ext": "jpg",
+   "w": 647,
+   "h": 600
+  },
+  "imyahbhbaezb1m": {
+   "ext": "jpg",
+   "w": 1014,
+   "h": 1057
+  },
+  "imyahbha0wuqul": {
+   "ext": "jpg",
+   "w": 1307,
+   "h": 1027
   },
   "imyanow2apzhco": {
    "ext": "jpg",
@@ -1462,6 +1501,6 @@
    "h": 1376
   }
  },
- "rev": "rmydfii99dufsl",
- "publishedAt": "2027-01-01T20:12:07.533Z"
+ "rev": "rmydhyekvcue04",
+ "publishedAt": "2027-01-01T21:20:28.495Z"
 }
