@@ -3,32 +3,11 @@
   'use strict';
   var esc = function (s) { return window.G.esc(s); };
 
-  /* Light / dark mode: dark unless the visitor chose light; the choice is remembered in this browser.
-     Set before the first draw so the page never flashes the wrong colors. */
-  var MODE_KEY = 'gambal-stage-mode';
-  function savedMode() { try { return localStorage.getItem(MODE_KEY) === 'light' ? 'light' : 'dark'; } catch (e) { return 'dark'; } }
-  document.documentElement.setAttribute('data-mode', savedMode());
+  /* Keep the public site in dark mode on every device. */
+  document.documentElement.setAttribute('data-mode', 'dark');
   var MI = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">';
   var SUN = MI + '<circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></svg>';
-  var MOON = MI + '<path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>';
-  function modeButton() {
-    var light = document.documentElement.getAttribute('data-mode') === 'light';
-    var label = light ? 'Switch to dark mode' : 'Switch to light mode';
-    return '<button type="button" class="mode-toggle" aria-label="' + label + '" title="' + label + '">' + (light ? MOON : SUN) + '</button>';
-  }
-  document.addEventListener('click', function (e) {
-    var b = e.target.closest && e.target.closest('.mode-toggle');
-    if (!b) return;
-    var root = document.documentElement, next = root.getAttribute('data-mode') === 'light' ? 'dark' : 'light';
-    root.classList.add('mode-anim'); // a short cross-fade between the two color sets
-    root.setAttribute('data-mode', next);
-    try { localStorage.setItem(MODE_KEY, next); } catch (err) { /* private browsing: works for this visit only */ }
-    b.outerHTML = modeButton();
-    var nb = document.querySelector('.mode-toggle');
-    if (nb) nb.focus({ preventScroll: true });
-    setTimeout(function () { root.classList.remove('mode-anim'); }, 450);
-  });
-
+  function modeButton() { return '<span class="mode-toggle mode-locked" role="img" aria-label="Dark mode is on" title="Dark mode is on">' + SUN + '</span>'; }
   document.addEventListener('click', function (e) {
     var b = e.target.closest && e.target.closest('.about-more');
     if (!b) return;
