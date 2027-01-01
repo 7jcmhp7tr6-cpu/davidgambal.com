@@ -1033,7 +1033,12 @@
     var entries = list.map(function (p) { return { name: p.name, key: G.slugify(p.name), html: card(p) }; }).concat(kids.map(function (k) {
       var kp = S.sectionPhotos(k);
       kidPhotos.push(kp);
-      return { name: k.menuTitle || k.title, key: k.slug, html: '<div class="tab-page">' + textAndBox(k) + listsHtml(k, null, true) + kp.html + '</div>' };
+      var childContent;
+      if (k.id === 's-judge') {
+        var judgeText = hasRichContent(k.html) ? proseWithLogos(k.html) : { text: '', logos: '', rows: 0 };
+        childContent = judgeText.text + boxHtml(k) + kp.html + judgeText.logos + listsHtml(k, null, true);
+      } else childContent = textAndBox(k) + listsHtml(k, null, true) + kp.html;
+      return { name: k.menuTitle || k.title, key: k.slug, html: '<div class="tab-page">' + childContent + '</div>' };
     }));
     // a page may put some tabs first (sec.tabOrder: tab addresses, e.g. Percussionist: performing, judge); the rest
     // keep their usual order after them
