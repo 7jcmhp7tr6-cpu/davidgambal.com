@@ -76,16 +76,7 @@
    "menuTitle": "Percussionist",
    "visible": true,
    "html": "<p>As a performer, David was a member of the percussion section of the infamous Bridgemen Drum &amp; Bugle Corps, Bayonne, New Jersey for 4 years. During his time, the Bridgemen won the Drum Corps International’s Best Percussion Trophy in 1980, 1981, and 1982. David has continued to perform throughout his life, and is now a member of the band Unpolished with his beautiful wife Laura, who plays bass. Unpolished plays throughout NEPA.</p>",
-   "tabs": [
-    {
-     "id": "tab-performing",
-     "name": "Performer",
-     "image": "img:imyah7j6oveazq",
-     "description": "",
-     "buttonLabel": "",
-     "url": ""
-    }
-   ],
+   "tabs": [],
    "tabOrder": [
     "arranger",
     "instructor",
@@ -306,6 +297,16 @@
      "h": 1177
     }
    ]
+  },
+  {
+   "id": "s-performer",
+   "type": "page",
+   "slug": "performer",
+   "title": "Performer",
+   "menuTitle": "Performer",
+   "visible": true,
+   "html": "<figure data-img=\"imyah7j6oveazq\"><img data-img=\"imyah7j6oveazq\" alt=\"Performer\"></figure>",
+   "tabOf": "s-percussionist"
   },
   {
    "id": "s-arranger",
